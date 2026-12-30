@@ -1,0 +1,25 @@
+# Changelog · 변경 내역
+
+## 1.7.0 — 2026-12-30
+- Messages produced inside the program are now translated too: progress steps, errors, warnings, self-check, photo status names, period names, dialog and tray titles. CSV files, logs and folder names stay Korean by design.
+- Sidebar title no longer clipped in Japanese / Chinese.
+- 프로그램 안쪽 글(진행 단계·오류·주의·자가 점검·판정 이름·기간 이름·창 제목)도 4개 언어로.
+
+## 1.6.0 — 2026-12-30
+- App screens in four languages (English · 한국어 · 日本語 · 繁體中文). Progress/error messages, CSV and logs remain Korean for now.
+- 프로그램 화면 4개 언어.
+
+## 1.5.0 — 2026-12-30
+- New name: **Google Photos Shared Album View Checker** (구글포토 공유앨범 조회수 체크). File name `GPhoto_Album_Views_<version>.exe`.
+- Language setting (auto / 한국어 / English / 日本語 / 繁體中文) for the window title and the export guide.
+- Export guide: Chinese is now Traditional Chinese (Taiwan).
+- 이름 변경, 언어 설정(창 제목·메뉴얼), 중국어를 대만 번체로. 프로그램 화면은 아직 한국어.
+
+## 1.4.7 — 2026-12-30
+- Illustrated 9-step export guide in four languages (in-app, PDF, GIF).
+
+## 1.4.5 — 2026-12-23
+- "Longest-staying" rankings. Animated rank flow and rank race.
+
+## 1.4.0 – 1.4.3 — 2026-12-23
+- Built-in browser window, automatic download of the latest Takeout export with per-file progress.

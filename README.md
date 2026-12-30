@@ -1,0 +1,54 @@
+# Google Photos Shared Album View Checker
+
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [繁體中文](README.zh-TW.md)
+
+See **how many times each photo and video in your Google Photos shared album has been viewed** — and how that changes over time. A small, no-install Windows tool that reads the view counts contained in your own Google Takeout export.
+
+> Not a Google product. Not affiliated with or endorsed by Google. Google and Google Photos are trademarks of Google LLC.
+
+## What it does
+
+- Reads the per-photo view counts from your Google Takeout zip files (no unzipping needed).
+- Keeps a history: import again next week or next month and it shows only what increased.
+- Rankings, rank-flow chart and animated "rank race", fastest risers, longest-staying photos.
+- Per-album and per-photo trends, export to CSV for Excel.
+- Step-by-step illustrated guide for requesting the export, in English, Korean, Japanese and Traditional Chinese.
+
+## Privacy
+
+Everything is processed **on your PC only**. Photos, view counts and statistics are never uploaded anywhere. The tool has no server and no account.
+
+## Download
+
+Get `GPhoto_Album_Views_1.7.0.exe` from the [Releases](../../releases) page and run it. There is nothing to install.
+
+- Windows 10 / 11 (64-bit), .NET Framework 4.8 (already included in Windows 10/11)
+- The first time you run it, Windows SmartScreen may show a warning because the file is not code-signed yet. Choose **More info → Run anyway** if you trust the download.
+
+## How to use
+
+1. Request an export of your shared album in Google Takeout — see the [illustrated guide (PDF)](docs/Google_Takeout_shared_album_import_guide_English_1.7.0.pdf).
+2. Download the zip files into one folder.
+3. In the tool, open **7. Import**, choose that folder and start the import.
+4. Repeat whenever you want a new data point. The same album each time keeps the trend continuous.
+
+## Languages
+
+| | English | 한국어 | 日本語 | 繁體中文 |
+|---|---|---|---|---|
+| README | ✅ | ✅ | ✅ | ✅ |
+| Export guide (in-app, PDF, GIF) | ✅ | ✅ | ✅ | ✅ |
+| Window title | ✅ | ✅ | ✅ | ✅ |
+| App screens (menus, buttons, tables, help) | ✅ | ✅ | ✅ | ✅ |
+
+Choose the language in **10. Settings · Help**. Progress, error and warning messages follow the chosen language too (since 1.7.0). CSV files and logs stay in Korean by design.
+
+## Good to know
+
+- View counts are Google's own cumulative numbers from the Takeout data. Your own views are believed to be included; who viewed is not available.
+- If Google changes the Takeout format or removes the view-count field, the tool may stop working until it is updated.
+- The source code is not public.
+
+## License
+
+Free to use. See [LICENSE.txt](LICENSE.txt). Feedback and bug reports: please open an [Issue](../../issues).

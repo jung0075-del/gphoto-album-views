@@ -1,0 +1,18 @@
+Google Photos Shared Album View Checker (GPhoto_Album_Views) — License (DRAFT)
+구글포토 공유앨범 조회수 체크 — 사용 조건 (초안)
+
+*** DRAFT / 초안: have this reviewed before publishing. 공개 전에 검토가 필요합니다. ***
+Copyright (c) 2026 jung0075-del. All rights reserved.
+
+1. You may download and use this software free of charge for personal or internal business use.
+2. You may not sell, rent, modify, reverse engineer, or redistribute the software or modified versions of it
+   without written permission from the copyright holder. Sharing a link to the official download page is welcome.
+3. The software is provided "AS IS", without warranty of any kind. The copyright holder is not liable for any
+   damage or data loss arising from its use.
+4. This software is not a Google product and is not affiliated with or endorsed by Google LLC.
+   You are responsible for using it in accordance with the terms of the services you use it with.
+5. Third-party components: Microsoft WebView2 SDK (redistributable, (c) Microsoft Corporation);
+   Pretendard font (SIL Open Font License 1.1).
+
+(한국어 요약) 개인·사내 용도로 무료 사용 가능. 저작권자의 서면 허락 없이 판매·대여·수정·역설계·재배포 불가.
+어떤 보증도 없으며 사용으로 생긴 손해에 책임지지 않습니다. Google 의 제품이 아닙니다.
