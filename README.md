@@ -1,4 +1,4 @@
-# Google Photos Shared Album View Checker
+# Google Photos Shared Album View Count Checker
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [繁體中文](README.zh-TW.md)
 
@@ -20,14 +20,14 @@ Everything is processed **on your PC only**. Photos, view counts and statistics 
 
 ## Download
 
-Get `GPhoto_Album_Views_1.7.1.exe` from the [Releases](../../releases) page and run it. There is nothing to install.
+Get `GPhoto_Album_Views_1.7.2.exe` from the [Releases](../../releases) page and run it. There is nothing to install.
 
 - Windows 10 / 11 (64-bit), .NET Framework 4.8 (already included in Windows 10/11)
 - The first time you run it, Windows SmartScreen may show a warning because the file is not code-signed yet. Choose **More info → Run anyway** if you trust the download.
 
 ## How to use
 
-1. Request an export of your shared album in Google Takeout — see the [illustrated guide (PDF)](docs/Google_Takeout_shared_album_import_guide_English_1.7.1.pdf).
+1. Request an export of your shared album in Google Takeout — see the [illustrated guide (PDF)](docs/Google_Takeout_shared_album_import_guide_English_1.7.2.pdf).
 2. Download the zip files into one folder.
 3. In the tool, open **7. Import**, choose that folder and start the import.
 4. Repeat whenever you want a new data point. The same album each time keeps the trend continuous.

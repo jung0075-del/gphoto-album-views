@@ -1,5 +1,9 @@
 # Changelog · 변경 내역
 
+## 1.7.2 — 2026-12-30
+- English name changed to **Google Photos Shared Album View Count Checker** (was "View Checker") — it counts views. Window title, file properties, README and guides updated.
+- 영어 이름을 Google Photos Shared Album View Count Checker 로 바꿈(조회수를 세는 도구라는 뜻이 드러나게).
+
 ## 1.7.1 — 2026-12-30
 - Author and copyright shown in the file properties (Details tab) and on the Settings · Help card.
 - File properties now carry the current product name instead of the old one.

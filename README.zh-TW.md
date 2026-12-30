@@ -20,14 +20,14 @@
 
 ## 下載
 
-從 [Releases](../../releases) 下載 `GPhoto_Album_Views_1.7.1.exe` 後直接執行，不需安裝。
+從 [Releases](../../releases) 下載 `GPhoto_Album_Views_1.7.2.exe` 後直接執行，不需安裝。
 
 - Windows 10 / 11（64 位元）、.NET Framework 4.8（Windows 10/11 已內建）
 - 第一次執行時，Windows SmartScreen 可能會顯示警告（尚未進行程式碼簽署）。如果你信任下載來源，請選擇 **其他資訊 → 仍要執行**。
 
 ## 使用方式
 
-1. 在 Google 匯出中申請匯出共享相簿 — 請參考 [圖解手冊（PDF）](docs/Google匯出_共享相簿匯入手冊_繁體中文_1.7.1.pdf)。
+1. 在 Google 匯出中申請匯出共享相簿 — 請參考 [圖解手冊（PDF）](docs/Google匯出_共享相簿匯入手冊_繁體中文_1.7.2.pdf)。
 2. 將 zip 檔下載到同一個資料夾。
 3. 在工具的 **7. 匯入** 中選擇該資料夾並開始匯入。
 4. 每次需要新的數據時重複上述步驟。每次都選同一個相簿，趨勢才不會中斷。

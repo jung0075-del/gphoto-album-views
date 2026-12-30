@@ -1,4 +1,4 @@
-Google Photos Shared Album View Checker (GPhoto_Album_Views) — License (DRAFT)
+Google Photos Shared Album View Count Checker (GPhoto_Album_Views) — License (DRAFT)
 구글포토 공유앨범 조회수 체크 — 사용 조건 (초안)
 
 *** DRAFT / 초안: have this reviewed before publishing. 공개 전에 검토가 필요합니다. ***
