@@ -1,5 +1,11 @@
 # Changelog · 변경 내역
 
+## 1.8.0 — 2026-12-30
+- **Browser version for Mac, Windows and Linux**: https://jung0075-del.github.io/gphoto-album-views/ — same screens, no install. Choose or drop the Takeout zips; everything is read inside the browser, nothing is uploaded. Backup file is compatible with the Windows data folder.
+- Not in the browser version: automatic Takeout download, folder settings, deleting source zips.
+- Windows app: no functional change (version number aligned).
+- 맥 · 윈도우 · 리눅스 브라우저에서 바로 쓰는 웹 판 추가. 윈도우 판은 기능 변화 없음.
+
 ## 1.7.2 — 2026-12-30
 - English name changed to **Google Photos Shared Album View Count Checker** (was "View Checker") — it counts views. Window title, file properties, README and guides updated.
 - 영어 이름을 Google Photos Shared Album View Count Checker 로 바꿈(조회수를 세는 도구라는 뜻이 드러나게).

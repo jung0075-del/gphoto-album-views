@@ -6,6 +6,17 @@
 
 > Google の製品ではありません。Google との提携・承認関係はありません。Google、Google フォトは Google LLC の商標です。
 
+## ブラウザーでそのまま使う — Mac・Windows・Linux (1.8.0 から)
+
+**▶ [https://jung0075-del.github.io/gphoto-album-views/ja.html](https://jung0075-del.github.io/gphoto-album-views/ja.html)**
+
+インストール不要です。ページを開き、Google データエクスポートの zip を選ぶ(またはウィンドウにドロップする)と、Windows 版と同じ画面が表示されます。
+
+- 写真は**ブラウザーの中だけ**で読み取ります。どこにもアップロードせず、サーバーもありません。
+- 履歴はそのブラウザーに保存されます。**設定・ヘルプ → バックアップを保存**で保管・移行できます。Windows 版のデータフォルダーと同じ構成なので、相互に移せます。
+- ブラウザー版にないもの: エクスポートの自動ダウンロード、フォルダー設定、元の zip の削除。
+- 数値は Windows 版と同じです(同じ zip で照合)。HEIC や一部の動画のサムネイルはブラウザーによります。
+
 ## スクリーンショット
 
 ![順位の推移とランキングレース — 取り込みごとに順位が変わる様子](docs/screenshots/rank_race.gif)

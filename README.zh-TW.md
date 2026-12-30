@@ -6,6 +6,17 @@
 
 > 本工具並非 Google 的產品，與 Google 沒有合作或背書關係。Google、Google 相簿是 Google LLC 的商標。
 
+## 直接在瀏覽器使用 — Mac、Windows、Linux (1.8.0 起)
+
+**▶ [https://jung0075-del.github.io/gphoto-album-views/zh.html](https://jung0075-del.github.io/gphoto-album-views/zh.html)**
+
+免安裝。開啟網頁，選擇 Google 匯出的 zip 檔(或拖放到視窗)，就會看到和 Windows 版相同的畫面。
+
+- 相片**只在你的瀏覽器內**讀取，不會上傳到任何地方，也沒有伺服器。
+- 記錄保存在該瀏覽器中。請用**設定 · 說明 → 下載備份檔**保存或移到其他電腦。備份與 Windows 版的資料夾結構相同，可以雙向搬移。
+- 瀏覽器版沒有的功能：自動下載匯出檔、資料夾設定、刪除原始 zip。
+- 數字與 Windows 版相同(以相同 zip 對照)。HEIC 與部分影片的縮圖視瀏覽器而定。
+
 ## 畫面截圖
 
 ![排名變化與排名競賽 — 每次匯入名次如何變動](docs/screenshots/rank_race.gif)

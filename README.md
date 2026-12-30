@@ -6,6 +6,17 @@ See **how many times each photo and video in your Google Photos shared album has
 
 > Not a Google product. Not affiliated with or endorsed by Google. Google and Google Photos are trademarks of Google LLC.
 
+## Use it in your browser — Mac, Windows, Linux (new in 1.8.0)
+
+**▶ [https://jung0075-del.github.io/gphoto-album-views/](https://jung0075-del.github.io/gphoto-album-views/)**
+
+No install. Open the page, choose your Takeout zip files (or drop them on the window) and you get the same screens as the Windows app.
+
+- Your photos are read **inside your browser only**. Nothing is uploaded; there is no server.
+- History is kept in that browser. Use **Settings · Help → Download backup** to keep a copy or move it to another computer. The backup has the same layout as the Windows data folder, so data moves both ways.
+- Not in the browser version: automatic Takeout download, folder settings, deleting the source zips.
+- Numbers match the Windows app (checked with the same zips). Thumbnails for HEIC and some videos depend on the browser.
+
 ## Screenshots
 
 ![Rank flow and rank race — watch ranks change import by import](docs/screenshots/rank_race.gif)
