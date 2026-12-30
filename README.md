@@ -8,6 +8,10 @@ See **how many times each photo and video in your Google Photos shared album has
 
 ## Screenshots
 
+![Rank flow and rank race — watch ranks change import by import](docs/screenshots/rank_race.gif)
+
+Rank flow and rank race — watch ranks change import by import
+
 ![Overview — views gained per import](docs/screenshots/overview.png)
 
 Overview — views gained per import

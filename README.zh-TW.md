@@ -8,6 +8,10 @@
 
 ## 畫面截圖
 
+![排名變化與排名競賽 — 每次匯入名次如何變動](docs/screenshots/rank_race.gif)
+
+排名變化與排名競賽 — 每次匯入名次如何變動
+
 ![總覽 — 每次匯入增加的瀏覽次數](docs/screenshots/overview.png)
 
 總覽 — 每次匯入增加的瀏覽次數

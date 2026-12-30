@@ -8,6 +8,10 @@
 
 ## 화면 예시
 
+![순위 흐름과 순위 레이스 — 수집할 때마다 순위가 바뀌는 모습](docs/screenshots/rank_race.gif)
+
+순위 흐름과 순위 레이스 — 수집할 때마다 순위가 바뀌는 모습
+
 ![개요 — 수집할 때마다 늘어난 조회수](docs/screenshots/overview.png)
 
 개요 — 수집할 때마다 늘어난 조회수
