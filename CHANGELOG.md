@@ -1,5 +1,10 @@
 # Changelog · 변경 내역
 
+## 1.7.1 — 2026-12-30
+- Author and copyright shown in the file properties (Details tab) and on the Settings · Help card.
+- File properties now carry the current product name instead of the old one.
+- 실행 파일 속성과 설정·도움말 카드에 만든 사람 · 저작권 표시.
+
 ## 1.7.0 — 2026-12-30
 - Messages produced inside the program are now translated too: progress steps, errors, warnings, self-check, photo status names, period names, dialog and tray titles. CSV files, logs and folder names stay Korean by design.
 - Sidebar title no longer clipped in Japanese / Chinese.
