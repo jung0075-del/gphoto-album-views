@@ -6,6 +6,22 @@
 
 > 本工具並非 Google 的產品，與 Google 沒有合作或背書關係。Google、Google 相簿是 Google LLC 的商標。
 
+## 畫面截圖
+
+![總覽 — 每次匯入增加的瀏覽次數](docs/screenshots/overview.png)
+
+總覽 — 每次匯入增加的瀏覽次數
+
+![排名 — 每張相片的名次變化與排名競賽動畫](docs/screenshots/rankings.png)
+
+排名 — 每張相片的名次變化與排名競賽動畫
+
+![匯入比較 — 兩次匯入之間的變化](docs/screenshots/compare.png)
+
+匯入比較 — 兩次匯入之間的變化
+
+*畫面為虛構的範例資料（非真實相片）。繁體中文介面的版面相同。*
+
 ## 功能
 
 - 直接讀取 Google 匯出 zip 檔中每張相片的瀏覽次數（不需解壓縮）。

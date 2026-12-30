@@ -6,6 +6,22 @@ See **how many times each photo and video in your Google Photos shared album has
 
 > Not a Google product. Not affiliated with or endorsed by Google. Google and Google Photos are trademarks of Google LLC.
 
+## Screenshots
+
+![Overview — views gained per import](docs/screenshots/overview.png)
+
+Overview — views gained per import
+
+![Rankings — how each photo's rank moved, with an animated rank race](docs/screenshots/rankings.png)
+
+Rankings — how each photo's rank moved, with an animated rank race
+
+![Compare — what changed between two imports](docs/screenshots/compare.png)
+
+Compare — what changed between two imports
+
+*Screens show made-up sample data, not real photos.*
+
 ## What it does
 
 - Reads the per-photo view counts from your Google Takeout zip files (no unzipping needed).
