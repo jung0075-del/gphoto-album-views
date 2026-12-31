@@ -29,9 +29,9 @@
 
 순위 흐름과 순위 레이스 — 수집할 때마다 순위가 바뀌는 모습
 
-![실제 공유앨범의 좋아요와 댓글 (개인 정보는 흐리게 처리)](docs/screenshots/likes_comments.png)
+![실제 공유앨범의 좋아요와 댓글 (개인 정보는 가림)](docs/screenshots/likes_comments.png)
 
-실제 공유앨범의 좋아요와 댓글 (개인 정보는 흐리게 처리)
+실제 공유앨범의 좋아요와 댓글 (개인 정보는 가림)
 
 ![개요 — 수집할 때마다 늘어난 조회수](docs/screenshots/overview.png)
 

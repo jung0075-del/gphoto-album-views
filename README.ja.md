@@ -29,9 +29,9 @@ Mac・Windows・Linux のブラウザーでそのまま動きます。インス�
 
 順位の推移とランキングレース — 取り込みごとに順位が変わる様子
 
-![実際の共有アルバムのいいねとコメント（個人情報はぼかしています）](docs/screenshots/likes_comments.png)
+![実際の共有アルバムのいいねとコメント（個人情報は隠しています）](docs/screenshots/likes_comments.png)
 
-実際の共有アルバムのいいねとコメント（個人情報はぼかしています）
+実際の共有アルバムのいいねとコメント（個人情報は隠しています）
 
 ![概要 — 取り込みごとに増えた閲覧数](docs/screenshots/overview.png)
 

@@ -29,9 +29,9 @@ No install. Open the page, choose your Takeout zip files (or drop them on the wi
 
 Rank flow and rank race — watch ranks change import by import
 
-![Likes and comments on a real shared album (personal details blurred)](docs/screenshots/likes_comments.png)
+![Likes and comments on a real shared album (personal details hidden)](docs/screenshots/likes_comments.png)
 
-Likes and comments on a real shared album (personal details blurred)
+Likes and comments on a real shared album (personal details hidden)
 
 ![Overview — views gained per import](docs/screenshots/overview.png)
 
