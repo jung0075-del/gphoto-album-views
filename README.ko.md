@@ -57,7 +57,7 @@
 
 ## 받기
 
-[Releases](../../releases) 에서 `GPhoto_Album_Views_1.8.0.exe` 를 받아 실행합니다. 설치할 것이 없습니다.
+[Releases](../../releases) 에서 `GPhoto_Album_Views_1.8.1.exe` 를 받아 실행합니다. 설치할 것이 없습니다.
 
 - 윈도우 10 / 11 (64비트), .NET Framework 4.8 (윈도우 10/11 에 들어 있음)
 - 처음 실행할 때 윈도우 SmartScreen 경고가 뜰 수 있습니다(아직 코드 서명 전). 받은 곳을 믿을 수 있으면 **추가 정보 → 실행** 을 누르세요.

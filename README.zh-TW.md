@@ -57,7 +57,7 @@
 
 ## 下載
 
-從 [Releases](../../releases) 下載 `GPhoto_Album_Views_1.8.0.exe` 後直接執行，不需安裝。
+從 [Releases](../../releases) 下載 `GPhoto_Album_Views_1.8.1.exe` 後直接執行，不需安裝。
 
 - Windows 10 / 11（64 位元）、.NET Framework 4.8（Windows 10/11 已內建）
 - 第一次執行時，Windows SmartScreen 可能會顯示警告（尚未進行程式碼簽署）。如果你信任下載來源，請選擇 **其他資訊 → 仍要執行**。

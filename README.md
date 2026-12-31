@@ -57,7 +57,7 @@ Everything is processed **on your PC only**. Photos, view counts and statistics 
 
 ## Download
 
-Get `GPhoto_Album_Views_1.8.0.exe` from the [Releases](../../releases) page and run it. There is nothing to install.
+Get `GPhoto_Album_Views_1.8.1.exe` from the [Releases](../../releases) page and run it. There is nothing to install.
 
 - Windows 10 / 11 (64-bit), .NET Framework 4.8 (already included in Windows 10/11)
 - The first time you run it, Windows SmartScreen may show a warning because the file is not code-signed yet. Choose **More info → Run anyway** if you trust the download.

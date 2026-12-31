@@ -57,7 +57,7 @@ Mac・Windows・Linux のブラウザーでそのまま動きます。インス�
 
 ## ダウンロード
 
-[Releases](../../releases) から `GPhoto_Album_Views_1.8.0.exe` をダウンロードして実行します。インストールは不要です。
+[Releases](../../releases) から `GPhoto_Album_Views_1.8.1.exe` をダウンロードして実行します。インストールは不要です。
 
 - Windows 10 / 11（64 ビット）、.NET Framework 4.8（Windows 10/11 に標準搭載）
 - 初回実行時に Windows SmartScreen の警告が表示されることがあります（まだコード署名していないため）。入手元を信頼できる場合は **詳細情報 → 実行** を選んでください。
