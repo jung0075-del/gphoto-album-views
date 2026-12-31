@@ -6,7 +6,7 @@
 
 ### ▶ [查看範例](https://jung0075-del.github.io/gphoto-album-views/zh.html?demo=1&l=zh) · [開始使用](https://jung0075-del.github.io/gphoto-album-views/zh.html)
 
-可直接在 Mac、Windows、Linux 的瀏覽器執行。免安裝、免註冊、不上傳。範例使用虛構資料，匯出之前就能先看看。
+可直接在 Mac、Windows、Linux 的瀏覽器執行。免安裝、免註冊、不上傳。瀏覽器版為開放原始碼，[歡迎自行檢查](web-src)。範例使用虛構資料，匯出之前就能先看看。
 
 查看 **Google 相簿共享相簿中每張相片、每部影片被瀏覽了幾次**，以及這些數字隨時間的變化。可直接在瀏覽器使用，也有免安裝的 Windows 版，讀取你自己的 Google 匯出（Takeout）資料中所含的瀏覽次數。
 
@@ -77,7 +77,7 @@
 
 - 瀏覽次數是匯出資料中 Google 提供的累計數值。一般認為包含你自己的瀏覽，且無法得知是誰看過。
 - 如果 Google 變更匯出格式或移除瀏覽次數欄位，在工具更新之前可能無法使用。
-- 原始碼不公開。
+- **原始碼**：瀏覽器版已公開(AGPL-3.0，[web-src](web-src))。Windows 版不公開。
 
 ## 授權
 
@@ -85,4 +85,4 @@
 
 ## 作者
 
-由 **jung0075-del** 製作。Copyright © 2026 jung0075-del. All rights reserved. 請參閱 [LICENSE.txt](LICENSE.txt)。
+由 **jung0075-del** 製作。Copyright © 2026 jung0075-del. 瀏覽器版採用 AGPL-3.0，Windows 版請參閱 [LICENSE.txt](LICENSE.txt)。

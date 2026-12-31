@@ -6,7 +6,7 @@
 
 ### ▶ [Try the live demo](https://jung0075-del.github.io/gphoto-album-views/index.html?demo=1&l=en) · [Open the app](https://jung0075-del.github.io/gphoto-album-views/)
 
-Runs in your browser on Mac, Windows and Linux. No install, no sign-up, nothing uploaded. The demo uses made-up photos, so you can look around before exporting anything.
+Runs in your browser on Mac, Windows and Linux. No install, no sign-up, nothing uploaded. The browser version is open source, so [inspect the code yourself](web-src). The demo uses made-up photos, so you can look around before exporting anything.
 
 See **how many times each photo and video in your Google Photos shared album has been viewed** — and how that changes over time. It runs in your browser (there is also a no-install Windows app) and reads the view counts contained in your own Google Takeout export.
 
@@ -84,7 +84,7 @@ Choose the language in **10. Settings · Help**. Progress, error and warning mes
 
 - View counts are Google's own cumulative numbers from the Takeout data. Your own views are believed to be included; who viewed is not available.
 - If Google changes the Takeout format or removes the view-count field, the tool may stop working until it is updated.
-- The source code is not public.
+- **Source code**: the browser version is open source (AGPL-3.0), see [web-src](web-src). The Windows app is closed source.
 
 ## License
 
@@ -92,4 +92,4 @@ Free to use. See [LICENSE.txt](LICENSE.txt). Feedback and bug reports: please op
 
 ## Author
 
-Made by **jung0075-del**. Copyright © 2026 jung0075-del. All rights reserved. See [LICENSE.txt](LICENSE.txt).
+Made by **jung0075-del**. Copyright © 2026 jung0075-del. Browser version: AGPL-3.0. Windows app: see [LICENSE.txt](LICENSE.txt).

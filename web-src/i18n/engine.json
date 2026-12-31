@@ -1,0 +1,617 @@
+{
+ " / 전체 ": {
+  "en": " / overall ",
+  "ja": " / 全体 ",
+  "zh": " / 整體 "
+ },
+ " 값으로 채워, 늘어난 조회로 세지 않았습니다.": {
+  "en": " value and not counted as new views.",
+  "ja": " の値で埋め、増えた閲覧には数えていません。",
+  "zh": " 的值補上，不算入新增瀏覽。"
+ },
+ " 사진 수": {
+  "en": " photo count",
+  "ja": " 写真数",
+  "zh": " 相片數"
+ },
+ " 수집에 zip 이 빠졌던 것으로 보입니다. 이 사진들은 ": {
+  "en": " seems to have missed a zip. They were filled with the ",
+  "ja": " の取り込みで zip が抜けていたようです。これらの写真は ",
+  "zh": " 匯入時似乎少了 zip。這些相片以 "
+ },
+ " 외 ": {
+  "en": " and ",
+  "ja": " ほか ",
+  "zh": " 另有 "
+ },
+ " 처음 보인 사진": {
+  "en": " first-seen photos",
+  "ja": " 初出の写真",
+  "zh": " 首次出現的相片"
+ },
+ "' 사진이 앞 수집(": {
+  "en": "' has fewer photos than the previous import (",
+  "ja": "' の写真が前回の取り込み（",
+  "zh": "' 的相片比上次匯入（"
+ },
+ "). zip 을 덜 받았는지 확인해 주세요. 빠진 사진의 누적은 그대로 유지됩니다.": {
+  "en": "). Check for missing zips. Totals of the missing photos are kept.",
+  "ja": "）。zip の不足を確認してください。抜けた写真の累計は維持されます。",
+  "zh": "）。請確認 zip 是否少抓。缺少相片的累計會保留。"
+ },
+ ")보다 ": {
+  "en": "): ",
+  "ja": "）より ",
+  "zh": "）少 "
+ },
+ ")에서 ": {
+  "en": "), ",
+  "ja": "）で ",
+  "zh": "）有 "
+ },
+ ")이 다른 zip 과 크기가 같습니다. 뒤에 zip 이 더 있을 수 있습니다. 테이크아웃 다운로드 화면에서 마지막 번호를 확인해 주세요.": {
+  "en": ") is the same size as the others. More zips may follow. Check the last number on the Takeout download page.",
+  "ja": "）が他の zip と同じサイズです。後ろにまだ zip があるかもしれません。Takeout のダウンロード画面で最後の番号を確認してください。",
+  "zh": "）與其他 zip 大小相同，後面可能還有 zip。請在 Takeout 下載頁確認最後的編號。"
+ },
+ ". 그 안의 사진은 이번 수집에서 빠집니다(누적은 지난 값으로 유지).": {
+  "en": ". Their photos are skipped this time (totals keep the last value).",
+  "ja": "。その中の写真は今回の取り込みから外れます（累計は前回の値を維持）。",
+  "zh": "。其中的相片這次不計（累計保留上次的值）。"
+ },
+ ". 내용이 같아 한 번만 읽습니다. 하나는 지워도 됩니다.": {
+  "en": ". Same content, read once. You may delete one.",
+  "ja": "。内容が同じなので1回だけ読みます。片方は削除できます。",
+  "zh": "。內容相同，只讀一次。可刪除其中一個。"
+ },
+ ". 앞의 것만 읽습니다. 어느 쪽이 맞는지 확인해 주세요.": {
+  "en": ". Only the first is read. Check which one is right.",
+  "ja": "。先のものだけ読みます。どちらが正しいか確認してください。",
+  "zh": "。只讀前一個。請確認哪個正確。"
+ },
+ "ZIP64 정보가 손상되었습니다": {
+  "en": "ZIP64 info is damaged",
+  "ja": "ZIP64 情報が壊れています",
+  "zh": "ZIP64 資訊已損壞"
+ },
+ "zip 내부 위치가 맞지 않습니다": {
+  "en": "zip internal offset mismatch",
+  "ja": "zip 内部の位置が合いません",
+  "zh": "zip 內部位置不符"
+ },
+ "zip 목차가 손상되었습니다": {
+  "en": "zip directory is damaged",
+  "ja": "zip の目次が壊れています",
+  "zh": "zip 目錄已損壞"
+ },
+ "zip 은 있지만 구글 테이크아웃 자료가 아닙니다.": {
+  "en": "The zip is not Google Takeout data.",
+  "ja": "zip はありますが Google Takeout のデータではありません。",
+  "zh": "有 zip，但不是 Google Takeout 的資料。"
+ },
+ "zip 이 덜 받아졌거나 손상되었습니다": {
+  "en": "zip is incomplete or damaged",
+  "ja": "zip が未完了か壊れています",
+  "zh": "zip 未下載完或已損壞"
+ },
+ "zip 이 덜 받아졌거나 손상되었습니다 (끝부분이 없음)": {
+  "en": "zip is incomplete or damaged (no end record)",
+  "ja": "zip が未完了か壊れています（末尾なし）",
+  "zh": "zip 未下載完或已損壞（缺少結尾）"
+ },
+ "zip 파일이 아니거나 비어 있습니다": {
+  "en": "not a zip file, or empty",
+  "ja": "zip ではないか空です",
+  "zh": "不是 zip 檔或是空的"
+ },
+ "zip 파일이나 폴더 경로를 넣어 주세요.": {
+  "en": "Enter a zip file or folder path.",
+  "ja": "zip ファイルかフォルダのパスを入力してください。",
+  "zh": "請輸入 zip 檔或資料夾路徑。"
+ },
+ "같습니다.": {
+  "en": "Equal.",
+  "ja": "一致しています。",
+  "zh": "相同。"
+ },
+ "같은 zip 을 두 번 받았습니다: ": {
+  "en": "Same zip downloaded twice: ",
+  "ja": "同じ zip を2回受信: ",
+  "zh": "同一個 zip 下載了兩次："
+ },
+ "같은 테이크아웃이 이미 이력에 있습니다.": {
+  "en": "This Takeout is already in the history.",
+  "ja": "同じ Takeout がすでに履歴にあります。",
+  "zh": "紀錄中已有相同的 Takeout。"
+ },
+ "개 있습니다. 통계에는 들어가고 썸네일만 비어 있습니다.": {
+  "en": ". They count in the stats; only thumbnails are empty.",
+  "ja": "件あります。統計には入り、サムネイルだけ空です。",
+  "zh": " 筆。會計入統計，只是沒有縮圖。"
+ },
+ "개만 읽었습니다.": {
+  "en": " were read.",
+  "ja": "件だけ読みました。",
+  "zh": " 個。"
+ },
+ "개만 있습니다. zip 을 덜 받은 것 같습니다.": {
+  "en": " are here. Some zips seem missing.",
+  "ja": "件しかありません。zip が足りないようです。",
+  "zh": " 個。似乎少抓了 zip。"
+ },
+ "개인데 ": {
+  "en": " files, but only ",
+  "ja": "件ですが ",
+  "zh": " 個，但只有 "
+ },
+ "건 더 있습니다.": {
+  "en": " more could not be read.",
+  "ja": "件あります。",
+  "zh": " 筆無法讀取。"
+ },
+ "건 있습니다. 줄어든 만큼은 0으로 처리했습니다.": {
+  "en": " found. Decreases were treated as 0.",
+  "ja": "件あります。減った分は 0 として処理しました。",
+  "zh": " 筆。減少的部分以 0 處理。"
+ },
+ "구글 값이 줄어든 사진": {
+  "en": "Photos whose Google value dropped",
+  "ja": "Google の値が減った写真",
+  "zh": "Google 數值減少的相片"
+ },
+ "구글 목록에는 파일이 ": {
+  "en": "Google's list has ",
+  "ja": "Google のリストではファイルが ",
+  "zh": "Google 清單中有檔案 "
+ },
+ "구글이 만든 목록에는 파일이 ": {
+  "en": "Google's list has ",
+  "ja": "Google 作成のリストではファイルが ",
+  "zh": "Google 產生的清單中有檔案 "
+ },
+ "구글포토 주소가 아닙니다.": {
+  "en": "Not a Google Photos address.",
+  "ja": "Google フォトのアドレスではありません。",
+  "zh": "不是 Google 相簿的網址。"
+ },
+ "구글포토가 아닌 자료도 들어 있습니다 (": {
+  "en": "Non-Google Photos data is included (",
+  "ja": "Google フォト以外のデータも含まれています（",
+  "zh": "也包含非 Google 相簿的資料（"
+ },
+ "그 앞 ": {
+  "en": "Previous ",
+  "ja": "その前の",
+  "zh": "再之前 "
+ },
+ "그때 안 보임": {
+  "en": "Not seen then",
+  "ja": "当時は未表示",
+  "zh": "當時未出現"
+ },
+ "끝": {
+  "en": "Done",
+  "ja": "完了",
+  "zh": "完成"
+ },
+ "년 ": {
+  "en": "-",
+  "ja": "年",
+  "zh": "年"
+ },
+ "다른 작업이 진행 중입니다. 끝난 뒤에 다시 해 주세요.": {
+  "en": "Another job is running. Try again when it ends.",
+  "ja": "別の作業が進行中です。終わってからやり直してください。",
+  "zh": "有其他工作進行中。請結束後再試。"
+ },
+ "다릅니다: 사진별 ": {
+  "en": "Mismatch: per-photo ",
+  "ja": "不一致: 写真別 ",
+  "zh": "不同：各相片 "
+ },
+ "다시 올림": {
+  "en": "Re-uploaded",
+  "ja": "再アップロード",
+  "zh": "重新上傳"
+ },
+ "다음 수집(": {
+  "en": "In the next import (",
+  "ja": "次の取り込み（",
+  "zh": "下一次匯入（"
+ },
+ "마지막 zip(": {
+  "en": "The last zip (",
+  "ja": "最後の zip（",
+  "zh": "最後一個 zip（"
+ },
+ "마지막 수집 구간": {
+  "en": "Latest import interval",
+  "ja": "最新の取り込み区間",
+  "zh": "最近一次匯入區間"
+ },
+ "모든 사진에 썸네일이 있습니다.": {
+  "en": "All photos have thumbnails.",
+  "ja": "すべての写真にサムネイルがあります。",
+  "zh": "所有相片都有縮圖。"
+ },
+ "목록 파일(takeout-…-001.zip 안의 archive_browser.html)이 없어 zip 이 빠졌는지는 번호로만 확인했습니다. 다음부터 그 작은 zip 도 함께 받아 두면 빠진 파일까지 확인합니다.": {
+  "en": "No list file (archive_browser.html in takeout-…-001.zip), so missing zips were checked by number only. Keep that small zip too next time to check missing files as well.",
+  "ja": "リスト ファイル（takeout-…-001.zip 内の archive_browser.html）がないため、zip の不足は番号だけで確認しました。次回はその小さな zip も一緒に受信するとファイル単位で確認できます。",
+  "zh": "沒有清單檔（takeout-…-001.zip 內的 archive_browser.html），只能依編號檢查是否少 zip。下次一併下載那個小 zip 就能檢查到缺少的檔案。"
+ },
+ "바로 앞 구간": {
+  "en": "Previous interval",
+  "ja": "直前の区間",
+  "zh": "前一區間"
+ },
+ "번호가 같은 zip 이 여러 개인데 크기가 다릅니다: ": {
+  "en": "Zips with the same number but different sizes: ",
+  "ja": "同じ番号の zip が複数あり、サイズが違います: ",
+  "zh": "有多個相同編號但大小不同的 zip："
+ },
+ "변동 없음": {
+  "en": "No change",
+  "ja": "変動なし",
+  "zh": "無變動"
+ },
+ "보다 ": {
+  "en": ": ",
+  "ja": " より ",
+  "zh": " 少 "
+ },
+ "분석한 자료가 없습니다. 경로를 다시 불러와 주세요.": {
+  "en": "No analyzed data. Load the path again.",
+  "ja": "分析したデータがありません。パスを読み込み直してください。",
+  "zh": "沒有已分析的資料。請重新載入路徑。"
+ },
+ "비교하려면 수집이 둘 이상 있어야 합니다.": {
+  "en": "Comparison needs two or more imports.",
+  "ja": "比較には取り込みが2回以上必要です。",
+  "zh": "比較需要兩次以上的匯入。"
+ },
+ "빠진 zip 이 있습니다: ": {
+  "en": "Missing zips: ",
+  "ja": "不足している zip: ",
+  "zh": "缺少的 zip："
+ },
+ "빠짐": {
+  "en": "Removed",
+  "ja": "除外",
+  "zh": "已移除"
+ },
+ "사진 ": {
+  "en": "",
+  "ja": "写真 ",
+  "zh": "相片 "
+ },
+ "사진 정보(JSON)가 없습니다. 테이크아웃에서 'Google 포토'를 골라 내보냈는지 확인해 주세요.": {
+  "en": "No photo info (JSON). Check that 'Google Photos' was selected in the Takeout export.",
+  "ja": "写真情報（JSON）がありません。Takeout で「Google フォト」を選んでエクスポートしたか確認してください。",
+  "zh": "沒有相片資訊（JSON）。請確認在 Takeout 匯出時選了「Google 相簿」。"
+ },
+ "사진 정보가 없어 수집하지 않았습니다.": {
+  "en": "No photo info; not imported.",
+  "ja": "写真情報がないため取り込みませんでした。",
+  "zh": "沒有相片資訊，未匯入。"
+ },
+ "사진 파일을 찾지 못한 항목이 ": {
+  "en": "Items with no photo file: ",
+  "ja": "写真ファイルが見つからない項目が ",
+  "zh": "找不到相片檔的項目有 "
+ },
+ "사진별 합계 = 전체 누적": {
+  "en": "Per-photo sum = overall total",
+  "ja": "写真別の合計 = 全体累計",
+  "zh": "各相片合計 = 整體累計"
+ },
+ "사진을 찾을 수 없습니다.": {
+  "en": "Photo not found.",
+  "ja": "写真が見つかりません。",
+  "zh": "找不到相片。"
+ },
+ "새로 올림": {
+  "en": "New",
+  "ja": "新規",
+  "zh": "新上傳"
+ },
+ "새로 올림 판정의 근거": {
+  "en": "Basis for the New verdict",
+  "ja": "新規判定の根拠",
+  "zh": "新上傳判定的依據"
+ },
+ "새로 올림으로 센 ": {
+  "en": "Counted as new: ",
+  "ja": "新規として数えた ",
+  "zh": "算作新上傳的 "
+ },
+ "수집 안 됨": {
+  "en": "Not imported",
+  "ja": "未取り込み",
+  "zh": "未匯入"
+ },
+ "수집할 묶음을 골라 주세요.": {
+  "en": "Choose a group to import.",
+  "ja": "取り込むグループを選んでください。",
+  "zh": "請選擇要匯入的群組。"
+ },
+ "썸네일": {
+  "en": "Thumbnails",
+  "ja": "サムネイル",
+  "zh": "縮圖"
+ },
+ "썸네일 만드는 중": {
+  "en": "Making thumbnails",
+  "ja": "サムネイル作成中",
+  "zh": "正在製作縮圖"
+ },
+ "아직 수집한 자료가 없습니다.": {
+  "en": "No data imported yet.",
+  "ja": "まだ取り込んだデータがありません。",
+  "zh": "尚未匯入資料。"
+ },
+ "안 보임": {
+  "en": "Not seen",
+  "ja": "未表示",
+  "zh": "未出現"
+ },
+ "암호가 걸린 zip 입니다": {
+  "en": "password-protected zip",
+  "ja": "パスワード付きの zip です",
+  "zh": "有密碼保護的 zip"
+ },
+ "앨범을 찾을 수 없습니다.": {
+  "en": "Album not found.",
+  "ja": "アルバムが見つかりません。",
+  "zh": "找不到相簿。"
+ },
+ "없습니다. (조회수는 늘기만 해야 합니다)": {
+  "en": "None. (Views should only go up)",
+  "ja": "ありません。（閲覧数は増えるだけのはずです）",
+  "zh": "沒有。（瀏覽次數應只增不減）"
+ },
+ "에서 처음 보였는데 올린 시각은 그 전입니다. ": {
+  "en": " but were uploaded earlier. ",
+  "ja": " で初めて見えましたが、アップロード時刻はそれ以前です。",
+  "zh": " 首次出現，但上傳時間更早。"
+ },
+ "올리기 전": {
+  "en": "Before upload",
+  "ja": "アップロード前",
+  "zh": "上傳前"
+ },
+ "월": {
+  "en": "",
+  "ja": "月",
+  "zh": "月"
+ },
+ "이 경로에서 테이크아웃 zip 을 찾지 못했습니다. takeout-…zip 이 들어 있는 폴더인지 확인해 주세요.": {
+  "en": "No Takeout zip found at this path. Check that the folder contains takeout-…zip.",
+  "ja": "このパスに Takeout の zip が見つかりません。takeout-…zip が入ったフォルダか確認してください。",
+  "zh": "在此路徑找不到 Takeout zip。請確認資料夾內有 takeout-…zip。"
+ },
+ "이 수집에 없음": {
+  "en": "Not in this import",
+  "ja": "この取り込みになし",
+  "zh": "此次匯入沒有"
+ },
+ "이력을 찾을 수 없습니다.": {
+  "en": "History not found.",
+  "ja": "履歴が見つかりません。",
+  "zh": "找不到紀錄。"
+ },
+ "이름을 넣어 주세요.": {
+  "en": "Enter a name.",
+  "ja": "名前を入力してください。",
+  "zh": "請輸入名稱。"
+ },
+ "이미 같은 앨범입니다.": {
+  "en": "Already the same album.",
+  "ja": "すでに同じアルバムです。",
+  "zh": "已是同一個相簿。"
+ },
+ "이번에 없음": {
+  "en": "Absent this time",
+  "ja": "今回なし",
+  "zh": "這次沒有"
+ },
+ "일": {
+  "en": " days",
+  "ja": "日",
+  "zh": " 天"
+ },
+ "읽지 못한 것이 ": {
+  "en": "And ",
+  "ja": "読めなかったものがあと ",
+  "zh": "另外還有 "
+ },
+ "읽지 못함: ": {
+  "en": "Unreadable: ",
+  "ja": "読めません: ",
+  "zh": "無法讀取："
+ },
+ "자료": {
+  "en": "Data",
+  "ja": "データ",
+  "zh": "資料"
+ },
+ "장": {
+  "en": " more",
+  "ja": "枚",
+  "zh": " 張"
+ },
+ "장 모두 구글의 올린 시각이 있습니다.": {
+  "en": " photos, all with Google's upload time.",
+  "ja": "枚すべてに Google のアップロード時刻があります。",
+  "zh": " 張全部都有 Google 的上傳時間。"
+ },
+ "장 적습니다 (": {
+  "en": " fewer (",
+  "ja": "枚少ないです（",
+  "zh": " 張（"
+ },
+ "장 적습니다. zip 이 빠졌거나 앨범에서 사진을 뺐을 수 있습니다.": {
+  "en": " fewer than that. A zip may be missing, or photos were removed from the album.",
+  "ja": "枚少ないです。zip の不足か、アルバムから写真を外した可能性があります。",
+  "zh": " 張。可能少了 zip，或已從相簿移除相片。"
+ },
+ "장부 누적 − 마지막 구글 값 합계": {
+  "en": "Ledger total − latest Google total",
+  "ja": "台帳累計 − 最新の Google 値合計",
+  "zh": "帳本累計 − 最新 Google 數值合計"
+ },
+ "장은 0회로 셉니다.": {
+  "en": " (counted as 0).",
+  "ja": "枚は 0 回として数えます。",
+  "zh": " 張以 0 次計。"
+ },
+ "장은 썸네일이 없습니다.": {
+  "en": " photos have no thumbnail.",
+  "ja": "枚はサムネイルがありません。",
+  "zh": " 張沒有縮圖。"
+ },
+ "장은 올린 시각이 없어 찍은 시각으로 짐작했습니다.": {
+  "en": " photos have no upload time; guessed from the taken time.",
+  "ja": "枚はアップロード時刻がなく、撮影時刻から推定しました。",
+  "zh": " 張沒有上傳時間，以拍攝時間推測。"
+ },
+ "장의 누적을 더한 값과 전체 누적이 같습니다 (": {
+  "en": " photos: summed totals equal the overall total (",
+  "ja": "枚の累計の合計と全体累計が一致しています（",
+  "zh": " 張的累計合計與整體累計相同（"
+ },
+ "장이 ": {
+  "en": " photos first appeared in ",
+  "ja": "枚が ",
+  "zh": " 張在 "
+ },
+ "장이 처음 보였습니다. 이 수집에 zip 이 빠졌던 것 같습니다. 빠진 zip 을 받아 다시 수집하면 채워집니다.": {
+  "en": " photos first appeared. This import likely missed a zip. Get the missing zip and re-import to fill it in.",
+  "ja": "枚が初めて見えました。この取り込みで zip が抜けていたようです。不足の zip を受信して取り込み直すと埋まります。",
+  "zh": " 張首次出現。這次匯入似乎少了 zip。下載缺少的 zip 後重新匯入即可補上。"
+ },
+ "저장한 통계를 다시 읽어 확인하는 데 실패했습니다. 원본은 지우지 않습니다.": {
+  "en": "Re-reading the saved stats to verify failed. Originals are not deleted.",
+  "ja": "保存した統計の再読み込み確認に失敗しました。元ファイルは削除しません。",
+  "zh": "重新讀取已儲存的統計進行確認時失敗。不會刪除原始檔。"
+ },
+ "전체 기간": {
+  "en": "All time",
+  "ja": "全期間",
+  "zh": "全部期間"
+ },
+ "조회수 항목이 없는 사진 ": {
+  "en": "Photos without a view count: ",
+  "ja": "閲覧数の項目がない写真 ",
+  "zh": "沒有瀏覽次數項目的相片 "
+ },
+ "조회수(imageViews) 항목이 하나도 없습니다. 구글이 이번 내보내기에 조회수를 넣지 않은 것 같습니다.": {
+  "en": "No view count (imageViews) at all. Google seems to have left view counts out of this export.",
+  "ja": "閲覧数（imageViews）の項目が1つもありません。Google が今回のエクスポートに閲覧数を入れなかったようです。",
+  "zh": "完全沒有瀏覽次數（imageViews）項目。Google 這次的匯出似乎沒有包含瀏覽次數。"
+ },
+ "증가": {
+  "en": "Up",
+  "ja": "増加",
+  "zh": "增加"
+ },
+ "지난 ": {
+  "en": "Last ",
+  "ja": "過去",
+  "zh": "過去 "
+ },
+ "지난 24시간": {
+  "en": "Last 24 hours",
+  "ja": "過去24時間",
+  "zh": "過去 24 小時"
+ },
+ "지난달": {
+  "en": "Last month",
+  "ja": "先月",
+  "zh": "上個月"
+ },
+ "지운 이력을 찾을 수 없습니다.": {
+  "en": "Deleted history not found.",
+  "ja": "削除した履歴が見つかりません。",
+  "zh": "找不到已刪除的紀錄。"
+ },
+ "지원하지 않는 압축 방식 ": {
+  "en": "unsupported compression method ",
+  "ja": "未対応の圧縮方式 ",
+  "zh": "不支援的壓縮方式 "
+ },
+ "처음 보임(기준값)": {
+  "en": "First seen (baseline)",
+  "ja": "初出（基準値）",
+  "zh": "首次出現（基準值）"
+ },
+ "첫 수집": {
+  "en": "First import",
+  "ja": "初回取り込み",
+  "zh": "首次匯入"
+ },
+ "취소했습니다.": {
+  "en": "Cancelled.",
+  "ja": "取り消しました。",
+  "zh": "已取消。"
+ },
+ "테이크아웃 파일 찾는 중": {
+  "en": "Finding Takeout files",
+  "ja": "Takeout ファイルを検索中",
+  "zh": "正在尋找 Takeout 檔案"
+ },
+ "통계 저장 중": {
+  "en": "Saving stats",
+  "ja": "統計を保存中",
+  "zh": "正在儲存統計"
+ },
+ "파일이 너무 큽니다 (": {
+  "en": "file too large (",
+  "ja": "ファイルが大きすぎます（",
+  "zh": "檔案太大（"
+ },
+ "파일이 손상되었습니다 (CRC)": {
+  "en": "file is damaged (CRC)",
+  "ja": "ファイルが壊れています（CRC）",
+  "zh": "檔案已損壞（CRC）"
+ },
+ "파일이 중간에 끊겼습니다": {
+  "en": "file is cut off midway",
+  "ja": "ファイルが途中で切れています",
+  "zh": "檔案中途中斷"
+ },
+ "회).": {
+  "en": ").",
+  "ja": "回）。",
+  "zh": " 次）。"
+ },
+ "회. 다시 올렸거나(주소가 바뀜) 앨범에서 빠진 사진의 예전 조회입니다: ": {
+  "en": ". These are old views of photos that were re-uploaded (address changed) or removed from the album: ",
+  "ja": "回。再アップロード（アドレス変更）またはアルバムから外れた写真の以前の閲覧です: ",
+  "zh": " 次。是重新上傳（網址改變）或已從相簿移除之相片的舊瀏覽："
+ },
+ "목차 읽는 중 — ": {
+  "en": "Reading index — ",
+  "ja": "目次を読み込み中 — ",
+  "zh": "正在讀取目錄 — "
+ },
+ "조회수 읽는 중": {
+  "en": "Reading view counts",
+  "ja": "閲覧数を読み込み中",
+  "zh": "正在讀取瀏覽次數"
+ },
+ "분석 끝": {
+  "en": "Analysis done",
+  "ja": "分析完了",
+  "zh": "分析完成"
+ },
+ "예시 화면입니다. 내 자료는 '내 자료로 시작'을 눌러 주세요.": {
+  "en": "This is the demo. Click 'Start with my data' to use your own files.",
+  "ja": "サンプル画面です。「自分のデータで始める」を押してください。",
+  "zh": "這是範例畫面。請按「使用我的資料」。"
+ },
+ "예시 자료를 받지 못했습니다. 인터넷 연결을 확인해 주세요.": {
+  "en": "Could not load the demo data. Check your internet connection.",
+  "ja": "サンプルデータを読み込めませんでした。インターネット接続を確認してください。",
+  "zh": "無法載入範例資料。請檢查網路連線。"
+ }
+}

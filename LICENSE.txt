@@ -1,3 +1,16 @@
+This repository contains two separate programs with different terms.
+이 저장소에는 조건이 서로 다른 두 프로그램이 있습니다.
+
+A. Browser version (web-src/ and the pages built from it in docs/)
+   GNU Affero General Public License v3.0 only. See web-src/LICENSE.
+   브라우저 판: AGPL-3.0. web-src/LICENSE 참고.
+
+B. Windows app (GPhoto_Album_Views_*.exe on the Releases page), guides and screenshots
+   The terms below apply. They do NOT apply to the browser version.
+   윈도우 판 · 안내서 · 화면 그림: 아래 조건을 따릅니다. 브라우저 판에는 적용되지 않습니다.
+
+------------------------------------------------------------------------------
+
 Google Photos Shared Album View Count Checker (GPhoto_Album_Views) — License (DRAFT)
 구글포토 공유앨범 조회수 체크 — 사용 조건 (초안)
 

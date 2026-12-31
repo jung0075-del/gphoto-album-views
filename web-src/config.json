@@ -1,0 +1,24 @@
+{
+ "version": "1.8.2",
+ "build": "2026-12-31",
+ "owner": "jung0075-del",
+ "home": "https://github.com/jung0075-del/gphoto-album-views",
+ "product": {
+  "ko": "구글포토 공유앨범 조회수 체크",
+  "en": "Google Photos Shared Album View Count Checker",
+  "ja": "Googleフォト 共有アルバム閲覧数チェック",
+  "zh": "Google 相簿 共享相簿瀏覽次數檢查"
+ },
+ "storage": {
+  "ko": "이 브라우저 저장소",
+  "en": "This browser's storage",
+  "ja": "このブラウザの保存領域",
+  "zh": "此瀏覽器的儲存空間"
+ },
+ "pages": {
+  "en": "index.html",
+  "ko": "ko.html",
+  "ja": "ja.html",
+  "zh": "zh.html"
+ }
+}

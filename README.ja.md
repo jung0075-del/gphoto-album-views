@@ -6,7 +6,7 @@
 
 ### ▶ [サンプルを見る](https://jung0075-del.github.io/gphoto-album-views/ja.html?demo=1&l=ja) · [使ってみる](https://jung0075-del.github.io/gphoto-album-views/ja.html)
 
-Mac・Windows・Linux のブラウザーでそのまま動きます。インストール・登録・アップロードは不要です。サンプルは架空のデータなので、エクスポートの前に試せます。
+Mac・Windows・Linux のブラウザーでそのまま動きます。インストール・登録・アップロードは不要です。ブラウザー版はオープンソースなので、[コードを確認できます](web-src)。サンプルは架空のデータなので、エクスポートの前に試せます。
 
 **Google フォトの共有アルバムにある写真・動画がそれぞれ何回閲覧されたか**、そしてその数が時間とともにどう変わるかを確認できる、ツールです。ブラウザーでそのまま使えるほか、インストール不要の Windows 版もあります。自分の Google データ エクスポート（Takeout）に含まれる閲覧数を読み取ります。
 
@@ -77,7 +77,7 @@ Mac・Windows・Linux のブラウザーでそのまま動きます。インス�
 
 - 閲覧数はエクスポート データに含まれる Google の累計値です。自分の閲覧も含まれるとされ、誰が見たかは分かりません。
 - Google がエクスポートの形式を変更したり閲覧数の項目を削除したりすると、ツールを更新するまで動作しなくなる可能性があります。
-- ソースコードは公開していません。
+- **ソースコード**: ブラウザー版は公開しています(AGPL-3.0、[web-src](web-src))。Windows 版は非公開です。
 
 ## ライセンス
 
@@ -85,4 +85,4 @@ Mac・Windows・Linux のブラウザーでそのまま動きます。インス�
 
 ## 作者
 
-**jung0075-del** が作成しました。Copyright © 2026 jung0075-del. All rights reserved. [LICENSE.txt](LICENSE.txt) を参照してください。
+**jung0075-del** が作成しました。Copyright © 2026 jung0075-del. ブラウザー版は AGPL-3.0、Windows 版は [LICENSE.txt](LICENSE.txt) を参照してください。

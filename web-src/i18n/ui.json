@@ -1,0 +1,3512 @@
+{
+ "  이 기간 ": {
+  "en": " this period ",
+  "ja": " この期間 ",
+  "zh": " 本期間 "
+ },
+ " (남은 공간 ": {
+  "en": " (free ",
+  "ja": " (空き ",
+  "zh": " (剩餘空間 "
+ },
+ " (이미 있던 ": {
+  "en": " (existing ",
+  "ja": " (既存 ",
+  "zh": " (原有 "
+ },
+ " + 수집": {
+  "en": " + import",
+  "ja": " + 取り込み",
+  "zh": " + 匯入"
+ },
+ " - 선택’ 을 눌러 주세요.": {
+  "en": " - Select” on the taskbar.",
+  "ja": " - 選択」を押してください。",
+  "zh": " - 選取」。"
+ },
+ " · 구글 ": {
+  "en": " · Google ",
+  "ja": " · Google ",
+  "zh": " · Google "
+ },
+ " · 누적 ": {
+  "en": " · total ",
+  "ja": " · 累計 ",
+  "zh": " · 累計 "
+ },
+ " · 복사 ": {
+  "en": " · copied ",
+  "ja": " · コピー ",
+  "zh": " · 複製 "
+ },
+ " · 사진 ": {
+  "en": " · photos ",
+  "ja": " · 写真 ",
+  "zh": " · 相片 "
+ },
+ " · 새로 올림": {
+  "en": " · new",
+  "ja": " · 新規",
+  "zh": " · 新上傳"
+ },
+ " · 새로 올림 ": {
+  "en": " · new ",
+  "ja": " · 新規 ",
+  "zh": " · 新上傳 "
+ },
+ " · 실패 ": {
+  "en": " · failed ",
+  "ja": " · 失敗 ",
+  "zh": " · 失敗 "
+ },
+ " · 앨범 ": {
+  "en": " · albums ",
+  "ja": " · アルバム ",
+  "zh": " · 相簿 "
+ },
+ " · 올린 날 ": {
+  "en": " · uploaded ",
+  "ja": " · アップロード日 ",
+  "zh": " · 上傳日 "
+ },
+ " · 원본 ": {
+  "en": " · originals ",
+  "ja": " · 元ファイル ",
+  "zh": " · 原始檔 "
+ },
+ " · 이 PC 에서 WebView2 를 쓸 수 없음": {
+  "en": " · WebView2 unavailable on this PC",
+  "ja": " · この PC では WebView2 を使えません",
+  "zh": " · 此電腦無法使用 WebView2"
+ },
+ " · 있던 것 ": {
+  "en": " · existing ",
+  "ja": " · 既存 ",
+  "zh": " · 原有 "
+ },
+ " · 줄을 누르면 자세한 값이 보입니다": {
+  "en": " · click a row for details",
+  "ja": " · 行を押すと詳細",
+  "zh": " · 點一下列可看詳細數值"
+ },
+ " · 증가 ": {
+  "en": " · increase ",
+  "ja": " · 増加 ",
+  "zh": " · 增加 "
+ },
+ " · 처음 보임 ": {
+  "en": " · first seen ",
+  "ja": " · 初出 ",
+  "zh": " · 首次出現 "
+ },
+ " 기준": {
+  "en": " basis",
+  "ja": " 基準",
+  "zh": " 為準"
+ },
+ " 까지 이어서 ": {
+  "en": " continuing to ",
+  "ja": " まで継続 ",
+  "zh": " 持續到 "
+ },
+ " 끝 · ": {
+  "en": " done · ",
+  "ja": " 完了 · ",
+  "zh": " 完成 · "
+ },
+ " 늘었습니다": {
+  "en": " increase",
+  "ja": " 増加",
+  "zh": " 增加"
+ },
+ " 동안 · ": {
+  "en": " · ",
+  "ja": " · ",
+  "zh": " · "
+ },
+ " 동안 · 시간당 ": {
+  "en": " · per hour ",
+  "ja": " · 1時間あたり ",
+  "zh": " · 每小時 "
+ },
+ " 동안 사진이 ": {
+  "en": ": photos ",
+  "ja": ": 写真 ",
+  "zh": "：相片 "
+ },
+ " 동안의 기록": {
+  "en": " history",
+  "ja": " の記録",
+  "zh": " 的紀錄"
+ },
+ " 등 ": {
+  "en": " etc. ",
+  "ja": " など ",
+  "zh": " 等 "
+ },
+ " 삭제하면 되돌릴 수 없습니다.": {
+  "en": " Deletion cannot be undone.",
+  "ja": " 削除は元に戻せません。",
+  "zh": " 刪除後無法復原。"
+ },
+ " 시작": {
+  "en": " start",
+  "ja": " 開始",
+  "zh": " 開始"
+ },
+ " 썸네일을 만들지 않으므로 나중에 사진을 볼 수 없습니다.": {
+  "en": " No thumbnails will be made, so photos cannot be shown later.",
+  "ja": " サムネイルを作らないため、後で写真を表示できません。",
+  "zh": " 不會建立縮圖，之後將無法顯示相片。"
+ },
+ " 안에 있던 수집 횟수가 많은 순 · 같으면 연속으로 오래 있던 순": {
+  "en": ": most imports inside first · then longest streak",
+  "ja": ": 入っていた回数が多い順 · 同数は連続が長い順",
+  "zh": "：在榜次數多者優先 · 相同則連續較久者優先"
+ },
+ " 앨범이": {
+  "en": " albums",
+  "ja": " アルバム",
+  "zh": " 個相簿"
+ },
+ " 에 오래": {
+  "en": ": longest stay",
+  "ja": ": 長く滞在",
+  "zh": "：在榜最久"
+ },
+ " 에 있던 횟수": {
+  "en": ": times in",
+  "ja": ": 入った回数",
+  "zh": "：在榜次數"
+ },
+ " 에만 남습니다.": {
+  "en": " only.",
+  "ja": " にのみ残ります。",
+  "zh": " 內。"
+ },
+ " 이 남아 있습니다.": {
+  "en": " left.",
+  "ja": " 残っています。",
+  "zh": " 尚未處理。"
+ },
+ " 이름만 바뀐 것 같습니다. ": {
+  "en": "Looks renamed. ",
+  "ja": "名前が変わっただけのようです。",
+  "zh": "看起來只是改了名稱。"
+ },
+ " 이어 붙일 앨범": {
+  "en": " · album to join",
+  "ja": " · 結合するアルバム",
+  "zh": " · 要接續的相簿"
+ },
+ " 전부터 있었는데 이번에 처음 보인 사진 ": {
+  "en": " Existing photos first seen now: ",
+  "ja": " 以前からあり今回初めて見えた写真: ",
+  "zh": " 原本就有、這次才出現的相片："
+ },
+ " 조회됐습니다.": {
+  "en": " views.",
+  "ja": " 回閲覧。",
+  "zh": " 次瀏覽。"
+ },
+ " 지금 이력: 사진 ": {
+  "en": " Current history: photos ",
+  "ja": " 現在の履歴: 写真 ",
+  "zh": " 目前紀錄：相片 "
+ },
+ " 지웠다 다시 올렸거나 앨범에서 뺀 사진의 예전 조회 ": {
+  "en": " Old views of re-uploaded / removed photos: ",
+  "ja": " 再アップロード・除外した写真の以前の閲覧: ",
+  "zh": " 重新上傳或移出相片的舊瀏覽："
+ },
+ " 테이크아웃": {
+  "en": " Takeout",
+  "ja": " エクスポート",
+  "zh": " 匯出"
+ },
+ " 통계에 넣기": {
+  "en": " · include in stats",
+  "ja": " · 統計に含める",
+  "zh": " · 納入統計"
+ },
+ " 파일": {
+  "en": " file",
+  "ja": " ファイル",
+  "zh": " 檔案"
+ },
+ " 폴더 경로": {
+  "en": " folder path",
+  "ja": " フォルダのパス",
+  "zh": " 資料夾路徑"
+ },
+ " 폴더 바꾸기": {
+  "en": " · change folder",
+  "ja": " フォルダの変更",
+  "zh": " · 變更資料夾"
+ },
+ " 폴더를 고르세요. 지금 들어 있는 파일을 그곳으로 옮기고, 앞으로 그곳에 씁니다.": {
+  "en": " folder: choose a new one. Files are moved there and written there from now on.",
+  "ja": " フォルダを選んでください。ファイルを移動し、以後そこに保存します。",
+  "zh": " 資料夾：請選擇新位置。現有檔案會移過去，之後也寫到那裡。"
+ },
+ " 폴더를 옮겼습니다 · 파일 ": {
+  "en": " folder moved · files ",
+  "ja": " フォルダを移動 · ファイル ",
+  "zh": " 資料夾已移動 · 檔案 "
+ },
+ " 휴지통보다 크면 윈도우가 완전히 지울지 한 번 더 묻습니다.": {
+  "en": " If larger than the Recycle Bin, Windows asks once more.",
+  "ja": " ごみ箱より大きい場合は Windows がもう一度確認します。",
+  "zh": " 若超過資源回收筒容量，Windows 會再確認一次。"
+ },
+ "% 같음 ": {
+  "en": "% same ",
+  "ja": "% 同じ ",
+  "zh": "% 相同 "
+ },
+ "% 속도입니다": {
+  "en": "% of the pace",
+  "ja": "% の速さ",
+  "zh": "% 的速度"
+ },
+ "% 지점 · ": {
+  "en": "% point · ",
+  "ja": "% 地点 · ",
+  "zh": "% 位置 · "
+ },
+ "%가 같습니다": {
+  "en": "% identical",
+  "ja": "% が同じ",
+  "zh": "% 相同"
+ },
+ "%는 앨범을 넘기며 함께 오른 것으로 추정합니다.": {
+  "en": "% is estimated as scrolling through the album.",
+  "ja": "% はアルバムをめくって一緒に増えた分と推定。",
+  "zh": "% 推測是翻閱相簿時一起增加的。"
+ },
+ "%입니다.": {
+  "en": "%.",
+  "ja": "% です。",
+  "zh": "%。"
+ },
+ ") 동안 누적이 ": {
+  "en": "): total changed by ",
+  "ja": ") の間に累計が ",
+  "zh": ") 期間累計 "
+ },
+ ")는 그대로 남습니다.": {
+  "en": ") is kept.",
+  "ja": ") はそのまま残ります。",
+  "zh": ") 會保留。"
+ },
+ ")는 앨범과 같은 사진이 또 들어 있어 합계에서 뺍니다. ‘앨범’에서 켤 수 있습니다.": {
+  "en": ") holds photos that are also in albums, so it is left out of totals. Turn on in Albums.",
+  "ja": ") はアルバムと同じ写真を含むため合計から除外。「アルバム」で有効にできます。",
+  "zh": ") 與相簿內相片重複，因此不計入合計。可在「相簿」開啟。"
+ },
+ ")보다 큽니다.": {
+  "en": ").",
+  "ja": " より大きいです。",
+  "zh": ") 大。"
+ },
+ ")은 그 안의 ‘적재’ 폴더로 모읍니다.": {
+  "en": ") goes to its “archive” subfolder.",
+  "ja": ") はその中の「蓄積」フォルダへ。",
+  "zh": ") 會集中到其中的「封存」資料夾。"
+ },
+ ")이 그때 구글 값 합계(": {
+  "en": ") vs Google sum then (",
+  "ja": ") / 当時の Google 合計 (",
+  "zh": ") / 當時 Google 合計 ("
+ },
+ "+ 번호 (받을 때마다 1씩 올라감)": {
+  "en": "+ number (goes up by 1 each download)",
+  "ja": "+ 番号（受信ごとに 1 ずつ増加）",
+  "zh": "+ 編號（每次下載加 1）"
+ },
+ "/초": {
+  "en": "/s",
+  "ja": "/秒",
+  "zh": "/秒"
+ },
+ "1,000장까지": {
+  "en": "up to 1,000",
+  "ja": "1,000 枚まで",
+  "zh": "最多 1,000 張"
+ },
+ "1. 개요": {
+  "en": "1. Overview",
+  "ja": "1. 概要",
+  "zh": "1. 總覽"
+ },
+ "10. 설정 · 도움말": {
+  "en": "10. Settings · Help",
+  "ja": "10. 設定 · ヘルプ",
+  "zh": "10. 設定 · 說明"
+ },
+ "1위": {
+  "en": "No. 1",
+  "ja": "1位",
+  "zh": "第 1 名"
+ },
+ "1위를 오래": {
+  "en": "Longest at No. 1",
+  "ja": "1位が長い",
+  "zh": "第 1 名最久"
+ },
+ "1위였던 수집 횟수가 많은 순": {
+  "en": "Most imports at No. 1",
+  "ja": "1位だった回数が多い順",
+  "zh": "第 1 名次數多者優先"
+ },
+ "1차 ~ ": {
+  "en": "#1 ~ ",
+  "ja": "1回目 ~ ",
+  "zh": "第 1 次 ~ "
+ },
+ "1차~": {
+  "en": "#1~",
+  "ja": "1回目~",
+  "zh": "第 1 次~"
+ },
+ "1차부터 선이 그려지며 사진이 순위 자리로 오르내립니다 · 속도는 순위 레이스에서 고릅니다": {
+  "en": "Lines are drawn from the first import and photos move to their rank · speed is set in Rank race",
+  "ja": "1回目から線が描かれ、写真が順位の位置へ移動します · 速度はランキングレースで選択",
+  "zh": "從第 1 次開始畫線，相片會移到名次位置 · 速度在排名競賽中選擇"
+ },
+ "2. 수집 비교": {
+  "en": "2. Compare",
+  "ja": "2. 取り込み比較",
+  "zh": "2. 匯入比較"
+ },
+ "20GB 쯤이면 20분 넘게 걸릴 수 있습니다. 받는 동안 다른 화면을 보셔도 되고, 위쪽에 진행률이 보입니다. 로그인 정보는 이 PC 의 ": {
+  "en": "About 20 GB can take over 20 minutes. You can use other screens; progress shows at the top. Sign-in data stays on this PC in ",
+  "ja": "20GB ほどで 20 分以上かかることがあります。他の画面を見ていても構いません（上部に進行状況）。ログイン情報はこの PC の ",
+  "zh": "約 20GB 可能需要 20 分鐘以上。期間可以看其他畫面，上方會顯示進度。登入資訊只留在這台電腦的 "
+ },
+ "3. 수집별 표": {
+  "en": "3. By import",
+  "ja": "3. 取り込み別の表",
+  "zh": "3. 各次匯入表"
+ },
+ "300장 더 보기": {
+  "en": "Show 300 more",
+  "ja": "さらに 300 枚",
+  "zh": "再顯示 300 張"
+ },
+ "4. 순위": {
+  "en": "4. Rankings",
+  "ja": "4. ランキング",
+  "zh": "4. 排名"
+ },
+ "5. 사진": {
+  "en": "5. Photos",
+  "ja": "5. 写真",
+  "zh": "5. 相片"
+ },
+ "6. 앨범": {
+  "en": "6. Albums",
+  "ja": "6. アルバム",
+  "zh": "6. 相簿"
+ },
+ "7. 가져오기": {
+  "en": "7. Import",
+  "ja": "7. 取り込み",
+  "zh": "7. 匯入"
+ },
+ "8. 수집 이력": {
+  "en": "8. History",
+  "ja": "8. 取り込み履歴",
+  "zh": "8. 匯入紀錄"
+ },
+ "9. 로그 · 진단": {
+  "en": "9. Logs · Diagnostics",
+  "ja": "9. ログ · 診断",
+  "zh": "9. 記錄 · 診斷"
+ },
+ "Top 50 순위표": {
+  "en": "Top 50",
+  "ja": "Top 50 ランキング",
+  "zh": "前 50 名"
+ },
+ "Top 50 순위표 · ": {
+  "en": "Top 50 · ",
+  "ja": "Top 50 ランキング · ",
+  "zh": "前 50 名 · "
+ },
+ "Top 50 에서 빠진 사진 ": {
+  "en": "Dropped out of Top 50: ",
+  "ja": "Top 50 から外れた写真 ",
+  "zh": "跌出前 50 名的相片 "
+ },
+ "as-is → to-be 비교": {
+  "en": "as-is → to-be",
+  "ja": "as-is → to-be 比較",
+  "zh": "as-is → to-be 比較"
+ },
+ "as-is 누적 · ": {
+  "en": "as-is total · ",
+  "ja": "as-is 累計 · ",
+  "zh": "as-is 累計 · "
+ },
+ "as-is 때 이미 올려져 있었지만 그 수집에는 안 보였던 사진입니다 (그때 zip 이 빠졌던 경우). 처음 보인 때의 값은 증가로 세지 않고, 그 뒤에 늘어난 만큼만 증감에 넣습니다.": {
+  "en": "Already uploaded at as-is but not visible in that import (a zip was missing). The first value is not counted; only later growth is.",
+  "ja": "as-is 時点でアップロード済みでしたが、その取り込みでは見えなかった写真（zip 欠落）。初出の値は増加に数えず、その後の増加分だけ数えます。",
+  "zh": "as-is 當時已上傳，但該次匯入沒出現（少了 zip）。首次出現的數值不算增加，只計之後增加的部分。"
+ },
+ "as-is 수집 뒤에 구글포토에 올린 사진입니다. as-is 는 0으로 봅니다.": {
+  "en": "Uploaded after the as-is import. as-is is treated as 0.",
+  "ja": "as-is の後にアップロードした写真。as-is は 0 とみなします。",
+  "zh": "as-is 之後才上傳的相片，as-is 視為 0。"
+ },
+ "as-is 수집에 zip 이 빠져 그때는 안 보였던 사진입니다. 값을 모르니 to-be 값을 as-is 에 채워 넣고 증가로 세지 않았습니다. 그래서 as-is 누적(": {
+  "en": "Not visible at as-is because a zip was missing. The to-be value was copied to as-is and not counted as growth. So as-is total (",
+  "ja": "as-is で zip が欠けて見えなかった写真。値が不明なため to-be の値を as-is に入れ、増加には数えていません。そのため as-is 累計 (",
+  "zh": "as-is 時因少了 zip 而沒出現。數值不明，因此把 to-be 的值填入 as-is，不算增加。所以 as-is 累計 ("
+ },
+ "to-be 누적 · ": {
+  "en": "to-be total · ",
+  "ja": "to-be 累計 · ",
+  "zh": "to-be 累計 · "
+ },
+ "to-be 누적 − as-is 누적이 큰 순서입니다.": {
+  "en": "Sorted by to-be total − as-is total.",
+  "ja": "to-be 累計 − as-is 累計が大きい順。",
+  "zh": "依 to-be 累計 − as-is 累計由大到小。"
+ },
+ "to-be 수집에 없는 사진입니다 (앨범에서 뺐거나 지움). 누적은 마지막으로 본 값으로 둡니다.": {
+  "en": "Not in the to-be import (removed or deleted). Total keeps the last seen value.",
+  "ja": "to-be の取り込みにない写真（除外または削除）。累計は最後に見た値のまま。",
+  "zh": "to-be 匯入中沒有的相片（已移出或刪除）。累計維持最後看到的數值。"
+ },
+ "to-be 수집의 누적 순위 1~50위입니다. ▲▼ 는 as-is 수집 때의 순위와 비교한 것, NEW 는 as-is 때 50위 밖이거나 없던 사진입니다. 같은 누적이면 같은 순위입니다.": {
+  "en": "Top 1–50 by total at to-be. ▲▼ compares with the as-is rank; NEW was outside 50 or absent. Equal totals share a rank.",
+  "ja": "to-be 時点の累計 1〜50 位。▲▼ は as-is の順位との比較、NEW は 50 位圏外または無かった写真。同じ累計は同順位。",
+  "zh": "to-be 當時累計第 1～50 名。▲▼ 為與 as-is 名次相比，NEW 為當時在 50 名外或不存在。累計相同則同名次。"
+ },
+ "zip 안의 사진별 조회수만 읽습니다. 압축을 풀지 않습니다.": {
+  "en": "Only the per-photo view counts in the zip are read. Nothing is unzipped.",
+  "ja": "zip 内の写真ごとの閲覧数だけを読みます。解凍はしません。",
+  "zh": "只讀取 zip 內各相片的瀏覽次數，不會解壓縮。"
+ },
+ "zip, 2GB 로 만들어 모두 한 폴더에 받습니다.": {
+  "en": "Create as zip, 2 GB, and download everything into one folder.",
+  "ja": "zip・2GB で作成し、すべて 1 つのフォルダに保存します。",
+  "zh": "以 zip、2GB 建立，全部下載到同一個資料夾。"
+ },
+ "‘Google 포토’만 고릅니다.": {
+  "en": "Select only “Google Photos”.",
+  "ja": "「Google フォト」だけを選びます。",
+  "zh": "只選「Google 相簿」。"
+ },
+ "‘골라 본 조회’란?": {
+  "en": "What is “picked views”?",
+  "ja": "「選んで見た閲覧」とは？",
+  "zh": "什麼是「特意點看的瀏覽」？"
+ },
+ "‘구글 값 합계’는 테이크아웃에 적힌 숫자를 그대로 더한 것이라, 빠진 zip 이 있으면 적게 나옵니다. ‘장부 누적’은 같은 사진을 이어서 계산한 값입니다.": {
+  "en": "“Google sum” adds the numbers in Takeout as they are, so it is lower when a zip is missing. “Ledger total” follows each photo across imports.",
+  "ja": "「Google 合計」はエクスポートの数値をそのまま足したもので、zip が欠けると少なくなります。「台帳累計」は同じ写真を継続して数えた値です。",
+  "zh": "「Google 合計」是把匯出資料中的數字直接相加，少了 zip 就會偏低。「帳本累計」是同一張相片連續計算的數值。"
+ },
+ "‘모든 사진 앨범 포함됨’을 눌러 보고 싶은 앨범만 고릅니다. 달마다 같은 앨범을 고르면 추세가 끊기지 않습니다.": {
+  "en": "Click “All photo albums included” and pick only the albums you want. Picking the same album each month keeps the trend continuous.",
+  "ja": "「すべてのフォト アルバムが含まれます」を押して見たいアルバムだけ選びます。毎月同じアルバムを選ぶと推移が途切れません。",
+  "zh": "按「已納入所有相簿」，只選想看的相簿。每月選同一個相簿，趨勢才不會中斷。"
+ },
+ "’ 과 사진 ": {
+  "en": "” and photos ",
+  "ja": "」と写真 ",
+  "zh": "」與相片 "
+ },
+ "’ 수집을 마쳤습니다.": {
+  "en": "” imported.",
+  "ja": "」の取り込みが完了しました。",
+  "zh": "」匯入完成。"
+ },
+ "’ 앨범) ": {
+  "en": "” album) ",
+  "ja": "」アルバム) ",
+  "zh": "」相簿) "
+ },
+ "’ 에 이력이 들어 있습니다. 지금 자료를 그 위에 옮기지 않고, 그 폴더의 자료를 쓰도록 바꿀 수 있습니다.": {
+  "en": "” already holds history. You can switch to that folder's data instead of moving the current data over it.",
+  "ja": "」に履歴があります。現在のデータを上書きせず、そのフォルダのデータを使うよう切り替えられます。",
+  "zh": "」內已有紀錄。可以改用該資料夾的資料，而不把目前資料蓋過去。"
+ },
+ "’ 에 이어 붙입니다. 자료는 그대로 두고 묶어서 보는 것이라 언제든 되돌릴 수 있습니다.": {
+  "en": "”. Data is untouched and only viewed together, so you can undo anytime.",
+  "ja": "」に結合します。データはそのままでまとめて表示するだけなので、いつでも戻せます。",
+  "zh": "」。資料不變，只是合併顯示，隨時可以復原。"
+ },
+ "’ 으로 이미 수집했습니다. 다시 수집하면 그 이력을 새로 읽은 값으로 바꿉니다. (두 번 더해지지 않습니다)": {
+  "en": "” was already imported. Importing again replaces that entry with the new reading (not added twice).",
+  "ja": "」として取り込み済みです。再度取り込むとその履歴を新しい値に置き換えます（二重加算されません）。",
+  "zh": "」已匯入過。再次匯入會以新讀到的數值取代該筆紀錄（不會重複累加）。"
+ },
+ "’ 의 기록을 ‘": {
+  "en": "” → join into “",
+  "ja": "」の記録を「",
+  "zh": "」的紀錄接到「"
+ },
+ "’ 의 원본 ": {
+  "en": "”: originals ",
+  "ja": "」の元ファイル ",
+  "zh": "」的原始檔 "
+ },
+ "’ 이(가) 들어간 사진만": {
+  "en": "” in the name only",
+  "ja": "」を含む写真のみ",
+  "zh": "」的相片"
+ },
+ "’ 입니다.": {
+  "en": "”.",
+  "ja": "」です。",
+  "zh": "」。"
+ },
+ "’ 통계는 저장했고, 썸네일은 만들다가 멈췄습니다.": {
+  "en": "”: stats saved; thumbnails stopped midway.",
+  "ja": "」統計は保存済み、サムネイルは途中で停止。",
+  "zh": "」統計已儲存，縮圖製作中途停止。"
+ },
+ "’ 통계를 뺍니다. 아래 ‘지운 이력’에서 되살릴 수 있습니다.": {
+  "en": "”: stats will be removed. Restore under Deleted history.",
+  "ja": "」の統計を除きます。下の「削除した履歴」で復元できます。",
+  "zh": "」的統計會移除。可在下方「已刪除的紀錄」還原。"
+ },
+ "” 찾은 결과": {
+  "en": "” results",
+  "ja": "」の検索結果",
+  "zh": "」的搜尋結果"
+ },
+ "① 구글 로그인 창 열기": {
+  "en": "① Open Google sign-in window",
+  "ja": "① Google ログイン画面を開く",
+  "zh": "① 開啟 Google 登入視窗"
+ },
+ "② 최신 테이크아웃 받기": {
+  "en": "② Download latest Takeout",
+  "ja": "② 最新のエクスポートを受信",
+  "zh": "② 下載最新匯出"
+ },
+ "② 최신 테이크아웃 받기 + 수집": {
+  "en": "② Download latest Takeout + import",
+  "ja": "② 最新のエクスポートを受信 + 取り込み",
+  "zh": "② 下載最新匯出 + 匯入"
+ },
+ "⓪ 신청 화면 열기": {
+  "en": "⓪ Open request page",
+  "ja": "⓪ 申請画面を開く",
+  "zh": "⓪ 開啟申請頁面"
+ },
+ "▲ 오름 · ▼ 내림 · NEW 새로 들어옴 (같은 누적이면 같은 순위)": {
+  "en": "▲ up · ▼ down · NEW entered (equal totals share a rank)",
+  "ja": "▲ 上昇 · ▼ 下降 · NEW 新規（同じ累計は同順位）",
+  "zh": "▲ 上升 · ▼ 下降 · NEW 新進榜（累計相同則同名次）"
+ },
+ "▶ 를 누르면 1차부터 ": {
+  "en": "Press ▶ to see ranks change from #1 to #",
+  "ja": "▶ を押すと 1回目から ",
+  "zh": "按 ▶ 可看從第 1 次到第 "
+ },
+ "▶ 재생": {
+  "en": "▶ Play",
+  "ja": "▶ 再生",
+  "zh": "▶ 播放"
+ },
+ "▶ 흐름 재생 (순위 레이스와 같이)": {
+  "en": "▶ Play flow (with rank race)",
+  "ja": "▶ 推移を再生（ランキングレースと一緒に）",
+  "zh": "▶ 播放變化（與排名競賽同步）"
+ },
+ "❚❚ 멈춤": {
+  "en": "❚❚ Pause",
+  "ja": "❚❚ 停止",
+  "zh": "❚❚ 暫停"
+ },
+ "가장 긴 연속": {
+  "en": "Longest streak",
+  "ja": "最長の連続",
+  "zh": "最長連續"
+ },
+ "가장 많이 본 것: ": {
+  "en": "Most viewed: ",
+  "ja": "最も見られたもの: ",
+  "zh": "最多人看："
+ },
+ "가장 많이 본 사진": {
+  "en": "Most viewed photos",
+  "ja": "最も見られた写真",
+  "zh": "最多人看的相片"
+ },
+ "가장 적게 늘어난 구간": {
+  "en": "Smallest step",
+  "ja": "最も増加が少ない区間",
+  "zh": "增加最少的區間"
+ },
+ "가장 적게 오른 사진도 +": {
+  "en": "Even the least-raised photo: +",
+  "ja": "最も増加が少ない写真でも +",
+  "zh": "增加最少的相片也 +"
+ },
+ "가장 최근에 올린 사진": {
+  "en": "Latest uploads",
+  "ja": "最近アップロードした写真",
+  "zh": "最近上傳的相片"
+ },
+ "가져오기": {
+  "en": "Import",
+  "ja": "取り込み",
+  "zh": "匯入"
+ },
+ "간격": {
+  "en": "Interval",
+  "ja": "間隔",
+  "zh": "間隔"
+ },
+ "같은 사진은 이번 값에서 지난 값을 뺀 만큼만 더합니다. 여러 번 수집해도 부풀지 않습니다.": {
+  "en": "A photo adds only this value minus the last one. Importing many times never inflates it.",
+  "ja": "同じ写真は今回の値から前回の値を引いた分だけ足します。何度取り込んでも水増しされません。",
+  "zh": "同一張相片只加上本次減去上次的差值，匯入多次也不會灌水。"
+ },
+ "같은 사진은 지난 수집보다 늘어난 만큼만 더합니다. 하루에 여러 번 수집해도 부풀지 않습니다.": {
+  "en": "A photo adds only its growth since the last import. Several imports a day never inflate it.",
+  "ja": "同じ写真は前回より増えた分だけ足します。1 日に何度取り込んでも水増しされません。",
+  "zh": "同一張相片只加上比上次多的部分，一天匯入多次也不會灌水。"
+ },
+ "같은 앨범 — 이어서 누적": {
+  "en": "Same album — continue totals",
+  "ja": "同じアルバム — 累計を継続",
+  "zh": "同一相簿 — 接續累計"
+ },
+ "같은 앨범입니다": {
+  "en": "Same album",
+  "ja": "同じアルバムです",
+  "zh": "是同一相簿"
+ },
+ "개": {
+  "en": "",
+  "ja": "個",
+  "zh": " 個"
+ },
+ "개 · ": {
+  "en": " · ",
+  "ja": "個 · ",
+  "zh": " 個 · "
+ },
+ "개 · 사진 ": {
+  "en": " · photos ",
+  "ja": "個 · 写真 ",
+  "zh": " 個 · 相片 "
+ },
+ "개 — ": {
+  "en": " — ",
+  "ja": "個 — ",
+  "zh": " 個 — "
+ },
+ "개 → ": {
+  "en": " → ",
+  "ja": "個 → ",
+  "zh": " 個 → "
+ },
+ "개 앨범이": {
+  "en": " albums",
+  "ja": "個のアルバム",
+  "zh": " 個相簿"
+ },
+ "개(": {
+  "en": " (",
+  "ja": "個(",
+  "zh": " 個("
+ },
+ "개, ": {
+  "en": ", ",
+  "ja": "個, ",
+  "zh": " 個、"
+ },
+ "개가 빠진 수집입니다": {
+  "en": " zip(s) missing in this import",
+  "ja": "個欠けた取り込みです",
+  "zh": " 個 zip 缺漏的匯入"
+ },
+ "개는 건드리지 않습니다.": {
+  "en": " untouched.",
+  "ja": "個は変更しません。",
+  "zh": " 個不會變動。"
+ },
+ "개는 다시 시도하지 않고 건너뜁니다. 코덱을 설치했다면 ": {
+  "en": " skipped, not retried. If you installed a codec, ",
+  "ja": "個は再試行せずスキップします。コーデックを入れた場合は ",
+  "zh": " 個不再重試而略過。若已安裝編解碼器，"
+ },
+ "개는 열 수 없었습니다.": {
+  "en": " could not be opened.",
+  "ja": "個は開けませんでした。",
+  "zh": " 個無法開啟。"
+ },
+ "개를 만들었습니다": {
+  "en": " created",
+  "ja": "個を作成しました",
+  "zh": " 個已建立"
+ },
+ "개를 브라우저로 만들었습니다.": {
+  "en": " created with the browser.",
+  "ja": "個をブラウザで作成しました。",
+  "zh": " 個已用瀏覽器建立。"
+ },
+ "개요": {
+  "en": "Overview",
+  "ja": "概要",
+  "zh": "總覽"
+ },
+ "건": {
+  "en": "",
+  "ja": "件",
+  "zh": " 筆"
+ },
+ "건 · 판정표 ": {
+  "en": " · verdict tables ",
+  "ja": "件 · 判定表 ",
+  "zh": " 筆 · 判定表 "
+ },
+ "건 있습니다. ": {
+  "en": " found. ",
+  "ja": "件あります。",
+  "zh": " 筆。"
+ },
+ "고르기": {
+  "en": "Choose",
+  "ja": "選択",
+  "zh": "選擇"
+ },
+ "골라 본": {
+  "en": "Picked",
+  "ja": "選んで見た",
+  "zh": "特意點看"
+ },
+ "골라 본 (추정)": {
+  "en": "Picked (est.)",
+  "ja": "選んで見た（推定）",
+  "zh": "特意點看（推測）"
+ },
+ "골라 본 순 (추정)": {
+  "en": "By picked (est.)",
+  "ja": "選んで見た順（推定）",
+  "zh": "依特意點看（推測）"
+ },
+ "골라 본 조회 (추정)": {
+  "en": "Picked views (est.)",
+  "ja": "選んで見た閲覧（推定）",
+  "zh": "特意點看的瀏覽（推測）"
+ },
+ "과 같음": {
+  "en": " same",
+  "ja": " と同じ",
+  "zh": " 相同"
+ },
+ "구간": {
+  "en": "Intervals",
+  "ja": "区間",
+  "zh": "區間"
+ },
+ "구글 값 합계": {
+  "en": "Google sum",
+  "ja": "Google 合計",
+  "zh": "Google 合計"
+ },
+ "구글 값 합계 ": {
+  "en": "Google sum ",
+  "ja": "Google 合計 ",
+  "zh": "Google 合計 "
+ },
+ "구글 값 합계는 테이크아웃에 적힌 그대로, 장부 누적은 같은 사진을 이어서 센 값입니다": {
+  "en": "Google sum = numbers as written in Takeout; ledger total = each photo followed across imports",
+  "ja": "Google 合計はエクスポートの値そのまま、台帳累計は同じ写真を継続して数えた値",
+  "zh": "Google 合計為匯出資料原樣相加；帳本累計為同一相片連續計算"
+ },
+ "구글 테이크아웃 받는 법": {
+  "en": "How to get a Google Takeout",
+  "ja": "Google データ エクスポートの受け取り方",
+  "zh": "如何取得 Google 匯出"
+ },
+ "구글이 공식으로 알려 주는 값이 아니라 숫자의 모양을 보고 계산한 값입니다. 정확한 횟수보다 순위를 보는 데 쓰세요.": {
+  "en": "Not an official Google figure; computed from the shape of the numbers. Use it for ranking rather than exact counts.",
+  "ja": "Google の公式値ではなく数値の形から計算した値です。正確な回数より順位を見るのに使ってください。",
+  "zh": "這不是 Google 官方數值，而是依數字形狀推算。請用來看排名，而非精確次數。"
+ },
+ "구글이 세는 누적 값입니다.": {
+  "en": "Google's cumulative count.",
+  "ja": "Google が数える累計値です。",
+  "zh": "Google 計算的累計值。"
+ },
+ "구글테이크아웃-사진공유 가져오기 메뉴얼": {
+  "en": "Google Takeout — shared album import guide",
+  "ja": "Google データ エクスポート — 共有アルバム取り込みマニュアル",
+  "zh": "Google 匯出 — 共享相簿匯入手冊"
+ },
+ "구글포토 조회수 분석 · ": {
+  "en": "Google Photos view analysis · ",
+  "ja": "Google フォト閲覧数分析 · ",
+  "zh": "Google 相簿瀏覽次數分析 · "
+ },
+ "구글포토에서 열기": {
+  "en": "Open in Google Photos",
+  "ja": "Google フォトで開く",
+  "zh": "在 Google 相簿開啟"
+ },
+ "구분 글자": {
+  "en": "Separator",
+  "ja": "区切り文字",
+  "zh": "分隔字元"
+ },
+ "그 폴더 자료 쓰기": {
+  "en": "Use that folder's data",
+  "ja": "そのフォルダのデータを使う",
+  "zh": "改用該資料夾的資料"
+ },
+ "그 폴더에 이미 자료가 있습니다": {
+  "en": "That folder already has data",
+  "ja": "そのフォルダにはすでにデータがあります",
+  "zh": "該資料夾已有資料"
+ },
+ "그 폴더에 있던 적재 파일(": {
+  "en": "Archive files already there (",
+  "ja": "そのフォルダにあった蓄積ファイル (",
+  "zh": "該資料夾原有的封存檔 ("
+ },
+ "그 폴더의 다른 파일 ": {
+  "en": "Other files there: ",
+  "ja": "そのフォルダの他のファイル ",
+  "zh": "該資料夾的其他檔案 "
+ },
+ "그대로인 사진 ": {
+  "en": "Unchanged photos ",
+  "ja": "変化なしの写真 ",
+  "zh": "沒有變化的相片 "
+ },
+ "그동안 늘어난 조회": {
+  "en": "Views gained",
+  "ja": "その間に増えた閲覧",
+  "zh": "期間增加的瀏覽"
+ },
+ "그림 없음": {
+  "en": "No image",
+  "ja": "画像なし",
+  "zh": "沒有圖片"
+ },
+ "글꼴: Pretendard (SIL Open Font License 1.1)": {
+  "en": "Font: Pretendard (SIL Open Font License 1.1)",
+  "ja": "フォント: Pretendard (SIL Open Font License 1.1)",
+  "zh": "字型：Pretendard (SIL Open Font License 1.1)"
+ },
+ "급상승": {
+  "en": "Surging",
+  "ja": "急上昇",
+  "zh": "快速上升"
+ },
+ "급상승 ": {
+  "en": "Surging ",
+  "ja": "急上昇 ",
+  "zh": "快速上升 "
+ },
+ "기간": {
+  "en": "Period",
+  "ja": "期間",
+  "zh": "期間"
+ },
+ "기다림": {
+  "en": "Waiting",
+  "ja": "待機",
+  "zh": "等待"
+ },
+ "기본 위치로 (": {
+  "en": "To default (",
+  "ja": "既定の場所へ (",
+  "zh": "回到預設位置 ("
+ },
+ "기준": {
+  "en": "Basis",
+  "ja": "基準",
+  "zh": "基準"
+ },
+ "기준 (as-is)": {
+  "en": "Base (as-is)",
+  "ja": "基準 (as-is)",
+  "zh": "基準 (as-is)"
+ },
+ "기준 날짜": {
+  "en": "Sort date",
+  "ja": "基準日",
+  "zh": "基準日期"
+ },
+ "꾸준히 늘어남": {
+  "en": "Steady growth",
+  "ja": "着実に増加",
+  "zh": "穩定增加"
+ },
+ "끄면 아직 안 받은 ‘다운로드’ 패키지만 순서대로 받습니다": {
+  "en": "Off: only packages not yet downloaded (“Download”) are fetched, in order",
+  "ja": "オフ: 未受信（「ダウンロード」）のパッケージだけを順に受信",
+  "zh": "關閉時：只依序下載尚未下載（「下載」）的套件"
+ },
+ "내려받기 끝": {
+  "en": "Download done",
+  "ja": "ダウンロード完了",
+  "zh": "下載完成"
+ },
+ "내려받는 중": {
+  "en": "Downloading",
+  "ja": "ダウンロード中",
+  "zh": "下載中"
+ },
+ "내려받는 중 · 2 / 3 파일": {
+  "en": "Downloading · 2 / 3 files",
+  "ja": "ダウンロード中 · 2 / 3 ファイル",
+  "zh": "下載中 · 2 / 3 個檔案"
+ },
+ "내용": {
+  "en": "Details",
+  "ja": "内容",
+  "zh": "內容"
+ },
+ "년 ": {
+  "en": "-",
+  "ja": "年 ",
+  "zh": " 年 "
+ },
+ "누군가 앨범을 끝까지 넘겨 봤거나 앨범 전체가 한꺼번에 불러와진 것으로 보입니다.": {
+  "en": "Someone seems to have scrolled the whole album, or it loaded all at once.",
+  "ja": "誰かがアルバムを最後までめくったか、全体が一度に読み込まれたようです。",
+  "zh": "似乎有人把相簿翻到底，或整個相簿一次載入。"
+ },
+ "누군가 앨범을 처음부터 끝까지 넘겨 본 흔적입니다. 이런 구간은 ‘증가 Top’ 보다 ‘급상승’ 이 진짜 많이 본 사진을 보여 줍니다.": {
+  "en": "Trace of someone scrolling the whole album. In such intervals “Surging” shows the truly viewed photos better than “Top growth”.",
+  "ja": "誰かがアルバムを最初から最後までめくった跡です。こうした区間は「増加 Top」より「急上昇」が本当によく見られた写真を示します。",
+  "zh": "有人把相簿從頭翻到尾的痕跡。這種區間「快速上升」比「增加 Top」更能反映真正多人看的相片。"
+ },
+ "누적": {
+  "en": "Total",
+  "ja": "累計",
+  "zh": "累計"
+ },
+ "누적 ": {
+  "en": "Total ",
+  "ja": "累計 ",
+  "zh": "累計 "
+ },
+ "누적 순위": {
+  "en": "Rank by total",
+  "ja": "累計順位",
+  "zh": "累計排名"
+ },
+ "누적 순위 흐름": {
+  "en": "Rank flow",
+  "ja": "累計順位の推移",
+  "zh": "累計排名變化"
+ },
+ "누적 순위 흐름 차트": {
+  "en": "Rank flow chart",
+  "ja": "累計順位の推移チャート",
+  "zh": "累計排名變化圖"
+ },
+ "누적 조회 · 한 장 평균": {
+  "en": "Total views · avg per photo",
+  "ja": "累計閲覧 · 1 枚平均",
+  "zh": "累計瀏覽 · 每張平均"
+ },
+ "누적 조회수": {
+  "en": "Total views",
+  "ja": "累計閲覧数",
+  "zh": "累計瀏覽次數"
+ },
+ "누적 조회수 순": {
+  "en": "By total views",
+  "ja": "累計閲覧数順",
+  "zh": "依累計瀏覽次數"
+ },
+ "누적 조회수 순위가 수집마다 어떻게 바뀌었는지": {
+  "en": "How ranks by total views changed with each import",
+  "ja": "累計閲覧数の順位が取り込みごとにどう変わったか",
+  "zh": "累計瀏覽次數排名在每次匯入後的變化"
+ },
+ "눌러서 정렬": {
+  "en": "Click to sort",
+  "ja": "押して並べ替え",
+  "zh": "點一下排序"
+ },
+ "느리게": {
+  "en": "Slow",
+  "ja": "ゆっくり",
+  "zh": "慢"
+ },
+ "늘어난 구간": {
+  "en": "Growth intervals",
+  "ja": "増えた区間",
+  "zh": "有增加的區間"
+ },
+ "늘어난 조회": {
+  "en": "Views gained",
+  "ja": "増えた閲覧",
+  "zh": "增加的瀏覽"
+ },
+ "다 받으면 바로 수집 (원본 zip 은 그대로 둠)": {
+  "en": "Import right after download (original zips are kept)",
+  "ja": "受信後すぐ取り込む（元の zip は残す）",
+  "zh": "下載完立即匯入（保留原始 zip）"
+ },
+ "다른 앨범에 이어 붙이기": {
+  "en": "Join to another album",
+  "ja": "別のアルバムに結合",
+  "zh": "接到其他相簿"
+ },
+ "다른 앨범입니다": {
+  "en": "Different album",
+  "ja": "別のアルバムです",
+  "zh": "是不同相簿"
+ },
+ "다시 나누기": {
+  "en": "Split again",
+  "ja": "分け直す",
+  "zh": "重新分開"
+ },
+ "다시 나눴습니다": {
+  "en": "Split again",
+  "ja": "分け直しました",
+  "zh": "已重新分開"
+ },
+ "다시 수집으로 바뀐 것: 사진 ": {
+  "en": "Changed by re-import: photos ",
+  "ja": "再取り込みで変わったもの: 写真 ",
+  "zh": "重新匯入後的變動：相片 "
+ },
+ "다시 시도하게 하기": {
+  "en": "Allow retry",
+  "ja": "再試行させる",
+  "zh": "允許重試"
+ },
+ "다시 올림 포함": {
+  "en": "incl. re-uploaded",
+  "ja": "再アップロードを含む",
+  "zh": "含重新上傳"
+ },
+ "다시 읽기": {
+  "en": "Re-read",
+  "ja": "再読み込み",
+  "zh": "重新讀取"
+ },
+ "다시 점검": {
+  "en": "Check again",
+  "ja": "再点検",
+  "zh": "重新檢查"
+ },
+ "다운로드 폴더에 저장했습니다": {
+  "en": "Saved to the Downloads folder",
+  "ja": "ダウンロード フォルダに保存しました",
+  "zh": "已儲存到下載資料夾"
+ },
+ "다음 폴더": {
+  "en": "Next folder",
+  "ja": "次のフォルダ",
+  "zh": "下一個資料夾"
+ },
+ "다음에 다시 수집할 때 새로 시도합니다": {
+  "en": "Will retry at the next import",
+  "ja": "次の取り込み時に再試行します",
+  "zh": "下次匯入時會重試"
+ },
+ "닫기": {
+  "en": "Close",
+  "ja": "閉じる",
+  "zh": "關閉"
+ },
+ "대시보드 보기": {
+  "en": "View dashboard",
+  "ja": "ダッシュボードを見る",
+  "zh": "查看主畫面"
+ },
+ "더 보기": {
+  "en": "More",
+  "ja": "もっと見る",
+  "zh": "顯示更多"
+ },
+ "더 보기 (": {
+  "en": "More (",
+  "ja": "もっと見る (",
+  "zh": "顯示更多 ("
+ },
+ "동영상": {
+  "en": "Video",
+  "ja": "動画",
+  "zh": "影片"
+ },
+ "동영상 · ": {
+  "en": "Video · ",
+  "ja": "動画 · ",
+  "zh": "影片 · "
+ },
+ "동영상 — 썸네일이 없습니다": {
+  "en": "Video — no thumbnail",
+  "ja": "動画 — サムネイルなし",
+  "zh": "影片 — 沒有縮圖"
+ },
+ "동영상 썸네일 ": {
+  "en": "Video thumbnails ",
+  "ja": "動画サムネイル ",
+  "zh": "影片縮圖 "
+ },
+ "동영상 썸네일 만드는 중 ": {
+  "en": "Making video thumbnails ",
+  "ja": "動画サムネイル作成中 ",
+  "zh": "正在建立影片縮圖 "
+ },
+ "동영상 한 개 ": {
+  "en": "One video: ",
+  "ja": "動画 1 本 ",
+  "zh": "一部影片 "
+ },
+ "동영상이 사진보다 ": {
+  "en": "Videos vs photos: ",
+  "ja": "動画は写真より ",
+  "zh": "影片比相片 "
+ },
+ "되살렸습니다": {
+  "en": "Restored",
+  "ja": "復元しました",
+  "zh": "已還原"
+ },
+ "되살리기": {
+  "en": "Restore",
+  "ja": "復元",
+  "zh": "還原"
+ },
+ "두 수집에 나온 모든 사진입니다.": {
+  "en": "All photos in both imports.",
+  "ja": "両方の取り込みに出たすべての写真。",
+  "zh": "兩次匯入中出現的所有相片。"
+ },
+ "두 앨범을 하나로 볼까요?": {
+  "en": "Treat the two albums as one?",
+  "ja": "2 つのアルバムを 1 つとして表示しますか？",
+  "zh": "要把這兩個相簿視為同一個嗎？"
+ },
+ "로그": {
+  "en": "Log",
+  "ja": "ログ",
+  "zh": "記錄"
+ },
+ "로그 · 진단": {
+  "en": "Logs · Diagnostics",
+  "ja": "ログ · 診断",
+  "zh": "記錄 · 診斷"
+ },
+ "로그에서 찾기": {
+  "en": "Find in log",
+  "ja": "ログで検索",
+  "zh": "在記錄中尋找"
+ },
+ "로그인된 받는 창에서 엽니다": {
+  "en": "Opens in the signed-in download window",
+  "ja": "ログイン済みの受信ウィンドウで開きます",
+  "zh": "會在已登入的下載視窗開啟"
+ },
+ "마우스를 올리면 크게 보이고, 누르면 사진별 분석이 열립니다": {
+  "en": "Hover to enlarge, click for per-photo analysis",
+  "ja": "マウスを載せると拡大、押すと写真別の分析",
+  "zh": "滑鼠移上去可放大，點一下開啟相片分析"
+ },
+ "마지막 구간에 모든 사진이 최소 ": {
+  "en": "In the last interval every photo rose at least ",
+  "ja": "最後の区間ですべての写真が最低 ",
+  "zh": "最後一個區間所有相片至少增加 "
+ },
+ "마지막 수집 구간": {
+  "en": "Last interval",
+  "ja": "最後の取り込み区間",
+  "zh": "最後一個匯入區間"
+ },
+ "마지막 증감": {
+  "en": "Last change",
+  "ja": "最後の増減",
+  "zh": "最後一次增減"
+ },
+ "막대 하나가 수집과 수집 사이입니다. 같은 사진은 지난 수집보다 늘어난 만큼만 셉니다.": {
+  "en": "One bar = between two imports. A photo counts only its growth since the previous import.",
+  "ja": "棒 1 本が取り込みと取り込みの間です。同じ写真は前回より増えた分だけ数えます。",
+  "zh": "一根長條代表兩次匯入之間。同一張相片只計比上次多的部分。"
+ },
+ "만": {
+  "en": "×10k",
+  "ja": "万",
+  "zh": "萬"
+ },
+ "많이": {
+  "en": "More",
+  "ja": "多く",
+  "zh": "較多"
+ },
+ "맨 위 사진은 약 ": {
+  "en": "Top photos: about ",
+  "ja": "上位の写真は約 ",
+  "zh": "最前面的相片約 "
+ },
+ "맨 위의 ": {
+  "en": "Top ",
+  "ja": "上位 ",
+  "zh": "最前面 "
+ },
+ "먼저 옮길 폴더를 고르세요": {
+  "en": "Choose the destination folder first",
+  "ja": "先に移動先フォルダを選んでください",
+  "zh": "請先選擇要移到的資料夾"
+ },
+ "멈추는 중입니다": {
+  "en": "Stopping…",
+  "ja": "停止中です",
+  "zh": "正在停止"
+ },
+ "메모": {
+  "en": "Note",
+  "ja": "メモ",
+  "zh": "備註"
+ },
+ "메모 쓰기": {
+  "en": "Write a note",
+  "ja": "メモを書く",
+  "zh": "填寫備註"
+ },
+ "메모를 저장했습니다": {
+  "en": "Note saved",
+  "ja": "メモを保存しました",
+  "zh": "備註已儲存"
+ },
+ "몇 위까지": {
+  "en": "Top N",
+  "ja": "何位まで",
+  "zh": "顯示到第幾名"
+ },
+ "몇 장 볼까요": {
+  "en": "How many",
+  "ja": "何枚表示",
+  "zh": "顯示幾張"
+ },
+ "모두 보았습니다": {
+  "en": "All shown",
+  "ja": "すべて表示しました",
+  "zh": "已全部顯示"
+ },
+ "모두 비슷한 비율로 올랐습니다. 아래는 예상보다 조금이라도 더 오른 순서입니다.": {
+  "en": "All rose at a similar rate. Below: those that rose even slightly more than expected.",
+  "ja": "すべてほぼ同じ割合で増えました。下は予想より少しでも多く増えた順です。",
+  "zh": "全部以相近比例增加。下方依「比預期多一點」排序。"
+ },
+ "모든 사건": {
+  "en": "All events",
+  "ja": "すべてのイベント",
+  "zh": "所有事件"
+ },
+ "모든 사진이 최소 ": {
+  "en": "Every photo at least ",
+  "ja": "すべての写真が最低 ",
+  "zh": "所有相片至少 "
+ },
+ "모든 앨범": {
+  "en": "All albums",
+  "ja": "すべてのアルバム",
+  "zh": "所有相簿"
+ },
+ "모든 자료(이력 · 썸네일 · 설정 · 앨범 · 로그 · 진단 · 적재 · 백업)를 옮깁니다.": {
+  "en": "Moves all data (history · thumbnails · settings · albums · logs · diagnostics · archive · backup).",
+  "ja": "すべてのデータ（履歴 · サムネイル · 設定 · アルバム · ログ · 診断 · 蓄積 · バックアップ）を移動します。",
+  "zh": "移動所有資料（紀錄 · 縮圖 · 設定 · 相簿 · 記錄 · 診斷 · 封存 · 備份）。"
+ },
+ "목록": {
+  "en": "Listed",
+  "ja": "一覧",
+  "zh": "清單"
+ },
+ "목록 / 받음": {
+  "en": "Listed / read",
+  "ja": "一覧 / 受信",
+  "zh": "清單 / 已讀"
+ },
+ "목록 고르기": {
+  "en": "List",
+  "ja": "リスト選択",
+  "zh": "選擇清單"
+ },
+ "목록 없음": {
+  "en": "No listing",
+  "ja": "一覧なし",
+  "zh": "沒有清單"
+ },
+ "문제만": {
+  "en": "Problems only",
+  "ja": "問題のみ",
+  "zh": "只看問題"
+ },
+ "바꾸기…": {
+  "en": "Change…",
+  "ja": "変更…",
+  "zh": "變更…"
+ },
+ "바뀐 것이 없습니다": {
+  "en": "Nothing changed",
+  "ja": "変更はありません",
+  "zh": "沒有變動"
+ },
+ "바로 앞 → 마지막": {
+  "en": "Previous → last",
+  "ja": "直前 → 最後",
+  "zh": "前一次 → 最後"
+ },
+ "밖": {
+  "en": "Out",
+  "ja": "圏外",
+  "zh": "榜外"
+ },
+ "받기 끝: ": {
+  "en": "Download done: ",
+  "ja": "受信完了: ",
+  "zh": "下載完成："
+ },
+ "받는 곳: ": {
+  "en": "Saving to: ",
+  "ja": "保存先: ",
+  "zh": "儲存位置："
+ },
+ "받는 방식": {
+  "en": "Download method",
+  "ja": "受信方法",
+  "zh": "下載方式"
+ },
+ "받는 중": {
+  "en": "Downloading",
+  "ja": "受信中",
+  "zh": "下載中"
+ },
+ "받을 곳": {
+  "en": "Download to",
+  "ja": "保存先",
+  "zh": "下載位置"
+ },
+ "받을 곳을 먼저 고르세요": {
+  "en": "Choose where to download first",
+  "ja": "先に保存先を選んでください",
+  "zh": "請先選擇下載位置"
+ },
+ "밝게 / 어둡게": {
+  "en": "Light / dark",
+  "ja": "ライト / ダーク",
+  "zh": "淺色 / 深色"
+ },
+ "배 ": {
+  "en": "× ",
+  "ja": "倍 ",
+  "zh": " 倍 "
+ },
+ "배 빠르게 늘었습니다": {
+  "en": "× faster growth",
+  "ja": "倍の速さで増加",
+  "zh": " 倍的增加速度"
+ },
+ "버전 ": {
+  "en": "Version ",
+  "ja": "バージョン ",
+  "zh": "版本 "
+ },
+ "번": {
+  "en": "×",
+  "ja": "回",
+  "zh": " 次"
+ },
+ "번 수집 · ": {
+  "en": " imports · ",
+  "ja": "回の取り込み · ",
+  "zh": " 次匯入 · "
+ },
+ "번 연속": {
+  "en": " in a row",
+  "ja": "回連続",
+  "zh": " 次連續"
+ },
+ "번 조회되었습니다": {
+  "en": " views",
+  "ja": "回閲覧されました",
+  "zh": " 次瀏覽"
+ },
+ "번씩 올랐습니다.": {
+  "en": " each.",
+  "ja": "回ずつ増えました。",
+  "zh": " 次。"
+ },
+ "번째 (최근 순)": {
+  "en": " (most recent first)",
+  "ja": "番目（新しい順）",
+  "zh": "（由新到舊）"
+ },
+ "번째 패키지": {
+  "en": "",
+  "ja": "番目のパッケージ",
+  "zh": " 號套件"
+ },
+ "변동 없음": {
+  "en": "No change",
+  "ja": "変動なし",
+  "zh": "沒有變動"
+ },
+ "변화": {
+  "en": "Change",
+  "ja": "変化",
+  "zh": "變化"
+ },
+ "보는 기준": {
+  "en": "View by",
+  "ja": "表示基準",
+  "zh": "檢視方式"
+ },
+ "보통": {
+  "en": "Normal",
+  "ja": "普通",
+  "zh": "一般"
+ },
+ "복사 → 크기 대조 → 새 폴더로 바로 전환. 옛 폴더는 지우지 않고 ‘자료_옮김_날짜’ 로 이름만 바꿔 남깁니다.": {
+  "en": "Copy → verify sizes → switch to the new folder. The old folder is not deleted; it is renamed “자료_옮김_date”.",
+  "ja": "コピー → サイズ照合 → 新しいフォルダへ切り替え。古いフォルダは削除せず「자료_옮김_日付」に名前を変えて残します。",
+  "zh": "複製 → 核對大小 → 立即切換到新資料夾。舊資料夾不會刪除，只改名為「자료_옮김_日期」保留。"
+ },
+ "본인이 본 것도 들어가는 것으로 알려져 있습니다. 누가 봤는지는 들어 있지 않습니다.": {
+  "en": "Your own views are believed to be included. Who viewed is not available.",
+  "ja": "自分の閲覧も含まれるとされています。誰が見たかは含まれません。",
+  "zh": "一般認為包含你自己的瀏覽，且不包含是誰看過。"
+ },
+ "분": {
+  "en": "min",
+  "ja": "分",
+  "zh": " 分"
+ },
+ "불러오는 중…": {
+  "en": "Loading…",
+  "ja": "読み込み中…",
+  "zh": "載入中…"
+ },
+ "비교 (to-be)": {
+  "en": "Compare (to-be)",
+  "ja": "比較 (to-be)",
+  "zh": "比較 (to-be)"
+ },
+ "비교할 수집 없음": {
+  "en": "No import to compare",
+  "ja": "比較する取り込みなし",
+  "zh": "沒有可比較的匯入"
+ },
+ "빠르게": {
+  "en": "Fast",
+  "ja": "速く",
+  "zh": "快"
+ },
+ "빠진 사진": {
+  "en": "Dropped photos",
+  "ja": "外れた写真",
+  "zh": "跌出的相片"
+ },
+ "빠진 파일 없이 모두 읽었습니다.": {
+  "en": "Everything was read; no files missing.",
+  "ja": "欠けたファイルなくすべて読み込みました。",
+  "zh": "全部讀取完成，沒有缺漏的檔案。"
+ },
+ "빠짐 ": {
+  "en": "Missing ",
+  "ja": "欠落 ",
+  "zh": "缺漏 "
+ },
+ "사건": {
+  "en": "Event",
+  "ja": "イベント",
+  "zh": "事件"
+ },
+ "사용자": {
+  "en": "User",
+  "ja": "ユーザー",
+  "zh": "使用者"
+ },
+ "사진": {
+  "en": "Photos",
+  "ja": "写真",
+  "zh": "相片"
+ },
+ "사진 이름 찾기 (Ctrl+K)": {
+  "en": "Find photo name (Ctrl+K)",
+  "ja": "写真名を検索 (Ctrl+K)",
+  "zh": "搜尋相片名稱 (Ctrl+K)"
+ },
+ "사진 한 줄에 수집할 때마다의 누적 조회수를 옆으로 놓았습니다. 칸 아래 작은 숫자는 바로 앞 수집보다 늘어난 만큼입니다. 빈칸은 그 수집에 없던 사진입니다(올리기 전, 또는 zip 이 빠져 안 보임). 제목을 누르면 정렬합니다.": {
+  "en": "One row per photo with its total at each import. The small number is the growth since the previous import. Blank = not in that import (not uploaded yet, or a zip was missing). Click a header to sort.",
+  "ja": "写真 1 行に取り込みごとの累計閲覧数を並べました。下の小さい数字は直前の取り込みからの増加分です。空欄はその取り込みに無かった写真（アップロード前、または zip 欠落）。見出しを押すと並べ替えます。",
+  "zh": "每張相片一列，橫向列出每次匯入的累計瀏覽次數。下方小數字是比前一次增加的量。空白表示該次匯入沒有這張相片（尚未上傳或少了 zip）。點標題可排序。"
+ },
+ "사진-테이크아웃 신청 URL": {
+  "en": "Takeout request URL",
+  "ja": "エクスポート申請 URL",
+  "zh": "匯出申請網址"
+ },
+ "사진의 ": {
+  "en": " photos: ",
+  "ja": "写真の ",
+  "zh": "相片的 "
+ },
+ "사진이 없습니다.": {
+  "en": "No photos.",
+  "ja": "写真がありません。",
+  "zh": "沒有相片。"
+ },
+ "삭제함": {
+  "en": "Deleted",
+  "ja": "削除済み",
+  "zh": "已刪除"
+ },
+ "새 ": {
+  "en": "New ",
+  "ja": "新しい ",
+  "zh": "新 "
+ },
+ "새 앨범": {
+  "en": "New album",
+  "ja": "新しいアルバム",
+  "zh": "新相簿"
+ },
+ "새 앨범으로 시작": {
+  "en": "Start as a new album",
+  "ja": "新しいアルバムとして開始",
+  "zh": "當作新相簿開始"
+ },
+ "새로 올린 사진": {
+  "en": "Newly uploaded",
+  "ja": "新しくアップロードした写真",
+  "zh": "新上傳的相片"
+ },
+ "새로 올림 ": {
+  "en": "New ",
+  "ja": "新規 ",
+  "zh": "新上傳 "
+ },
+ "선 하나가 사진 하나입니다. 위로 갈수록 높은 순위 · 선에 마우스를 대면 그 사진만 보입니다": {
+  "en": "One line = one photo. Higher = better rank · hover a line to isolate it",
+  "ja": "線 1 本が写真 1 枚です。上ほど高順位 · 線にマウスを載せるとその写真だけ表示",
+  "zh": "一條線代表一張相片，越上面名次越高 · 滑鼠移到線上只顯示該相片"
+ },
+ "선택": {
+  "en": "Select",
+  "ja": "選択",
+  "zh": "選取"
+ },
+ "설정 · 도움말": {
+  "en": "Settings · Help",
+  "ja": "設定 · ヘルプ",
+  "zh": "設定 · 說明"
+ },
+ "수준": {
+  "en": "Level",
+  "ja": "レベル",
+  "zh": "等級"
+ },
+ "수집": {
+  "en": "Import",
+  "ja": "取り込み",
+  "zh": "匯入"
+ },
+ "수집 고르기": {
+  "en": "Choose import",
+  "ja": "取り込みを選択",
+  "zh": "選擇匯入"
+ },
+ "수집 비교": {
+  "en": "Compare imports",
+  "ja": "取り込み比較",
+  "zh": "匯入比較"
+ },
+ "수집 시각": {
+  "en": "Imported at",
+  "ja": "取り込み時刻",
+  "zh": "匯入時間"
+ },
+ "수집 시작": {
+  "en": "Start import",
+  "ja": "取り込み開始",
+  "zh": "開始匯入"
+ },
+ "수집 안 됨": {
+  "en": "Not imported",
+  "ja": "未取り込み",
+  "zh": "未匯入"
+ },
+ "수집 이력": {
+  "en": "Import history",
+  "ja": "取り込み履歴",
+  "zh": "匯入紀錄"
+ },
+ "수집 후 삭제": {
+  "en": "Delete after import",
+  "ja": "取り込み後に削除",
+  "zh": "匯入後刪除"
+ },
+ "수집 후 휴지통으로": {
+  "en": "To Recycle Bin after import",
+  "ja": "取り込み後にごみ箱へ",
+  "zh": "匯入後丟到資源回收筒"
+ },
+ "수집별": {
+  "en": "By import",
+  "ja": "取り込み別",
+  "zh": "各次匯入"
+ },
+ "수집별 점검표": {
+  "en": "Check table by import",
+  "ja": "取り込み別の点検表",
+  "zh": "各次匯入檢查表"
+ },
+ "수집별 표": {
+  "en": "Table by import",
+  "ja": "取り込み別の表",
+  "zh": "各次匯入表"
+ },
+ "수집이 끝나면 원본을 완전히 삭제할까요?": {
+  "en": "Permanently delete the originals after import?",
+  "ja": "取り込み後に元ファイルを完全に削除しますか？",
+  "zh": "匯入完成後要永久刪除原始檔嗎？"
+ },
+ "수집이 끝나면 원본을 휴지통으로 보낼까요?": {
+  "en": "Send the originals to the Recycle Bin after import?",
+  "ja": "取り込み後に元ファイルをごみ箱へ送りますか？",
+  "zh": "匯入完成後要把原始檔丟到資源回收筒嗎？"
+ },
+ "수집이 끝났습니다": {
+  "en": "Import finished",
+  "ja": "取り込みが完了しました",
+  "zh": "匯入完成"
+ },
+ "수집이 더 필요합니다": {
+  "en": "More imports needed",
+  "ja": "取り込みがもっと必要です",
+  "zh": "需要更多次匯入"
+ },
+ "수집이 두 번 이상 있어야 비교할 수 있습니다. 같은 앨범을 테이크아웃으로 한 번 더 받아 ‘가져오기’ 하세요.": {
+  "en": "Two or more imports are needed to compare. Request the same album again in Takeout and import it.",
+  "ja": "比較には 2 回以上の取り込みが必要です。同じアルバムをもう一度エクスポートして取り込んでください。",
+  "zh": "至少要匯入兩次才能比較。請再次匯出同一個相簿並匯入。"
+ },
+ "수집이 두 번 이상 있어야 순위 변화를 봅니다": {
+  "en": "Two or more imports are needed to see rank changes",
+  "ja": "順位の変化を見るには 2 回以上の取り込みが必要です",
+  "zh": "至少要匯入兩次才能看名次變化"
+ },
+ "수집이 세 번 이상 쌓이면 보입니다.": {
+  "en": "Shown after three or more imports.",
+  "ja": "取り込みが 3 回以上たまると表示されます。",
+  "zh": "匯入三次以上後才會顯示。"
+ },
+ "수집하면 이렇게 됩니다": {
+  "en": "What the import will do",
+  "ja": "取り込むとこうなります",
+  "zh": "匯入後的結果"
+ },
+ "수집할 묶음을 골라 주세요": {
+  "en": "Choose the set to import",
+  "ja": "取り込む組を選んでください",
+  "zh": "請選擇要匯入的組"
+ },
+ "순위": {
+  "en": "Rankings",
+  "ja": "ランキング",
+  "zh": "排名"
+ },
+ "순위 Top 50": {
+  "en": "Top 50",
+  "ja": "ランキング Top 50",
+  "zh": "排名前 50"
+ },
+ "순위 레이스": {
+  "en": "Rank race",
+  "ja": "ランキングレース",
+  "zh": "排名競賽"
+ },
+ "순위에 오래 머문 사진·동영상 (": {
+  "en": "Photos and videos that stayed in the ranks (",
+  "ja": "順位に長く留まった写真・動画 (",
+  "zh": "長期在榜的相片與影片 ("
+ },
+ "쉰 구간 있음": {
+  "en": "Had a pause",
+  "ja": "休んだ区間あり",
+  "zh": "有停滯區間"
+ },
+ "시각": {
+  "en": "Time",
+  "ja": "時刻",
+  "zh": "時間"
+ },
+ "시간": {
+  "en": "h",
+  "ja": "時間",
+  "zh": " 小時"
+ },
+ "시간 초과": {
+  "en": "Timed out",
+  "ja": "時間切れ",
+  "zh": "逾時"
+ },
+ "시간당 ": {
+  "en": "per hour ",
+  "ja": "1時間あたり ",
+  "zh": "每小時 "
+ },
+ "시작 중": {
+  "en": "Starting",
+  "ja": "開始中",
+  "zh": "開始中"
+ },
+ "신청 화면을 열었습니다.": {
+  "en": "Request page opened.",
+  "ja": "申請画面を開きました。",
+  "zh": "已開啟申請頁面。"
+ },
+ "신청 화면을 열었습니다. 구글 포토를 고르고 [내보내기 생성] 을 눌러 주세요. 완료 메일이 오면 ② 를 누르세요.": {
+  "en": "Request page opened. Select Google Photos and click [Create export]. When the email arrives, press ②.",
+  "ja": "申請画面を開きました。Google フォトを選び [エクスポートを作成] を押してください。完了メールが届いたら ② を押します。",
+  "zh": "已開啟申請頁面。請選擇 Google 相簿並按 [建立匯出作業]。收到完成通知信後按 ②。"
+ },
+ "실패": {
+  "en": "Failed",
+  "ja": "失敗",
+  "zh": "失敗"
+ },
+ "썸네일 새로 ": {
+  "en": "New thumbnails ",
+  "ja": "サムネイル新規 ",
+  "zh": "新縮圖 "
+ },
+ "썸네일을 만들지 못한 것 ": {
+  "en": "Thumbnails not made: ",
+  "ja": "サムネイルを作れなかったもの ",
+  "zh": "無法建立縮圖："
+ },
+ "썸네일을 만들지 못한 파일 ": {
+  "en": "Files without thumbnails: ",
+  "ja": "サムネイルを作れなかったファイル ",
+  "zh": "無法建立縮圖的檔案 "
+ },
+ "썸네일이 없습니다": {
+  "en": "No thumbnail",
+  "ja": "サムネイルなし",
+  "zh": "沒有縮圖"
+ },
+ "아래 ‘예상보다 더’ 가 클수록 누군가 일부러 골라서 본 사진입니다.": {
+  "en": "The larger “above expected” is, the more deliberately the photo was picked and viewed.",
+  "ja": "下の「予想より多く」が大きいほど、誰かがわざわざ選んで見た写真です。",
+  "zh": "下方「比預期多」越大，代表越是有人特意點看的相片。"
+ },
+ "아직 수집한 자료가 없습니다.": {
+  "en": "No data imported yet.",
+  "ja": "まだ取り込んだデータがありません。",
+  "zh": "尚未匯入任何資料。"
+ },
+ "아직 앨범이 없습니다.": {
+  "en": "No albums yet.",
+  "ja": "まだアルバムがありません。",
+  "zh": "尚無相簿。"
+ },
+ "알고 있습니다. 그래도 지웁니다.": {
+  "en": "I understand. Delete anyway.",
+  "ja": "理解しました。それでも削除します。",
+  "zh": "我了解，仍要刪除。"
+ },
+ "알아낸 점": {
+  "en": "Findings",
+  "ja": "分かったこと",
+  "zh": "發現"
+ },
+ "앞 구간보다 ": {
+  "en": "vs previous interval: ",
+  "ja": "前の区間より ",
+  "zh": "比前一區間 "
+ },
+ "앞 구간의 ": {
+  "en": "of previous interval: ",
+  "ja": "前の区間の ",
+  "zh": "前一區間的 "
+ },
+ "앞 수집 뒤 ": {
+  "en": "Since previous import: ",
+  "ja": "前の取り込み後 ",
+  "zh": "上次匯入後 "
+ },
+ "앞 수집보다 ": {
+  "en": "vs previous import: ",
+  "ja": "前の取り込みより ",
+  "zh": "比上次匯入 "
+ },
+ "앞뒤 10장씩과 비교해 그보다 더 오른 만큼만 ‘골라서 본 조회’로 셉니다. 사진은 사진끼리, 동영상은 동영상끼리 비교합니다.": {
+  "en": "Compared with the 10 photos before and after; only the extra rise counts as “picked views”. Photos are compared with photos, videos with videos.",
+  "ja": "前後 10 枚ずつと比べ、それより多く増えた分だけを「選んで見た閲覧」と数えます。写真は写真同士、動画は動画同士で比較します。",
+  "zh": "與前後各 10 張比較，只把多出的部分算作「特意點看的瀏覽」。相片與相片比、影片與影片比。"
+ },
+ "앞뒤 사진 보통 ": {
+  "en": "Neighbours typically ",
+  "ja": "前後の写真は通常 ",
+  "zh": "前後相片一般 "
+ },
+ "앞뒤 사진보다 약 ": {
+  "en": "vs neighbours: about ",
+  "ja": "前後の写真より約 ",
+  "zh": "比前後相片約 "
+ },
+ "앞뒤 사진의 보통 값": {
+  "en": "Typical value of neighbours",
+  "ja": "前後の写真の通常値",
+  "zh": "前後相片的一般值"
+ },
+ "앞뒤 수집에 모두 있던 구간 가운데 조회가 늘어난 구간이 많은 순 (한 번 반짝한 것과 구분)": {
+  "en": "Most intervals with growth (among intervals present in both imports) first — separates steady from one-off",
+  "ja": "前後の取り込み両方にあった区間のうち、閲覧が増えた区間が多い順（一時的な増加と区別）",
+  "zh": "依前後兩次匯入都有的區間中，有增加的區間數排序（與一次性暴增區分）"
+ },
+ "앨범": {
+  "en": "Albums",
+  "ja": "アルバム",
+  "zh": "相簿"
+ },
+ "앨범 ": {
+  "en": "Album ",
+  "ja": "アルバム ",
+  "zh": "相簿 "
+ },
+ "앨범 (눌러서 고치기)": {
+  "en": "Album (click to edit)",
+  "ja": "アルバム（押して編集）",
+  "zh": "相簿（點一下編輯）"
+ },
+ "앨범 이름": {
+  "en": "Album name",
+  "ja": "アルバム名",
+  "zh": "相簿名稱"
+ },
+ "앨범 정리": {
+  "en": "Tidy albums",
+  "ja": "アルバムの整理",
+  "zh": "整理相簿"
+ },
+ "앨범별 조회": {
+  "en": "Views by album",
+  "ja": "アルバム別の閲覧",
+  "zh": "各相簿瀏覽"
+ },
+ "앨범에서 ": {
+  "en": "In album: ",
+  "ja": "アルバムで ",
+  "zh": "在相簿中 "
+ },
+ "앨범을 넘기면 앞뒤 사진이 함께 오릅니다. 주변 사진보다 더 오른 만큼만 골라서 본 것으로 추정합니다.": {
+  "en": "Scrolling an album raises neighbouring photos together. Only the rise above neighbours is estimated as picked.",
+  "ja": "アルバムをめくると前後の写真も一緒に増えます。周りより多く増えた分だけ選んで見たと推定します。",
+  "zh": "翻閱相簿時前後相片會一起增加。只把比周圍多的部分推測為特意點看。"
+ },
+ "앨범을 넘기면 화면에 나온 사진들의 조회수가 함께 오릅니다. 그래서 앨범 위쪽 사진일수록 조회수가 많습니다.": {
+  "en": "Scrolling an album raises the views of every photo on screen, so photos near the top have more views.",
+  "ja": "アルバムをめくると画面に出た写真の閲覧数が一緒に増えます。そのため上のほうの写真ほど閲覧数が多くなります。",
+  "zh": "翻閱相簿時畫面上的相片都會增加瀏覽次數，所以越前面的相片次數越多。"
+ },
+ "앨범을 어디까지 봤나": {
+  "en": "How far the album was viewed",
+  "ja": "アルバムをどこまで見たか",
+  "zh": "相簿被看到哪裡"
+ },
+ "앨범의 ": {
+  "en": " album: ",
+  "ja": "アルバムの ",
+  "zh": "相簿的 "
+ },
+ "약 ": {
+  "en": "about ",
+  "ja": "約 ",
+  "zh": "約 "
+ },
+ "양": {
+  "en": "Amount",
+  "ja": "量",
+  "zh": "量"
+ },
+ "언어 · Language · 言語 · 语言": {
+  "en": "Language · 언어 · 言語 · 語言",
+  "ja": "言語 · 언어 · Language · 語言",
+  "zh": "語言 · 언어 · Language · 言語"
+ },
+ "없음": {
+  "en": "None",
+  "ja": "なし",
+  "zh": "無"
+ },
+ "엑셀용 CSV": {
+  "en": "CSV for Excel",
+  "ja": "Excel 用 CSV",
+  "zh": "Excel 用 CSV"
+ },
+ "엣지 앱 창 (예전 방식)": {
+  "en": "Edge app window (old way)",
+  "ja": "Edge アプリ ウィンドウ（以前の方式）",
+  "zh": "Edge 應用程式視窗（舊方式）"
+ },
+ "연도 폴더 ": {
+  "en": "Year folder ",
+  "ja": "年フォルダ ",
+  "zh": "年份資料夾 "
+ },
+ "연도 폴더 (앨범과 같은 사진이 또 들어 있음)": {
+  "en": "Year folder (duplicates album photos)",
+  "ja": "年フォルダ（アルバムと同じ写真を含む）",
+  "zh": "年份資料夾（與相簿相片重複）"
+ },
+ "열 수 없음": {
+  "en": "Cannot open",
+  "ja": "開けません",
+  "zh": "無法開啟"
+ },
+ "열기": {
+  "en": "Open",
+  "ja": "開く",
+  "zh": "開啟"
+ },
+ "예: C:\\\\구글테이크아웃": {
+  "en": "e.g. C:\\\\GoogleTakeout",
+  "ja": "例: C:\\\\GoogleTakeout",
+  "zh": "例：C:\\\\GoogleTakeout"
+ },
+ "예상보다 더": {
+  "en": "Above expected",
+  "ja": "予想より多く",
+  "zh": "比預期多"
+ },
+ "옛 자료 폴더(복사본): ": {
+  "en": "Old data folder (copy): ",
+  "ja": "古いデータ フォルダ（コピー）: ",
+  "zh": "舊資料夾（副本）："
+ },
+ "오래 머문 순위": {
+  "en": "Longest stays",
+  "ja": "長く留まった順位",
+  "zh": "長期在榜"
+ },
+ "오래 사랑받는": {
+  "en": "Long-loved",
+  "ja": "長く愛される",
+  "zh": "長期受歡迎"
+ },
+ "오래된 순": {
+  "en": "Oldest first",
+  "ja": "古い順",
+  "zh": "由舊到新"
+ },
+ "오류": {
+  "en": "Error",
+  "ja": "エラー",
+  "zh": "錯誤"
+ },
+ "오류 ": {
+  "en": "Errors ",
+  "ja": "エラー ",
+  "zh": "錯誤 "
+ },
+ "오른 사진": {
+  "en": "Risen photos",
+  "ja": "増えた写真",
+  "zh": "有增加的相片"
+ },
+ "올린 날": {
+  "en": "Uploaded",
+  "ja": "アップロード日",
+  "zh": "上傳日"
+ },
+ "올린 시각 정보가 아직 없습니다. 1.1.0 으로 수집하면 나옵니다.": {
+  "en": "No upload-time data yet. Import with 1.1.0 or later to get it.",
+  "ja": "アップロード時刻の情報がまだありません。1.1.0 以降で取り込むと表示されます。",
+  "zh": "尚無上傳時間資訊。使用 1.1.0 以上版本匯入後會顯示。"
+ },
+ "올린 지": {
+  "en": "Age",
+  "ja": "アップロードから",
+  "zh": "上傳至今"
+ },
+ "올린 지 오래됐는데 최근 수집(마지막 3구간)에서도 조회가 3회 이상 늘어난 것 · 오래된 순": {
+  "en": "Uploaded long ago yet still gaining 3+ views in the last three intervals · oldest first",
+  "ja": "アップロードから長く経っても、最近の 3 区間で 3 回以上増えたもの · 古い順",
+  "zh": "上傳已久、最近 3 個區間仍增加 3 次以上 · 由舊到新"
+ },
+ "옮기고 바꾸기": {
+  "en": "Move and switch",
+  "ja": "移動して切り替え",
+  "zh": "移動並切換"
+ },
+ "옮길 곳": {
+  "en": "Destination",
+  "ja": "移動先",
+  "zh": "移動目的地"
+ },
+ "옮길 폴더": {
+  "en": "Destination folder",
+  "ja": "移動先フォルダ",
+  "zh": "目的資料夾"
+ },
+ "완료": {
+  "en": "Done",
+  "ja": "完了",
+  "zh": "完成"
+ },
+ "완전히 삭제": {
+  "en": "Delete permanently",
+  "ja": "完全に削除",
+  "zh": "永久刪除"
+ },
+ "왼쪽이 오래된 사진, 오른쪽이 최근 사진입니다. ": {
+  "en": "Left = older photos, right = newer. ",
+  "ja": "左が古い写真、右が新しい写真です。",
+  "zh": "左邊是舊相片，右邊是新相片。"
+ },
+ "왼쪽이 최근 사진, 오른쪽이 오래된 사진입니다. ": {
+  "en": "Left = newer photos, right = older. ",
+  "ja": "左が新しい写真、右が古い写真です。",
+  "zh": "左邊是新相片，右邊是舊相片。"
+ },
+ "원본": {
+  "en": "Originals",
+  "ja": "元ファイル",
+  "zh": "原始檔"
+ },
+ "원본 ": {
+  "en": "Originals ",
+  "ja": "元ファイル ",
+  "zh": "原始檔 "
+ },
+ "원본 zip 에서 한 번 다시 읽으면 새로 올린 사진과 빠진 파일까지 정확히 구분합니다. 이미 만든 썸네일은 다시 만들지 않습니다. ": {
+  "en": "Re-reading once from the original zips tells new uploads and missing files apart exactly. Existing thumbnails are not remade. ",
+  "ja": "元の zip から一度読み直すと、新規アップロードと欠落ファイルを正確に区別できます。作成済みのサムネイルは作り直しません。",
+  "zh": "從原始 zip 重新讀取一次，可準確區分新上傳與缺漏檔案。已建立的縮圖不會重做。"
+ },
+ "원본 있음": {
+  "en": "Originals present",
+  "ja": "元ファイルあり",
+  "zh": "有原始檔"
+ },
+ "원본 휴지통으로": {
+  "en": "Originals to Recycle Bin",
+  "ja": "元ファイルをごみ箱へ",
+  "zh": "原始檔丟到資源回收筒"
+ },
+ "원본을 ": {
+  "en": "Originals: ",
+  "ja": "元ファイルを ",
+  "zh": "原始檔 "
+ },
+ "원본을 완전히 삭제할까요?": {
+  "en": "Permanently delete the originals?",
+  "ja": "元ファイルを完全に削除しますか？",
+  "zh": "要永久刪除原始檔嗎？"
+ },
+ "원본을 지우면 빠진 zip 을 받아도 다시 확인할 수 없습니다.": {
+  "en": "Once originals are deleted, a missing zip downloaded later cannot be verified.",
+  "ja": "元ファイルを削除すると、欠けた zip を受け取っても再確認できません。",
+  "zh": "刪除原始檔後，即使補下載缺漏的 zip 也無法再核對。"
+ },
+ "원본을 지우지 않았습니다. ": {
+  "en": "Originals were not deleted. ",
+  "ja": "元ファイルは削除していません。",
+  "zh": "未刪除原始檔。"
+ },
+ "원본을 휴지통으로 보낼까요?": {
+  "en": "Send the originals to the Recycle Bin?",
+  "ja": "元ファイルをごみ箱へ送りますか？",
+  "zh": "要把原始檔丟到資源回收筒嗎？"
+ },
+ "원본이 없거나 달라서 다시 읽지 못한 이력: ": {
+  "en": "History not re-read (originals missing or different): ",
+  "ja": "元ファイルが無い・異なるため再読み込みできなかった履歴: ",
+  "zh": "因原始檔不存在或不同而無法重新讀取的紀錄："
+ },
+ "월": {
+  "en": "",
+  "ja": "月",
+  "zh": " 月"
+ },
+ "월별": {
+  "en": "Monthly",
+  "ja": "月別",
+  "zh": "每月"
+ },
+ "위": {
+  "en": "",
+  "ja": "位",
+  "zh": " 名"
+ },
+ "위 · ": {
+  "en": " · ",
+  "ja": "位 · ",
+  "zh": " 名 · "
+ },
+ "위 숫자는 누적, 아래 숫자는 그 사이에 늘어난 조회입니다. 앨범을 누르면 그 앨범의 개요로 갑니다.": {
+  "en": "Top number = total, bottom = views gained in between. Click an album to open its overview.",
+  "ja": "上の数字は累計、下の数字はその間に増えた閲覧です。アルバムを押すとそのアルバムの概要へ移動します。",
+  "zh": "上方數字是累計，下方是期間增加的瀏覽。點相簿可前往該相簿的總覽。"
+ },
+ "위→": {
+  "en": "→",
+  "ja": "位→",
+  "zh": " 名→"
+ },
+ "유난히 많이 본 것은 ‘": {
+  "en": "Unusually viewed: “",
+  "ja": "特に多く見られたのは「",
+  "zh": "特別多人看的是「"
+ },
+ "을 열었습니다. 처음이면 그 창에서 구글에 로그인해 주세요.": {
+  "en": " opened. First time: sign in to Google in that window.",
+  "ja": " を開きました。初めての場合はそのウィンドウで Google にログインしてください。",
+  "zh": " 已開啟。第一次使用請在該視窗登入 Google。"
+ },
+ "응답을 읽지 못했습니다": {
+  "en": "Could not read the response",
+  "ja": "応答を読めませんでした",
+  "zh": "無法讀取回應"
+ },
+ "이 기간 순위": {
+  "en": "Rank this period",
+  "ja": "この期間の順位",
+  "zh": "本期間排名"
+ },
+ "이 기간 조회": {
+  "en": "Views this period",
+  "ja": "この期間の閲覧",
+  "zh": "本期間瀏覽"
+ },
+ "이 기간 조회수 순": {
+  "en": "By views this period",
+  "ja": "この期間の閲覧数順",
+  "zh": "依本期間瀏覽次數"
+ },
+ "이 기간 증가 없음": {
+  "en": "No growth this period",
+  "ja": "この期間は増加なし",
+  "zh": "本期間沒有增加"
+ },
+ "이 기간에 늘어난 조회": {
+  "en": "Views gained this period",
+  "ja": "この期間に増えた閲覧",
+  "zh": "本期間增加的瀏覽"
+ },
+ "이 기간에 늘어난 조회 · 한 장 평균": {
+  "en": "Views gained this period · avg per photo",
+  "ja": "この期間に増えた閲覧 · 1 枚平均",
+  "zh": "本期間增加的瀏覽 · 每張平均"
+ },
+ "이 기간에는 비교할 수집이 없습니다. 기간을 넓혀 보세요.": {
+  "en": "No imports to compare in this period. Widen the period.",
+  "ja": "この期間には比較できる取り込みがありません。期間を広げてください。",
+  "zh": "本期間沒有可比較的匯入，請放寬期間。"
+ },
+ "이 기간의 인기 사진": {
+  "en": "Popular photos this period",
+  "ja": "この期間の人気写真",
+  "zh": "本期間熱門相片"
+ },
+ "이 묶음 수집": {
+  "en": "Import this set",
+  "ja": "この組を取り込む",
+  "zh": "匯入這一組"
+ },
+ "이 사진": {
+  "en": "This photo",
+  "ja": "この写真",
+  "zh": "這張相片"
+ },
+ "이 수집은 아직 완전하지 않습니다. ": {
+  "en": "This import is not complete yet. ",
+  "ja": "この取り込みはまだ完全ではありません。",
+  "zh": "這次匯入尚未完整。"
+ },
+ "이 앨범의 자료가 없습니다.": {
+  "en": "No data for this album.",
+  "ja": "このアルバムのデータがありません。",
+  "zh": "這個相簿沒有資料。"
+ },
+ "이 테이크아웃은 ‘": {
+  "en": "This Takeout: “",
+  "ja": "このエクスポートは「",
+  "zh": "這份匯出已以「"
+ },
+ "이 폴더로 옮기기": {
+  "en": "Move to this folder",
+  "ja": "このフォルダへ移動",
+  "zh": "移到這個資料夾"
+ },
+ "이력 · 썸네일 · settings.json · albums.json · 로그 · 진단 · 적재 · 백업": {
+  "en": "history · thumbnails · settings.json · albums.json · logs · diagnostics · archive · backup",
+  "ja": "履歴 · サムネイル · settings.json · albums.json · ログ · 診断 · 蓄積 · バックアップ",
+  "zh": "紀錄 · 縮圖 · settings.json · albums.json · 記錄 · 診斷 · 封存 · 備份"
+ },
+ "이력 이름": {
+  "en": "Entry name",
+  "ja": "履歴名",
+  "zh": "紀錄名稱"
+ },
+ "이력 지우기": {
+  "en": "Delete entry",
+  "ja": "履歴を削除",
+  "zh": "刪除紀錄"
+ },
+ "이력을 지울까요?": {
+  "en": "Delete this entry?",
+  "ja": "履歴を削除しますか？",
+  "zh": "要刪除這筆紀錄嗎？"
+ },
+ "이력을 지웠습니다": {
+  "en": "Entry deleted",
+  "ja": "履歴を削除しました",
+  "zh": "紀錄已刪除"
+ },
+ "이름": {
+  "en": "Name",
+  "ja": "名前",
+  "zh": "名稱"
+ },
+ "이름 (눌러서 고치기)": {
+  "en": "Name (click to edit)",
+  "ja": "名前（押して編集）",
+  "zh": "名稱（點一下編輯）"
+ },
+ "이름 순": {
+  "en": "By name",
+  "ja": "名前順",
+  "zh": "依名稱"
+ },
+ "이름을 바꿨습니다": {
+  "en": "Renamed",
+  "ja": "名前を変更しました",
+  "zh": "已改名"
+ },
+ "이름이 같은 앨범은 자동으로 이어집니다. 구글포토에서 앨범 이름을 바꿨다면 여기서 이어 붙이세요.": {
+  "en": "Albums with the same name are joined automatically. If you renamed an album in Google Photos, join it here.",
+  "ja": "同じ名前のアルバムは自動で結合されます。Google フォトでアルバム名を変えた場合はここで結合してください。",
+  "zh": "名稱相同的相簿會自動接續。若在 Google 相簿改過相簿名稱，請在此接續。"
+ },
+ "이름이 바뀐 것 같은 앨범": {
+  "en": "Albums that look renamed",
+  "ja": "名前が変わったと思われるアルバム",
+  "zh": "看起來改過名稱的相簿"
+ },
+ "이름이 바뀐 앨범 같습니다": {
+  "en": "Looks like a renamed album",
+  "ja": "名前が変わったアルバムのようです",
+  "zh": "似乎是改過名稱的相簿"
+ },
+ "이름이 바뀐 앨범 확인": {
+  "en": "Check renamed albums",
+  "ja": "名前が変わったアルバムを確認",
+  "zh": "確認改過名稱的相簿"
+ },
+ "이미 받은 패키지(‘다시 다운로드’)도 다시 받기": {
+  "en": "Also re-download packages already downloaded (“Download again”)",
+  "ja": "受信済みのパッケージ（「再ダウンロード」）も再受信",
+  "zh": "已下載過的套件（「重新下載」）也重新下載"
+ },
+ "이미 있는 썸네일은 다시 만들지 않습니다. 내용이 같은 파일도 한 장만 만듭니다.": {
+  "en": "Existing thumbnails are not remade. Identical files get one thumbnail.",
+  "ja": "既存のサムネイルは作り直しません。内容が同じファイルも 1 枚だけ作ります。",
+  "zh": "已有的縮圖不會重做，內容相同的檔案也只做一張。"
+ },
+ "이번 구간에는 평소의 2배 넘게 오른 사진이 없습니다. ": {
+  "en": "No photo rose more than twice its usual in this interval. ",
+  "ja": "この区間では通常の 2 倍を超えて増えた写真はありません。",
+  "zh": "這個區間沒有相片增加超過平常的 2 倍。"
+ },
+ "이번 실행 ": {
+  "en": "This run ",
+  "ja": "今回の実行 ",
+  "zh": "本次執行 "
+ },
+ "이어 붙였습니다": {
+  "en": "Joined",
+  "ja": "結合しました",
+  "zh": "已接續"
+ },
+ "이어 붙이기": {
+  "en": "Join",
+  "ja": "結合",
+  "zh": "接續"
+ },
+ "이어 붙일 앨범": {
+  "en": "Album to join",
+  "ja": "結合するアルバム",
+  "zh": "要接續的相簿"
+ },
+ "이전 버전으로 수집한 이력이 ": {
+  "en": "Entries imported with an older version: ",
+  "ja": "以前のバージョンで取り込んだ履歴が ",
+  "zh": "以舊版匯入的紀錄有 "
+ },
+ "일": {
+  "en": "d",
+  "ja": "日",
+  "zh": " 天"
+ },
+ "일 동안). 구글 자료에는 ‘본 시간’이 없어, 순위에 머문 기간과 꾸준함으로 봅니다": {
+  "en": " d). Google data has no “time watched”, so this uses time spent in the ranks and steadiness",
+  "ja": "日間)。Google のデータに「視聴時間」は無いため、順位に留まった期間と着実さで見ます",
+  "zh": " 天)。Google 資料沒有「觀看時間」，因此以在榜期間與穩定度來看"
+ },
+ "일부를 지우지 못했습니다: ": {
+  "en": "Some could not be deleted: ",
+  "ja": "一部を削除できませんでした: ",
+  "zh": "部分無法刪除："
+ },
+ "일부만 지움": {
+  "en": "Partly deleted",
+  "ja": "一部のみ削除",
+  "zh": "僅部分刪除"
+ },
+ "읽은 사진": {
+  "en": "Photos read",
+  "ja": "読んだ写真",
+  "zh": "已讀相片"
+ },
+ "입니다.": {
+  "en": ".",
+  "ja": "です。",
+  "zh": "。"
+ },
+ "입니다. 통계와 썸네일은 그대로 남습니다.": {
+  "en": ". Stats and thumbnails are kept.",
+  "ja": "です。統計とサムネイルはそのまま残ります。",
+  "zh": "。統計與縮圖會保留。"
+ },
+ "자가 점검": {
+  "en": "Self-check",
+  "ja": "自己点検",
+  "zh": "自我檢查"
+ },
+ "자동 (툴 안 브라우저 → 안 되면 크롬)": {
+  "en": "Auto (built-in browser → Chrome if not possible)",
+  "ja": "自動（内蔵ブラウザ → だめなら Chrome）",
+  "zh": "自動（內建瀏覽器 → 不行則用 Chrome）"
+ },
+ "자료 보관 위치": {
+  "en": "Where data is kept",
+  "ja": "データの保存場所",
+  "zh": "資料存放位置"
+ },
+ "자료 폴더 (모든 자료 · 설정)": {
+  "en": "Data folder (all data · settings)",
+  "ja": "データ フォルダ（全データ · 設定）",
+  "zh": "資料夾（所有資料 · 設定）"
+ },
+ "자료 폴더를 옮겼습니다: ": {
+  "en": "Data folder moved: ",
+  "ja": "データ フォルダを移動しました: ",
+  "zh": "資料夾已移動："
+ },
+ "자료 폴더를 옮길까요?": {
+  "en": "Move the data folder?",
+  "ja": "データ フォルダを移動しますか？",
+  "zh": "要移動資料夾嗎？"
+ },
+ "자료가 없습니다.": {
+  "en": "No data.",
+  "ja": "データがありません。",
+  "zh": "沒有資料。"
+ },
+ "자세히": {
+  "en": "Details",
+  "ja": "詳細",
+  "zh": "詳細"
+ },
+ "작업": {
+  "en": "Job",
+  "ja": "作業",
+  "zh": "工作"
+ },
+ "작업 중": {
+  "en": "Working",
+  "ja": "作業中",
+  "zh": "處理中"
+ },
+ "장": {
+  "en": "",
+  "ja": "枚",
+  "zh": " 張"
+ },
+ "장 · ": {
+  "en": " · ",
+  "ja": "枚 · ",
+  "zh": " 張 · "
+ },
+ "장 · 구글 값 합계 ": {
+  "en": " photos · Google sum ",
+  "ja": "枚 · Google 合計 ",
+  "zh": " 張 · Google 合計 "
+ },
+ "장 · 조회 ": {
+  "en": " photos · views ",
+  "ja": "枚 · 閲覧 ",
+  "zh": " 張 · 瀏覽 "
+ },
+ "장 · 한 장 평균 ": {
+  "en": " photos · avg per photo ",
+  "ja": "枚 · 1 枚平均 ",
+  "zh": " 張 · 每張平均 "
+ },
+ "장 → 이번에 읽은 사진 ": {
+  "en": " → photos read now ",
+  "ja": "枚 → 今回読んだ写真 ",
+  "zh": " 張 → 這次讀到的相片 "
+ },
+ "장 남음)": {
+  "en": " left)",
+  "ja": "枚残り)",
+  "zh": " 張未處理)"
+ },
+ "장 있습니다. ": {
+  "en": " found. ",
+  "ja": "枚あります。",
+  "zh": " 張。"
+ },
+ "장 중 ": {
+  "en": " of ",
+  "ja": "枚中 ",
+  "zh": " 張中的 "
+ },
+ "장: ": {
+  "en": ": ",
+  "ja": "枚: ",
+  "zh": " 張："
+ },
+ "장부": {
+  "en": "Ledger",
+  "ja": "台帳",
+  "zh": "帳本"
+ },
+ "장부 누적": {
+  "en": "Ledger total",
+  "ja": "台帳累計",
+  "zh": "帳本累計"
+ },
+ "장은 건너뜀)": {
+  "en": " skipped)",
+  "ja": "枚はスキップ)",
+  "zh": " 張略過)"
+ },
+ "장은 세지 않음": {
+  "en": " not counted",
+  "ja": "枚は数えません",
+  "zh": " 張不計"
+ },
+ "장의 기존 조회수는 넣지 않았습니다.": {
+  "en": " photos: existing views not added.",
+  "ja": "枚の既存の閲覧数は入れていません。",
+  "zh": " 張的既有瀏覽次數未納入。"
+ },
+ "재생 속도": {
+  "en": "Playback speed",
+  "ja": "再生速度",
+  "zh": "播放速度"
+ },
+ "적게": {
+  "en": "Less",
+  "ja": "少なく",
+  "zh": "較少"
+ },
+ "적게 본 순": {
+  "en": "Least viewed first",
+  "ja": "閲覧が少ない順",
+  "zh": "依瀏覽次數由少到多"
+ },
+ "적재": {
+  "en": "Archive",
+  "ja": "蓄積",
+  "zh": "封存"
+ },
+ "적재 폴더": {
+  "en": "Archive folder",
+  "ja": "蓄積フォルダ",
+  "zh": "封存資料夾"
+ },
+ "적재 폴더를 다시 만들었습니다 · 수집 ": {
+  "en": "Archive rebuilt · imports ",
+  "ja": "蓄積フォルダを作り直しました · 取り込み ",
+  "zh": "已重建封存資料夾 · 匯入 "
+ },
+ "전부터 있었는데 이번에 처음 보인 사진(지난번에 zip 이 빠졌거나 앨범을 안 뽑음)은 기준값으로만 넣고 증가로 세지 않습니다.": {
+  "en": "Photos that existed before but first appear now (a zip was missing or the album was not exported) enter as a baseline and are not counted as growth.",
+  "ja": "以前からあり今回初めて見えた写真（前回 zip が欠けた、またはアルバムを出力しなかった）は基準値としてだけ入れ、増加には数えません。",
+  "zh": "原本就有、這次才出現的相片（上次少了 zip 或沒匯出該相簿）只作為基準值，不算增加。"
+ },
+ "전용 크롬 창": {
+  "en": "Dedicated Chrome window",
+  "ja": "専用 Chrome ウィンドウ",
+  "zh": "專用 Chrome 視窗"
+ },
+ "전체": {
+  "en": "All",
+  "ja": "全体",
+  "zh": "全部"
+ },
+ "전체 기간": {
+  "en": "All time",
+  "ja": "全期間",
+  "zh": "全部期間"
+ },
+ "전체 누적 ": {
+  "en": "Overall total ",
+  "ja": "全体累計 ",
+  "zh": "整體累計 "
+ },
+ "전체 보기": {
+  "en": "View all",
+  "ja": "すべて表示",
+  "zh": "顯示全部"
+ },
+ "전체 사진 평균": {
+  "en": "Avg of all photos",
+  "ja": "全写真の平均",
+  "zh": "所有相片平均"
+ },
+ "전체의 ": {
+  "en": "of all: ",
+  "ja": "全体の ",
+  "zh": "全部的 "
+ },
+ "정렬": {
+  "en": "Sort",
+  "ja": "並べ替え",
+  "zh": "排序"
+ },
+ "조회된 사진 ": {
+  "en": "Photos viewed ",
+  "ja": "閲覧された写真 ",
+  "zh": "有被瀏覽的相片 "
+ },
+ "조회수": {
+  "en": "Views",
+  "ja": "閲覧数",
+  "zh": "瀏覽次數"
+ },
+ "조회수는 어떻게 세나요?": {
+  "en": "How are views counted?",
+  "ja": "閲覧数はどう数えますか？",
+  "zh": "瀏覽次數怎麼計算？"
+ },
+ "조회의 약 ": {
+  "en": "about this share of views: ",
+  "ja": "閲覧の約 ",
+  "zh": "瀏覽的約 "
+ },
+ "주변": {
+  "en": "Nearby",
+  "ja": "周辺",
+  "zh": "周圍"
+ },
+ "주변 사진": {
+  "en": "Neighbours",
+  "ja": "周辺の写真",
+  "zh": "周圍相片"
+ },
+ "주변 사진과 비슷함": {
+  "en": "Similar to neighbours",
+  "ja": "周辺の写真と同程度",
+  "zh": "與周圍相片相近"
+ },
+ "주변 사진보다 약 ": {
+  "en": "vs neighbours: about ",
+  "ja": "周辺の写真より約 ",
+  "zh": "比周圍相片約 "
+ },
+ "주소 복사": {
+  "en": "Copy URL",
+  "ja": "アドレスをコピー",
+  "zh": "複製網址"
+ },
+ "주소를 복사했습니다": {
+  "en": "URL copied",
+  "ja": "アドレスをコピーしました",
+  "zh": "已複製網址"
+ },
+ "준비 중": {
+  "en": "Preparing",
+  "ja": "準備中",
+  "zh": "準備中"
+ },
+ "줄어듦": {
+  "en": "Decreased",
+  "ja": "減少",
+  "zh": "減少"
+ },
+ "증가 Top": {
+  "en": "Top growth",
+  "ja": "増加 Top",
+  "zh": "增加 Top"
+ },
+ "증감": {
+  "en": "Change",
+  "ja": "増減",
+  "zh": "增減"
+ },
+ "증감률": {
+  "en": "Change %",
+  "ja": "増減率",
+  "zh": "增減率"
+ },
+ "증감률 = 증감 ÷ as-is. as-is 가 10회 이상인 사진만 셉니다 (작은 수는 조금만 올라도 몇백 %가 되므로).": {
+  "en": "Change % = change ÷ as-is. Only photos with as-is ≥ 10 are counted (small numbers give huge percentages).",
+  "ja": "増減率 = 増減 ÷ as-is。as-is が 10 回以上の写真だけ数えます（小さい数は少しの増加で数百 % になるため）。",
+  "zh": "增減率 = 增減 ÷ as-is。只計 as-is 達 10 次以上的相片（數字太小時稍增就會變成幾百 %）。"
+ },
+ "증감률 Top": {
+  "en": "Top change %",
+  "ja": "増減率 Top",
+  "zh": "增減率 Top"
+ },
+ "지금": {
+  "en": "Now",
+  "ja": "現在",
+  "zh": "目前"
+ },
+ "지금 순위": {
+  "en": "Rank now",
+  "ja": "現在の順位",
+  "zh": "目前名次"
+ },
+ "지금 폴더(": {
+  "en": "Current folder (",
+  "ja": "現在のフォルダ (",
+  "zh": "目前資料夾 ("
+ },
+ "지금: ": {
+  "en": "Now: ",
+  "ja": "現在: ",
+  "zh": "目前："
+ },
+ "지금까지 사진이 ": {
+  "en": "So far, photos: ",
+  "ja": "これまで写真が ",
+  "zh": "至今相片 "
+ },
+ "지금까지 조회": {
+  "en": "Views so far",
+  "ja": "これまでの閲覧",
+  "zh": "至今瀏覽"
+ },
+ "지난 24시간": {
+  "en": "Last 24 hours",
+  "ja": "過去 24 時間",
+  "zh": "過去 24 小時"
+ },
+ "지난 28일": {
+  "en": "Last 28 days",
+  "ja": "過去 28 日",
+  "zh": "過去 28 天"
+ },
+ "지난 365일": {
+  "en": "Last 365 days",
+  "ja": "過去 365 日",
+  "zh": "過去 365 天"
+ },
+ "지난 7일": {
+  "en": "Last 7 days",
+  "ja": "過去 7 日",
+  "zh": "過去 7 天"
+ },
+ "지난 90일": {
+  "en": "Last 90 days",
+  "ja": "過去 90 日",
+  "zh": "過去 90 天"
+ },
+ "지난 수집 뒤에 구글포토에 올린 사진입니다.": {
+  "en": "Uploaded to Google Photos after the previous import.",
+  "ja": "前回の取り込み後に Google フォトへアップロードした写真です。",
+  "zh": "上次匯入後才上傳到 Google 相簿的相片。"
+ },
+ "지난 수집 뒤에 새로 올린 사진은 조회수를 모두 이 기간의 조회로 셉니다.": {
+  "en": "Photos uploaded after the previous import count all their views in this period.",
+  "ja": "前回の取り込み後に新しくアップロードした写真は、閲覧数をすべてこの期間の閲覧として数えます。",
+  "zh": "上次匯入後新上傳的相片，其瀏覽次數全部算在本期間。"
+ },
+ "지운 이력": {
+  "en": "Deleted history",
+  "ja": "削除した履歴",
+  "zh": "已刪除的紀錄"
+ },
+ "직접 이어 붙임": {
+  "en": "Joined manually",
+  "ja": "手動で結合",
+  "zh": "手動接續"
+ },
+ "진단": {
+  "en": "Diagnostics",
+  "ja": "診断",
+  "zh": "診斷"
+ },
+ "진행": {
+  "en": "Progress",
+  "ja": "進行",
+  "zh": "進度"
+ },
+ "진행 상황 보기": {
+  "en": "Show progress",
+  "ja": "進行状況を見る",
+  "zh": "查看進度"
+ },
+ "진행 중": {
+  "en": "In progress",
+  "ja": "進行中",
+  "zh": "進行中"
+ },
+ "찍은 날": {
+  "en": "Taken",
+  "ja": "撮影日",
+  "zh": "拍攝日"
+ },
+ "찍은 날 ": {
+  "en": "Taken ",
+  "ja": "撮影日 ",
+  "zh": "拍攝日 "
+ },
+ "찍은 달별 조회": {
+  "en": "Views by month taken",
+  "ja": "撮影月別の閲覧",
+  "zh": "依拍攝月份的瀏覽"
+ },
+ "차": {
+  "en": "",
+  "ja": "回目",
+  "zh": " 次"
+ },
+ "차 ": {
+  "en": " ",
+  "ja": "回目 ",
+  "zh": " 次 "
+ },
+ "차  ": {
+  "en": "  ",
+  "ja": "回目  ",
+  "zh": " 次  "
+ },
+ "차 (": {
+  "en": " (",
+  "ja": "回目 (",
+  "zh": " 次 ("
+ },
+ "차 · ": {
+  "en": " · ",
+  "ja": "回目 · ",
+  "zh": " 次 · "
+ },
+ "차 → ": {
+  "en": " → ",
+  "ja": "回目 → ",
+  "zh": " 次 → "
+ },
+ "차 표": {
+  "en": " table",
+  "ja": "回目の表",
+  "zh": " 次表"
+ },
+ "차~": {
+  "en": "~",
+  "ja": "回目~",
+  "zh": " 次~"
+ },
+ "차까지 누적 순위가 바뀌는 모습을 보여 줍니다": {
+  "en": ".",
+  "ja": "回目まで累計順位が変わる様子を表示します",
+  "zh": " 次的累計名次變化"
+ },
+ "차수": {
+  "en": "Import #",
+  "ja": "回数",
+  "zh": "次數"
+ },
+ "찾기": {
+  "en": "Find",
+  "ja": "検索",
+  "zh": "尋找"
+ },
+ "찾는 사진이 없습니다.": {
+  "en": "No matching photos.",
+  "ja": "該当する写真がありません。",
+  "zh": "找不到相片。"
+ },
+ "처음 → 마지막": {
+  "en": "First → last",
+  "ja": "最初 → 最後",
+  "zh": "第一次 → 最後"
+ },
+ "처음 보인 기존 사진 ": {
+  "en": "Existing photos first seen: ",
+  "ja": "初めて見えた既存の写真 ",
+  "zh": "首次出現的既有相片 "
+ },
+ "처음 보인 뒤부터": {
+  "en": "Since first seen",
+  "ja": "初めて見えてから",
+  "zh": "自首次出現起"
+ },
+ "처음 보인 사진": {
+  "en": "First-seen photos",
+  "ja": "初めて見えた写真",
+  "zh": "首次出現的相片"
+ },
+ "처음 보인 사진 ": {
+  "en": "First-seen photos ",
+  "ja": "初めて見えた写真 ",
+  "zh": "首次出現的相片 "
+ },
+ "처음 보임": {
+  "en": "First seen",
+  "ja": "初出",
+  "zh": "首次出現"
+ },
+ "처음 보임 ": {
+  "en": "First seen ",
+  "ja": "初出 ",
+  "zh": "首次出現 "
+ },
+ "처음부터 증가": {
+  "en": "Growth from start",
+  "ja": "最初から増加",
+  "zh": "自開始即增加"
+ },
+ "첫 수집": {
+  "en": "First import",
+  "ja": "初回の取り込み",
+  "zh": "首次匯入"
+ },
+ "첫 수집이라 지금 값이 기준입니다.": {
+  "en": "First import, so the current values are the baseline.",
+  "ja": "初回の取り込みのため、現在の値が基準です。",
+  "zh": "這是首次匯入，目前數值即為基準。"
+ },
+ "최고 순위": {
+  "en": "Best rank",
+  "ja": "最高順位",
+  "zh": "最高名次"
+ },
+ "최근 300건": {
+  "en": "Last 300",
+  "ja": "最近 300 件",
+  "zh": "最近 300 筆"
+ },
+ "최근 늘어난 조회": {
+  "en": "Recent views gained",
+  "ja": "最近増えた閲覧",
+  "zh": "最近增加的瀏覽"
+ },
+ "최근 사건": {
+  "en": "Recent events",
+  "ja": "最近のイベント",
+  "zh": "最近事件"
+ },
+ "최근 수집": {
+  "en": "Latest import",
+  "ja": "最近の取り込み",
+  "zh": "最近匯入"
+ },
+ "최근 올린 순": {
+  "en": "Newest upload first",
+  "ja": "アップロードが新しい順",
+  "zh": "依上傳時間由新到舊"
+ },
+ "최근 찍은 순": {
+  "en": "Newest taken first",
+  "ja": "撮影が新しい順",
+  "zh": "依拍攝時間由新到舊"
+ },
+ "추세": {
+  "en": "Trend",
+  "ja": "傾向",
+  "zh": "趨勢"
+ },
+ "추이": {
+  "en": "Trend",
+  "ja": "推移",
+  "zh": "變化"
+ },
+ "추정 값입니다": {
+  "en": "Estimate",
+  "ja": "推定値です",
+  "zh": "為推測值"
+ },
+ "취소": {
+  "en": "Cancel",
+  "ja": "キャンセル",
+  "zh": "取消"
+ },
+ "칸에 보일 값": {
+  "en": "Cell value",
+  "ja": "セルに表示する値",
+  "zh": "儲存格顯示的值"
+ },
+ "켤 때마다 계산이 맞는지 스스로 확인해 로그에 남깁니다": {
+  "en": "Checks its own calculations at every start and logs the result",
+  "ja": "起動のたびに計算が正しいか自分で確認してログに残します",
+  "zh": "每次啟動都會自行核對計算並寫入記錄"
+ },
+ "테이크아웃 zip 이 있는 곳": {
+  "en": "Where the Takeout zips are",
+  "ja": "エクスポートの zip がある場所",
+  "zh": "匯出 zip 的位置"
+ },
+ "테이크아웃 가져오기": {
+  "en": "Import Takeout",
+  "ja": "エクスポートを取り込む",
+  "zh": "匯入匯出資料"
+ },
+ "테이크아웃 시각": {
+  "en": "Takeout time",
+  "ja": "エクスポート時刻",
+  "zh": "匯出時間"
+ },
+ "테이크아웃 열기": {
+  "en": "Open Takeout",
+  "ja": "エクスポートを開く",
+  "zh": "開啟 Google 匯出"
+ },
+ "테이크아웃 자동 받기": {
+  "en": "Automatic Takeout download",
+  "ja": "エクスポートの自動受信",
+  "zh": "自動下載匯出"
+ },
+ "테이크아웃에서 나온 이름": {
+  "en": "Name from Takeout",
+  "ja": "エクスポートでの名前",
+  "zh": "匯出資料中的名稱"
+ },
+ "테이크아웃을 열고 ‘모두 선택 해제’를 누릅니다.": {
+  "en": "Open Takeout and click “Deselect all”.",
+  "ja": "エクスポートを開き「選択をすべて解除」を押します。",
+  "zh": "開啟 Google 匯出並按「取消全選」。"
+ },
+ "테이크아웃의 사진별 imageViews 값을 씁니다. 구글이 세는 ‘지금까지의 누적’입니다.": {
+  "en": "Uses the per-photo imageViews value in Takeout — Google's cumulative count so far.",
+  "ja": "エクスポートの写真ごとの imageViews 値を使います。Google が数える「これまでの累計」です。",
+  "zh": "使用匯出資料中各相片的 imageViews 值，即 Google 計算的「至今累計」。"
+ },
+ "통계는 이미 저장했습니다. 다른 화면을 보셔도 계속 진행됩니다.": {
+  "en": "Stats are already saved. Work continues if you look at other screens.",
+  "ja": "統計は保存済みです。他の画面を見ていても続行します。",
+  "zh": "統計已儲存。看其他畫面時仍會繼續進行。"
+ },
+ "통계에 넣기": {
+  "en": "Include in stats",
+  "ja": "統計に含める",
+  "zh": "納入統計"
+ },
+ "툴 안 브라우저": {
+  "en": "Built-in browser",
+  "ja": "内蔵ブラウザ",
+  "zh": "內建瀏覽器"
+ },
+ "툴 안 브라우저 (WebView2)": {
+  "en": "Built-in browser (WebView2)",
+  "ja": "内蔵ブラウザ (WebView2)",
+  "zh": "內建瀏覽器 (WebView2)"
+ },
+ "툴 안 브라우저 창": {
+  "en": "Built-in browser window",
+  "ja": "内蔵ブラウザ ウィンドウ",
+  "zh": "內建瀏覽器視窗"
+ },
+ "툴 안 브라우저(또는 전용 크롬 창)에서 구글 로그인은 한 번만 직접 하시면, 그다음부터는 최신 내보내기의 zip 을 프로그램이 받아 바로 수집합니다. 비밀번호는 프로그램이 묻지도 저장하지도 않습니다.": {
+  "en": "Sign in to Google yourself once in the built-in browser (or dedicated Chrome window). After that the program downloads the zips of the latest export and imports them. It never asks for or stores your password.",
+  "ja": "内蔵ブラウザ（または専用 Chrome ウィンドウ）で Google へのログインを一度だけ自分で行えば、以後は最新エクスポートの zip をプログラムが受信してそのまま取り込みます。パスワードを尋ねることも保存することもありません。",
+  "zh": "只要在內建瀏覽器（或專用 Chrome 視窗）親自登入 Google 一次，之後程式會下載最新匯出的 zip 並直接匯入。程式不會詢問也不會儲存你的密碼。"
+ },
+ "툴 자체 창 (WebView2)": {
+  "en": "App's own window (WebView2)",
+  "ja": "アプリ自体のウィンドウ (WebView2)",
+  "zh": "程式自己的視窗 (WebView2)"
+ },
+ "특정 사진을 골라서 본 조회는 약 ": {
+  "en": "Deliberately picked views: about ",
+  "ja": "特定の写真を選んで見た閲覧は約 ",
+  "zh": "特意點看特定相片的瀏覽約 "
+ },
+ "파일 ": {
+  "en": "Files ",
+  "ja": "ファイル ",
+  "zh": "檔案 "
+ },
+ "판정": {
+  "en": "Verdict",
+  "ja": "判定",
+  "zh": "判定"
+ },
+ "평소대로면": {
+  "en": "Expected",
+  "ja": "通常なら",
+  "zh": "照平常"
+ },
+ "평소대로면 오를 만큼(예상)보다 더 오른 순서입니다. 예상 = 이 사진이 전에 앨범 전체 증가에서 차지하던 몫, 또는 같은 때 앞뒤 사진이 함께 오른 만큼 가운데 큰 값.": {
+  "en": "Sorted by how much more it rose than expected. Expected = the larger of this photo's earlier share of the album's growth, or how much its neighbours rose at the same time.",
+  "ja": "通常どおりなら増える分（予想）より多く増えた順です。予想 = この写真が以前アルバム全体の増加に占めていた割合、または同じ時期に前後の写真が一緒に増えた分のうち大きいほう。",
+  "zh": "依比預期多增加的量排序。預期 = 這張相片過去占整個相簿增加量的比例，或同時期前後相片一起增加的量，取較大者。"
+ },
+ "평소보다 2배 넘게 (5회 이상 더) 오른 사진이 ": {
+  "en": "Photos that rose over twice the usual (5+ more): ",
+  "ja": "通常の 2 倍超（5 回以上多く）増えた写真が ",
+  "zh": "增加超過平常 2 倍（多 5 次以上）的相片有 "
+ },
+ "폴더": {
+  "en": "Folder",
+  "ja": "フォルダ",
+  "zh": "資料夾"
+ },
+ "폴더 선택…": {
+  "en": "Choose folder…",
+  "ja": "フォルダを選択…",
+  "zh": "選擇資料夾…"
+ },
+ "폴더 이름 규칙": {
+  "en": "Folder naming",
+  "ja": "フォルダ名の規則",
+  "zh": "資料夾命名規則"
+ },
+ "폴더 이름 앞부분": {
+  "en": "Folder name prefix",
+  "ja": "フォルダ名の前半",
+  "zh": "資料夾名稱前段"
+ },
+ "폴더 이름: ": {
+  "en": "Folder name: ",
+  "ja": "フォルダ名: ",
+  "zh": "資料夾名稱："
+ },
+ "프로그램": {
+  "en": "Program",
+  "ja": "プログラム",
+  "zh": "程式"
+ },
+ "프로그램과 연결이 끊겼습니다. 프로그램을 다시 실행해 주세요.": {
+  "en": "Lost connection to the program. Please start it again.",
+  "ja": "プログラムとの接続が切れました。もう一度起動してください。",
+  "zh": "與程式的連線已中斷，請重新啟動程式。"
+ },
+ "하루 ": {
+  "en": "per day ",
+  "ja": "1 日 ",
+  "zh": "每天 "
+ },
+ "한 번도 안 쉼": {
+  "en": "Never paused",
+  "ja": "一度も休まず",
+  "zh": "從未停滯"
+ },
+ "한 장 평균": {
+  "en": "Avg per photo",
+  "ja": "1 枚平均",
+  "zh": "每張平均"
+ },
+ "합계": {
+  "en": "Sum",
+  "ja": "合計",
+  "zh": "合計"
+ },
+ "해당하는 사진이 없습니다": {
+  "en": "No matching photos",
+  "ja": "該当する写真がありません",
+  "zh": "沒有符合的相片"
+ },
+ "해당하는 사진이 없습니다.": {
+  "en": "No matching photos.",
+  "ja": "該当する写真がありません。",
+  "zh": "沒有符合的相片。"
+ },
+ "화면": {
+  "en": "Screen",
+  "ja": "画面",
+  "zh": "畫面"
+ },
+ "화면 여는 방식": {
+  "en": "How the screen opens",
+  "ja": "画面の開き方",
+  "zh": "畫面開啟方式"
+ },
+ "화면 여는 방식은 다음 실행부터 바뀝니다": {
+  "en": "The screen mode changes from the next start",
+  "ja": "画面の開き方は次回の起動から変わります",
+  "zh": "畫面開啟方式自下次啟動起生效"
+ },
+ "확인란을 눌러야 지웁니다": {
+  "en": "Tick the box to delete",
+  "ja": "チェックを入れると削除します",
+  "zh": "需勾選才會刪除"
+ },
+ "확인하기": {
+  "en": "Check",
+  "ja": "確認する",
+  "zh": "確認"
+ },
+ "회": {
+  "en": "",
+  "ja": "回",
+  "zh": " 次"
+ },
+ "회 (누적·증가는 ‘2. 수집 비교’ 에서 확인)": {
+  "en": " (see totals and growth in 2. Compare)",
+  "ja": "回（累計・増加は「2. 取り込み比較」で確認）",
+  "zh": " 次（累計與增加請在「2. 匯入比較」查看）"
+ },
+ "회 · 새 썸네일 ": {
+  "en": " · new thumbnails ",
+  "ja": "回 · 新規サムネイル ",
+  "zh": " 次 · 新縮圖 "
+ },
+ "회 더": {
+  "en": " more",
+  "ja": "回多く",
+  "zh": " 次以上"
+ },
+ "회 더 열렸습니다.": {
+  "en": " more opens.",
+  "ja": "回多く開かれました。",
+  "zh": " 次額外開啟。"
+ },
+ "회 지나갔습니다. 끝까지 내려간 비율은 약 ": {
+  "en": " passes. Share reaching the end: about ",
+  "ja": "回通過しました。最後まで進んだ割合は約 ",
+  "zh": " 次經過。看到最後的比例約 "
+ },
+ "회, ": {
+  "en": ", ",
+  "ja": "回, ",
+  "zh": " 次、"
+ },
+ "회, 가운데는 ": {
+  "en": ", middle ",
+  "ja": "回, 中央は ",
+  "zh": " 次，中間 "
+ },
+ "회, 맨 끝은 ": {
+  "en": ", end ",
+  "ja": "回, 末尾は ",
+  "zh": " 次，最後 "
+ },
+ "회, 사진 한 장 ": {
+  "en": ", per photo ",
+  "ja": "回, 写真 1 枚 ",
+  "zh": " 次，每張相片 "
+ },
+ "회가 들어 있습니다.": {
+  "en": " views included.",
+  "ja": "回が含まれています。",
+  "zh": " 次。"
+ },
+ "회씩 올랐습니다. ": {
+  "en": " each. ",
+  "ja": "回ずつ増えました。",
+  "zh": " 次。"
+ },
+ "회입니다.": {
+  "en": ".",
+  "ja": "回です。",
+  "zh": " 次。"
+ },
+ "휴지통으로": {
+  "en": "To Recycle Bin",
+  "ja": "ごみ箱へ",
+  "zh": "丟到資源回收筒"
+ },
+ "휴지통으로 보냄": {
+  "en": "Sent to Recycle Bin",
+  "ja": "ごみ箱へ送りました",
+  "zh": "已丟到資源回收筒"
+ },
+ "📖 그림으로 보기 (9단계 메뉴얼)": {
+  "en": "📖 Illustrated guide (9 steps)",
+  "ja": "📖 図で見る（9 ステップのマニュアル）",
+  "zh": "📖 圖解說明（9 步驟手冊）"
+ },
+ "언어 · Language · 言語 · 語言": {
+  "en": "Language · 언어 · 言語 · 語言",
+  "ja": "言語 · Language · 언어 · 語言",
+  "zh": "語言 · Language · 언어 · 言語"
+ },
+ "언어 · Language": {
+  "en": "Language",
+  "ja": "言語",
+  "zh": "語言"
+ },
+ "이 프로그램은 Google 의 제품이 아니며 Google 과 제휴·보증 관계가 없습니다. Google, Google 포토는 Google LLC 의 상표입니다.": {
+  "en": "This program is not a Google product and is not affiliated with or endorsed by Google. Google and Google Photos are trademarks of Google LLC.",
+  "ja": "このプログラムは Google の製品ではなく、Google との提携・承認関係はありません。Google、Google フォトは Google LLC の商標です。",
+  "zh": "本程式並非 Google 的產品，與 Google 沒有合作或背書關係。Google、Google 相簿是 Google LLC 的商標。"
+ },
+ "📖 신청 방법 보기 (그림 9단계 · 한·EN·日·繁中)": {
+  "en": "📖 How to request (9 illustrated steps)",
+  "ja": "📖 申請方法を見る（図 9 ステップ）",
+  "zh": "📖 查看申請方式（9 步驟圖解）"
+ },
+ "폴더 선택 창을 열었습니다. 안 보이면 작업 표시줄의 ‘": {
+  "en": "Folder picker opened. If hidden, click “",
+  "ja": "フォルダ選択画面を開きました。見えない場合はタスクバーの「",
+  "zh": "資料夾選取視窗已開啟。若看不到，請點工作列的「"
+ },
+ "옮길 폴더 (예: C:\\\\구글테이크아웃\\\\조회수자료)": {
+  "en": "Destination folder (e.g. C:\\\\GoogleTakeout\\\\ViewData)",
+  "ja": "移動先フォルダ（例: C:\\\\GoogleTakeout\\\\ViewData）",
+  "zh": "目的資料夾（例：C:\\\\GoogleTakeout\\\\ViewData）"
+ },
+ "구글포토 공유앨범 조회수 체크 · 7. 가져오기": {
+  "en": "Google Photos Shared Album View Count Checker · 7. Import",
+  "ja": "Googleフォト 共有アルバム閲覧数チェック · 7. 取り込み",
+  "zh": "Google 相簿 共享相簿瀏覽次數檢查 · 7. 匯入"
+ },
+ "테이크아웃을 한 번 더 수집하면 그 사이에 늘어난 조회수가 나옵니다.": {
+  "en": "Import Takeout once more to see the views gained in between.",
+  "ja": "Takeout をもう一度取り込むと、その間に増えた閲覧数が出ます。",
+  "zh": "再匯入一次 Takeout，就會顯示這段期間增加的瀏覽次數。"
+ },
+ "만든 사람: ": {
+  "en": "Made by: ",
+  "ja": "作者: ",
+  "zh": "作者："
+ },
+ "화면 전체 · 메뉴얼 · 안내 글에 적용됩니다": {
+  "en": "Applies to all screens, the guide and messages",
+  "ja": "画面全体 · マニュアル · メッセージに適用されます",
+  "zh": "套用於所有畫面、手冊與訊息"
+ },
+ "zip 파일을 고르지 않았습니다.": {
+  "en": "No zip file chosen.",
+  "ja": "zip ファイルが選ばれていません。",
+  "zh": "未選擇 zip 檔。"
+ },
+ "zip 파일 고르기": {
+  "en": "Choose zip files",
+  "ja": "zip ファイルを選ぶ",
+  "zh": "選擇 zip 檔"
+ },
+ "폴더째 고르기": {
+  "en": "Choose a folder",
+  "ja": "フォルダごと選ぶ",
+  "zh": "選擇整個資料夾"
+ },
+ "또는 zip 파일을 이 창에 끌어다 놓으세요": {
+  "en": "or drop the zip files onto this window",
+  "ja": "または zip ファイルをこのウィンドウにドロップ",
+  "zh": "或將 zip 檔拖放到此視窗"
+ },
+ "나뉘어 받은 zip(001, 002, …)을 모두 함께 고르세요. 압축은 풀지 않아도 됩니다(zip 안을 바로 읽습니다). 사진은 이 브라우저 안에서만 읽고 어디로도 보내지 않습니다.": {
+  "en": "Select all parts (001, 002, …) together. No need to unzip — the zips are read directly. Photos are read only inside this browser and are never sent anywhere.",
+  "ja": "分割された zip（001, 002, …）をすべて一緒に選んでください。解凍は不要です（zip を直接読みます）。写真はこのブラウザ内だけで読み込み、どこにも送信しません。",
+  "zh": "請一併選擇所有分割的 zip（001、002…）。不需解壓縮（直接讀取 zip）。相片只在此瀏覽器內讀取，不會傳送到任何地方。"
+ },
+ "사진과 통계는 이 브라우저 안에만 저장됩니다. 어디로도 보내지 않습니다.": {
+  "en": "Photos and stats are stored only in this browser. Nothing is sent anywhere.",
+  "ja": "写真と統計はこのブラウザ内だけに保存されます。どこにも送信しません。",
+  "zh": "相片與統計只儲存在此瀏覽器內，不會傳送到任何地方。"
+ },
+ "수집 설정": {
+  "en": "Import options",
+  "ja": "取り込み設定",
+  "zh": "匯入設定"
+ },
+ "썸네일 만들기 (사진을 작게 줄여 이 브라우저에 저장합니다)": {
+  "en": "Make thumbnails (small copies saved in this browser)",
+  "ja": "サムネイルを作成（縮小した写真をこのブラウザに保存）",
+  "zh": "製作縮圖（將縮小的相片存在此瀏覽器）"
+ },
+ "브라우저에서 읽음": {
+  "en": "Read in browser",
+  "ja": "ブラウザで読み込み",
+  "zh": "於瀏覽器讀取"
+ },
+ "통계 · 썸네일은 이 브라우저 안에만 저장됩니다": {
+  "en": "Stats and thumbnails are stored only in this browser",
+  "ja": "統計 · サムネイルはこのブラウザ内だけに保存されます",
+  "zh": "統計 · 縮圖只儲存在此瀏覽器內"
+ },
+ "다른 브라우저나 다른 컴퓨터에서는 보이지 않습니다. 브라우저 자료를 지우면 함께 지워지니 백업 파일을 받아 두세요.": {
+  "en": "They are not visible in other browsers or on other computers. Clearing browser data deletes them too, so keep a backup file.",
+  "ja": "他のブラウザや他のパソコンでは表示されません。ブラウザのデータを消すと一緒に消えるので、バックアップ ファイルを保存しておいてください。",
+  "zh": "在其他瀏覽器或其他電腦上看不到。清除瀏覽器資料時會一併刪除，請先下載備份檔。"
+ },
+ "백업 파일 받기": {
+  "en": "Download backup",
+  "ja": "バックアップを保存",
+  "zh": "下載備份檔"
+ },
+ "백업 파일 불러오기": {
+  "en": "Load backup",
+  "ja": "バックアップを読み込む",
+  "zh": "載入備份檔"
+ },
+ "이력 ": {
+  "en": "History ",
+  "ja": "履歴 ",
+  "zh": "紀錄 "
+ },
+ "건 · 썸네일 ": {
+  "en": " · thumbnails ",
+  "ja": "件 · サムネイル ",
+  "zh": " 筆 · 縮圖 "
+ },
+ "장을 불러왔습니다": {
+  "en": " loaded",
+  "ja": "枚を読み込みました",
+  "zh": " 張已載入"
+ },
+ "이 브라우저의 자료를 모두 지울까요?": {
+  "en": "Delete all data in this browser?",
+  "ja": "このブラウザのデータをすべて削除しますか？",
+  "zh": "要刪除此瀏覽器中的所有資料嗎？"
+ },
+ "수집 이력과 썸네일이 모두 지워집니다. 되돌릴 수 없습니다.": {
+  "en": "All import history and thumbnails will be deleted. This cannot be undone.",
+  "ja": "取り込み履歴とサムネイルがすべて削除されます。元に戻せません。",
+  "zh": "所有匯入紀錄與縮圖都會刪除，無法復原。"
+ },
+ "모두 지우기": {
+  "en": "Delete all",
+  "ja": "すべて削除",
+  "zh": "全部刪除"
+ },
+ "자료 모두 지우기": {
+  "en": "Delete all data",
+  "ja": "データをすべて削除",
+  "zh": "刪除所有資料"
+ },
+ "백업 파일은 윈도우 판의 자료 폴더와 같은 모양이라, 윈도우 판 자료 폴더를 zip 으로 묶어 여기로 불러올 수도 있습니다.": {
+  "en": "The backup has the same layout as the Windows version's data folder, so you can zip that folder and load it here too.",
+  "ja": "バックアップは Windows 版のデータ フォルダと同じ構成なので、そのフォルダを zip にしてここに読み込むこともできます。",
+  "zh": "備份檔與 Windows 版資料夾的結構相同，也可以把該資料夾壓成 zip 後在此載入。"
+ },
+ "모든 처리는 이 브라우저 안에서만 합니다. 사진이나 통계를 인터넷으로 보내지 않습니다.": {
+  "en": "Everything is processed inside this browser. No photos or stats are sent over the internet.",
+  "ja": "すべての処理はこのブラウザ内だけで行います。写真や統計をインターネットに送信しません。",
+  "zh": "所有處理都只在此瀏覽器內進行，不會將相片或統計傳到網路上。"
+ },
+ "자동 (브라우저 언어)": {
+  "en": "Auto (browser language)",
+  "ja": "自動（ブラウザの言語）",
+  "zh": "自動（瀏覽器語言）"
+ },
+ "내려받기": {
+  "en": "Downloads",
+  "ja": "ダウンロード",
+  "zh": "下載"
+ },
+ "엑셀에서 바로 열리는 CSV 와 진단 파일": {
+  "en": "CSV files that open in Excel, and a diagnostics file",
+  "ja": "Excel で開ける CSV と診断ファイル",
+  "zh": "可直接用 Excel 開啟的 CSV 與診斷檔"
+ },
+ "사진 × 수집 표 (CSV)": {
+  "en": "Photos × imports (CSV)",
+  "ja": "写真 × 取り込み表 (CSV)",
+  "zh": "相片 × 匯入表 (CSV)"
+ },
+ "최근 비교 (CSV)": {
+  "en": "Latest comparison (CSV)",
+  "ja": "最新の比較 (CSV)",
+  "zh": "最近的比較 (CSV)"
+ },
+ "앨범 추세 (CSV)": {
+  "en": "Album trend (CSV)",
+  "ja": "アルバム推移 (CSV)",
+  "zh": "相簿趨勢 (CSV)"
+ },
+ "진단 파일 받기": {
+  "en": "Download diagnostics",
+  "ja": "診断ファイルを保存",
+  "zh": "下載診斷檔"
+ },
+ "진단 파일: 로그 · 자가 점검 · 이력 요약 (사진 · 썸네일 · 구글포토 주소는 넣지 않음). 문제가 생기면 이 파일을 전달해 주세요.": {
+  "en": "Diagnostics file: logs · self-check · history summary (no photos, thumbnails or Google Photos addresses). Send this file if something goes wrong.",
+  "ja": "診断ファイル: ログ · 自己点検 · 履歴の要約（写真 · サムネイル · Google フォトのアドレスは含みません）。問題が起きたらこのファイルを送ってください。",
+  "zh": "診斷檔：記錄 · 自我檢查 · 紀錄摘要（不含相片、縮圖與 Google 相簿網址）。發生問題時請提供此檔。"
+ },
+ "zip 파일을 놓아 주세요": {
+  "en": "Please drop zip files",
+  "ja": "zip ファイルをドロップしてください",
+  "zh": "請拖放 zip 檔"
+ },
+ "작업이 끝난 뒤에 다시 해 주세요": {
+  "en": "Try again after the current job ends",
+  "ja": "作業が終わってからやり直してください",
+  "zh": "請在工作結束後再試"
+ },
+ "지금은 예시 화면입니다. 내 zip 은 내 자료 화면에서 고를 수 있습니다.": {
+  "en": "This is the demo. Choose your own zip files on the main page.",
+  "ja": "これはサンプル画面です。ご自分の zip はメイン画面で選べます。",
+  "zh": "目前是範例畫面。請到主畫面選擇你自己的 zip。"
+ },
+ "내 자료로 시작": {
+  "en": "Start with my data",
+  "ja": "自分のデータで始める",
+  "zh": "使用我的資料"
+ },
+ "내 공유앨범, 어떤 사진을 제일 많이 봤을까요?": {
+  "en": "Which photo in your shared album gets viewed the most?",
+  "ja": "共有アルバムでいちばん見られた写真は？",
+  "zh": "共享相簿中，哪張相片最多人看？"
+ },
+ "구글포토 공유앨범의 사진·동영상별 조회수와 순위 변화를 보여 드립니다. 설치도 가입도 없습니다.": {
+  "en": "See view counts and rank changes for every photo and video in your Google Photos shared albums. No install, no sign-up.",
+  "ja": "Google フォトの共有アルバムにある写真・動画ごとの閲覧数と順位の変化を表示します。インストールも登録も不要です。",
+  "zh": "顯示 Google 相簿共享相簿中每張相片與影片的瀏覽次數與排名變化。免安裝、免註冊。"
+ },
+ "먼저 구경해 보세요": {
+  "en": "Take a look first",
+  "ja": "まずは見てみましょう",
+  "zh": "先看看範例"
+ },
+ "zip 이 없어도 됩니다. 지어낸 앨범 4개, 12주치 자료로 모든 화면을 볼 수 있습니다.": {
+  "en": "No zip needed. Explore every screen with 4 made-up albums and 12 weeks of sample data.",
+  "ja": "zip は不要です。架空のアルバム4つ・12週間分のサンプルデータで全画面を試せます。",
+  "zh": "不需要 zip。以 4 本虛構相簿、12 週的範例資料瀏覽所有畫面。"
+ },
+ "예시로 보기": {
+  "en": "View demo",
+  "ja": "サンプルを見る",
+  "zh": "查看範例"
+ },
+ "내 자료로 보기": {
+  "en": "Use your own data",
+  "ja": "自分のデータで見る",
+  "zh": "使用你自己的資料"
+ },
+ "구글 테이크아웃에서 받은 zip 을 골라 주세요. 아직 없으면 테이크아웃에서 Google 포토만 골라 내보내면 됩니다. ": {
+  "en": "Choose the zip files from Google Takeout. Don't have them yet? Export only Google Photos in Takeout. ",
+  "ja": "Google データエクスポートで受け取った zip を選んでください。まだない場合は、Google フォトだけを選んでエクスポートします。 ",
+  "zh": "請選擇從 Google 匯出取得的 zip。還沒有的話，在 Google 匯出中只選 Google 相簿即可。 "
+ },
+ "구글 테이크아웃 열기": {
+  "en": "Open Google Takeout",
+  "ja": "Google データエクスポートを開く",
+  "zh": "開啟 Google 匯出"
+ },
+ "예시 화면": {
+  "en": "Demo",
+  "ja": "サンプル画面",
+  "zh": "範例畫面"
+ },
+ "지어낸 자료입니다. 마음껏 눌러 보세요. 다시 열면 처음으로 돌아갑니다.": {
+  "en": "Made-up data. Click around freely; it resets when you reopen it.",
+  "ja": "架空のデータです。自由に操作してください。開き直すと元に戻ります。",
+  "zh": "這是虛構資料，請隨意點選。重新開啟後會恢復原狀。"
+ },
+ "소스 코드 보기 (AGPL)": {
+  "en": "View source code (AGPL)",
+  "ja": "ソースコードを見る (AGPL)",
+  "zh": "查看原始碼 (AGPL)"
+ },
+ "정말 아무 데도 보내지 않는지 직접 확인하실 수 있습니다. ": {
+  "en": "Don't take our word that nothing is sent anywhere. Check it yourself. ",
+  "ja": "どこにも送信しないことを、ご自身で確かめられます。 ",
+  "zh": "是否真的不會傳送到任何地方，你可以自行確認。 "
+ }
+}

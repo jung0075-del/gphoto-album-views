@@ -1,5 +1,11 @@
 # Changelog · 변경 내역
 
+## 1.8.2 (browser version only) — 2026-12-31
+- **The browser version is now open source** (AGPL-3.0): [web-src](web-src), with a build script that reproduces the published pages.
+- The page now tells the browser to block connections to any other site (Content-Security-Policy).
+- The Windows app stays at 1.8.1 and is closed source.
+- 웹 판 소스 공개(AGPL-3.0), 다른 사이트로의 통신을 막는 설정 추가. 윈도우 판은 1.8.1 그대로.
+
 ## 1.8.1 — 2026-12-31
 - **Live demo**: https://jung0075-del.github.io/gphoto-album-views/index.html?demo=1 — explore every screen with made-up data, no Takeout needed. Kept separate from your own data.
 - New first screen; link previews when the page is shared.
