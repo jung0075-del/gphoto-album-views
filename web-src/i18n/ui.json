@@ -3508,5 +3508,120 @@
   "en": "Don't take our word that nothing is sent anywhere. Check it yourself. ",
   "ja": "どこにも送信しないことを、ご自身で確かめられます。 ",
   "zh": "是否真的不會傳送到任何地方，你可以自行確認。 "
+ },
+ "이 사진의 반응은 아직 읽지 않았습니다": {
+  "en": "Reactions for this photo have not been read yet",
+  "ja": "この写真のリアクションはまだ読み取っていません",
+  "zh": "尚未讀取這張相片的回應"
+ },
+ "좋아요": {
+  "en": "Likes",
+  "ja": "いいね",
+  "zh": "喜歡"
+ },
+ "댓글": {
+  "en": "Comments",
+  "ja": "コメント",
+  "zh": "留言"
+ },
+ "이름 없음": {
+  "en": "No name",
+  "ja": "名前なし",
+  "zh": "無名稱"
+ },
+ "이름 가리기": {
+  "en": "Hide names",
+  "ja": "名前を隠す",
+  "zh": "隱藏名稱"
+ },
+ "이름 보기": {
+  "en": "Show names",
+  "ja": "名前を表示",
+  "zh": "顯示名稱"
+ },
+ "좋아요 많은 순": {
+  "en": "Most liked",
+  "ja": "いいねが多い順",
+  "zh": "最多喜歡"
+ },
+ "댓글 많은 순": {
+  "en": "Most commented",
+  "ja": "コメントが多い順",
+  "zh": "最多留言"
+ },
+ "많이 봤는데 반응 없는 사진": {
+  "en": "Viewed a lot, no reaction",
+  "ja": "よく見られたのに反応なし",
+  "zh": "觀看多但無回應"
+ },
+ "반응": {
+  "en": "Reactions",
+  "ja": "リアクション",
+  "zh": "回應"
+ },
+ "좋아요 · 댓글": {
+  "en": "Likes · Comments",
+  "ja": "いいね・コメント",
+  "zh": "喜歡 · 留言"
+ },
+ "아직 좋아요나 댓글이 없습니다.": {
+  "en": "No likes or comments yet.",
+  "ja": "いいねやコメントはまだありません。",
+  "zh": "還沒有喜歡或留言。"
+ },
+ "좋아요와 댓글은 1.9.0 부터 읽습니다. 같은 테이크아웃 zip 을 다시 가져오거나 새로 받아 수집하면 나옵니다.": {
+  "en": "Likes and comments are read since version 1.9.0. Import the same Takeout zips again, or a new export, to see them.",
+  "ja": "いいねとコメントは 1.9.0 から読み取ります。同じエクスポートの zip を取り込み直すか、新しくエクスポートすると表示されます。",
+  "zh": "1.9.0 起會讀取喜歡與留言。重新匯入相同的 zip，或匯入新的匯出檔即可顯示。"
+ },
+ "아직 좋아요나 댓글이 없습니다. 공유앨범에서 받은 반응이 여기에 모입니다.": {
+  "en": "No likes or comments yet. Reactions from your shared albums will show up here.",
+  "ja": "いいねやコメントはまだありません。共有アルバムで届いたリアクションがここに集まります。",
+  "zh": "還沒有喜歡或留言。共享相簿收到的回應會顯示在這裡。"
+ },
+ "장 가운데 ": {
+  "en": " photos, ",
+  "ja": "枚のうち ",
+  "zh": "張中有 "
+ },
+ "명": {
+  "en": " people",
+  "ja": "人",
+  "zh": " 人"
+ },
+ "마지막 수집에는 반응 자료가 없어 그 앞 수집의 값을 보여 줍니다.": {
+  "en": "The last import has no reaction data, so values from an earlier import are shown.",
+  "ja": "最後の取り込みにはリアクションのデータがないため、その前の値を表示しています。",
+  "zh": "最後一次匯入沒有回應資料，因此顯示先前匯入的數值。"
+ },
+ "반응이 많은 사진": {
+  "en": "Photos with the most reactions",
+  "ja": "リアクションが多い写真",
+  "zh": "最多回應的相片"
+ },
+ "누적 조회 ": {
+  "en": "Total views ",
+  "ja": "累計閲覧 ",
+  "zh": "累計瀏覽 "
+ },
+ "최근 반응": {
+  "en": "Recent reactions",
+  "ja": "最近のリアクション",
+  "zh": "最近的回應"
+ },
+ "공유앨범에서 사람들이 남긴 반응입니다. 지금 남아 있는 것만 셉니다": {
+  "en": "What people left on your shared albums. Only reactions that still exist are counted",
+  "ja": "共有アルバムに残されたリアクションです。現在残っているものだけを数えます",
+  "zh": "大家在共享相簿留下的回應，只計算目前仍存在的"
+ },
+ "사진 ": {
+  "en": "Of ",
+  "ja": "写真 ",
+  "zh": "相片 "
+ },
+ "장에 반응 · ": {
+  "en": " with reactions · ",
+  "ja": "枚に反応 · ",
+  "zh": " 張有回應 · "
  }
 }

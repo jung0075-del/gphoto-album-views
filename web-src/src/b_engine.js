@@ -91,7 +91,7 @@ async function scanParse(g, progress, cancel) {
       continue;
     }
     g.jsonCount++; if (J.B(d, "trashed")) { g.trashed++; continue; }
-    const p = { json: e.name, title: J.S(d, "title").trim(), url: J.S(d, "url"), taken: J.L(J.O(d, "photoTakenTime"), "timestamp", J.L(J.O(d, "creationTime"), "timestamp")), created: J.L(J.O(d, "creationTime"), "timestamp"), hasViews: "imageViews" in d, views: Math.max(0, J.L(d, "imageViews")), entry: null, media: null, size: 0, thumb: null, dupNo: 0 };
+    const p = { json: e.name, title: J.S(d, "title").trim(), url: J.S(d, "url"), taken: J.L(J.O(d, "photoTakenTime"), "timestamp", J.L(J.O(d, "creationTime"), "timestamp")), created: J.L(J.O(d, "creationTime"), "timestamp"), hasViews: "imageViews" in d, views: Math.max(0, J.L(d, "imageViews")), r: reactsOf(d), entry: null, media: null, size: 0, thumb: null, dupNo: 0 };
     const dm = media.get(e.dir.toLowerCase()); const fm = dm ? findMedia(e.name, p.title, dm) : [null, 0]; p.dupNo = fm[1]; const me = fm[0];
     if (me) { p.entry = me; p.media = me.name; p.size = me.size; const dk = e.dir.toLowerCase(); let us = used.get(dk); if (!us) used.set(dk, us = new Set()); us.add(me.name.toLowerCase()); }
     if (p.title.length === 0) p.title = p.media || e.name;
@@ -121,6 +121,13 @@ async function scanParse(g, progress, cancel) {
   g.parsed = true; progress(TrT("분석 끝"), jsons.length, jsons.length);
 }
 
+// 공유앨범에서 받은 반응: 좋아요(l) · 댓글(x) · 남긴 사람(o) · 시각(t). 사진 json 의 sharedAlbumComments (1.9.0)
+function reactsOf(d) { const r = []; for (const c of J.A(d, "sharedAlbumComments")) { if (!c || typeof c !== "object") continue; const q = { l: J.B(c, "liked"), x: J.S(c, "text").trim().slice(0, 2000), o: J.S(c, "contentOwnerName").trim(), t: J.L(J.O(c, "creationTime"), "timestamp") }; if (q.l) q.x = ""; if (q.l || q.x.length > 0) r.push(q); } return r; }
+const reactsIn = p => J.A(p, "r").filter(c => c && typeof c === "object").map(c => ({ l: J.B(c, "l"), x: J.S(c, "x"), o: J.S(c, "o"), t: J.L(c, "t") }));
+const reactId = q => q.t + "|" + (q.l ? "1" : "0") + "|" + q.o + "|" + q.x;
+const likesOf = x => x.R.filter(q => q.l).length, cmtsOf = x => x.R.filter(q => !q.l).length;
+const hasReact = s => J.L(s.info, "react") > 0;
+
 // ───────── 저장 (윈도우 판의 자료 폴더 대신 브라우저 저장소)
 const ST = { albums: [], snaps: [], gone: [], settings: {}, rev: 1, thumbFail: {}, thumbSame: {}, thumbs: new Map(), born: null, cache: new Map(), warning: null };
 const snapTime = s => { const t = stampUnix(s.stamp); return t != null ? t : s.date; };
@@ -129,7 +136,7 @@ function loadSnap(d) {
   if (!d || !J.S(d, "id")) return null;
   const s = { id: J.S(d, "id"), label: J.S(d, "label"), note: J.S(d, "note"), date: J.L(d, "date"), importedAt: J.L(d, "importedAt"), stamp: J.S(d, "stamp"), sourceState: J.S(d, "sourceState", "present"), folder: J.S(d, "sourceFolder"), info: J.O(d, "info") || {}, warnings: J.SA(d, "warnings"), sourceCount: 0, sourceSize: 0, albums: [], doc: d };
   for (const o of J.A(d, "sources")) { s.sourceCount++; s.sourceSize += J.L(o, "size"); }
-  for (const x of J.A(d, "albums")) { if (!x || typeof x !== "object") continue; const a = { id: J.S(x, "id"), folder: J.S(x, "folder"), title: J.S(x, "title"), kind: J.S(x, "kind", "album"), photos: [] }; for (const p of J.A(x, "photos")) if (p && typeof p === "object") a.photos.push({ k: J.S(p, "k"), n: J.S(p, "n"), t: J.L(p, "t"), v: J.L(p, "v"), u: J.S(p, "u"), h: J.S(p, "h"), y: J.S(p, "y", "image"), c: J.L(p, "c") }); s.albums.push(a); }
+  for (const x of J.A(d, "albums")) { if (!x || typeof x !== "object") continue; const a = { id: J.S(x, "id"), folder: J.S(x, "folder"), title: J.S(x, "title"), kind: J.S(x, "kind", "album"), photos: [] }; for (const p of J.A(x, "photos")) if (p && typeof p === "object") a.photos.push({ k: J.S(p, "k"), n: J.S(p, "n"), t: J.L(p, "t"), v: J.L(p, "v"), u: J.S(p, "u"), h: J.S(p, "h"), y: J.S(p, "y", "image"), c: J.L(p, "c"), r: reactsIn(p) }); s.albums.push(a); }
   return s;
 }
 const sortSnaps = () => ST.snaps.sort(by(asc(snapTime), asc(s => s.importedAt)));
@@ -166,11 +173,11 @@ async function commit(g, label, date, note, map, warnings) {
     if (!r) { r = { id: (window.__webTestIds && window.__webTestIds[f.finalTitle || f.title]) || "a" + sha10(g.id + "|" + f.folderPath + "|" + Math.random() + "|" + Date.now()).slice(0, 10), name: f.finalTitle || f.title, kind: f.kind, hidden: f.kind !== "album" && anyAlbum, userNamed: false, titles: [], mergedInto: null, suggest: null, suggestRate: 0 }; ST.albums.push(r); if (!explicitNew && f.suggestId != null) { r.suggest = f.suggestId; r.suggestRate = f.suggestRate; } }
     if (!r.titles.some(t => norm(t) === norm(f.title))) r.titles.push(f.title);
     const numbered = r.name.startsWith(f.title + " ("); if (!r.userNamed && !numbered && want !== "new" && f.hasMeta && !ST.snaps.some(s => s.date > date && s.id !== g.id)) r.name = f.title;
-    albums.push({ id: r.id, folder: f.folder, title: f.title, kind: f.kind, photos: f.photos.map(p => ({ k: p.key, n: p.title, t: p.taken, v: p.views, u: p.url, h: p.thumb || "", y: p.type, c: p.created })) });
+    albums.push({ id: r.id, folder: f.folder, title: f.title, kind: f.kind, photos: f.photos.map(p => Object.assign({ k: p.key, n: p.title, t: p.taken, v: p.views, u: p.url, h: p.thumb || "", y: p.type, c: p.created }, p.r.length > 0 ? { r: p.r } : {})) });
   }
   const old = existing(g.id); if (old) await DB.put("gone", "바꾸기전_" + Date.now() + "_" + old.id, old.doc);
   const d = { schema: 1, app: WEB_VER, id: g.id, stamp: g.stamp || "", label, note: note || "", date, importedAt: nowUnix(), sourceFolder: g.folder, sourceState: "web", sources: g.sources.map(s => ({ path: s.path, type: s.type, size: s.size, mtime: s.mtime, part: s.part, error: s.error })),
-    info: { json: g.jsonCount, photos: g.photoCount, withViews: g.withViews, noMedia: g.noMedia, noJson: g.noJson, trashed: g.trashed, listed: g.listed, got: g.got, complete: gComplete(g), missing: g.missing, errors: g.errorCount }, warnings, albums };
+    info: { json: g.jsonCount, photos: g.photoCount, withViews: g.withViews, noMedia: g.noMedia, noJson: g.noJson, trashed: g.trashed, listed: g.listed, got: g.got, complete: gComplete(g), missing: g.missing, errors: g.errorCount, react: 1 }, warnings, albums };
   await DB.put("snaps", g.id, d); await saveAlbums();
   const back = loadSnap(JSON.parse(JSON.stringify(d)));
   if (!back || sum(back.albums, a => a.photos.length) !== g.photoCount || sum(back.albums, a => sum(a.photos, p => p.v)) !== sum(g.albums, aViews)) throw new Error(TrT("저장한 통계를 다시 읽어 확인하는 데 실패했습니다. 원본은 지우지 않습니다."));
@@ -199,15 +206,16 @@ function buildLedger(album) {
   if (!ST.born) { ST.born = new Map(); for (const s of g.S) for (const a of s.albums) for (const p of a.photos) if (p.c > 0 && p.u.length > 0) ST.born.set(p.u, p.c); }
   const cs = new Map(), albumLast = new Map();
   for (let i = 0; i < n; i++) {
-    const now = new Map(), order = [], here = [];
+    const now = new Map(), order = [], here = [], rx = hasReact(g.S[i]);
     for (const a of g.S[i].albums) {
       const r = resolveA(a.id); if (!r || !(album.length > 0 ? r.id === album : !r.hidden)) continue; const aid = r.id; here.push(aid);
       for (const p of a.photos) {
         const c = p.u.length > 0 ? p.u : aid + "|" + p.k, q = now.get(c);
         if (!q) { now.set(c, [p, aid]); order.push(c); } else if (p.v > q[0].v) now.set(c, [p, q[1]]);
         let k = cs.get(c);
-        if (!k) { let it = g.ByKey.get(p.k); if (!it) { it = { K: p.k, N: null, U: null, H: null, Y: null, Album: null, T: 0, C: 0, Base: 0, Google: 0, First: -1, Last: -1, NewAt: -1, ReAt: -1, Albums: new Set(), D: z(-1), F: z(-1), E: z(0), O: z(false), Raw: z(-1), Cls: z(0), Rk: null }; g.ByKey.set(p.k, it); g.Items.push(it); } k = { V: 0, At: -1, It: it }; cs.set(c, k); }
+        if (!k) { let it = g.ByKey.get(p.k); if (!it) { it = { K: p.k, N: null, U: null, H: null, Y: null, Album: null, T: 0, C: 0, Base: 0, Google: 0, First: -1, Last: -1, NewAt: -1, ReAt: -1, RAt: -1, R: [], Albums: new Set(), D: z(-1), F: z(-1), E: z(0), O: z(false), Raw: z(-1), Cls: z(0), Rk: null }; g.ByKey.set(p.k, it); g.Items.push(it); } k = { V: 0, At: -1, It: it }; cs.set(c, k); }
         k.It.Albums.add(aid);
+        if (rx) { const t = k.It; if (t.RAt !== i) { t.RAt = i; t.R = []; } for (const q1 of p.r) if (!t.R.some(z => reactId(z) === reactId(q1))) t.R.push(q1); }
       }
     }
     if (here.length === 0) continue; g.Has[i] = true;
@@ -275,7 +283,7 @@ function makePeriod(g, id) {
   p.Name = TrT("전체 기간"); p.Idx = all; p.From = all.length > 0 ? g.Time[prevIdx(g, all[0])] : p.To; return p;
 }
 function rowJson(g, x, p, spark) {
-  const d = { k: x.K, n: x.N, t: x.T, c: x.C, y: x.Y, h: x.H, u: x.U, a: x.Album, p: itData(x, p.Idx) ? itSum(x, p.Idx) : null, e: rnd(itEng(x, p.Idx)), v: itTotal(x, g.S.length - 1), nw: x.NewAt >= 0 && p.Idx.includes(x.NewAt) };
+  const d = { k: x.K, n: x.N, t: x.T, c: x.C, y: x.Y, h: x.H, u: x.U, a: x.Album, p: itData(x, p.Idx) ? itSum(x, p.Idx) : null, e: rnd(itEng(x, p.Idx)), v: itTotal(x, g.S.length - 1), nw: x.NewAt >= 0 && p.Idx.includes(x.NewAt), lk: x.RAt < 0 ? null : likesOf(x), cm: x.RAt < 0 ? null : cmtsOf(x) };
   if (spark) { const l = []; for (let i = Math.max(0, g.S.length - 14); i < g.S.length; i++) if (g.Has[i]) l.push(i < x.First && x.NewAt >= 0 ? 0 : itTotal(x, i)); d.s = l; } return d;
 }
 function groupBy(l, key) { const m = new Map(); for (const x of l) { const k = key(x); if (!m.has(k)) m.set(k, []); m.get(k).push(x); } return m; }
@@ -298,6 +306,12 @@ function reach(g, x, p) {
   const cor = sxx > 0 ? sxy / Math.sqrt(sxx * syy) : 0; if (Math.abs(cor) < 0.5) return null; const old = cor > 0; if (old) { r.reverse(); v.reverse(); for (let b = 0; b < B; b++) r[b].v = r[b].v; }
   const top = Math.max(...v.slice(0, Math.max(1, Math.trunc(B / 20)))), end = median(v.slice(B - Math.max(2, Math.trunc(B / 20)))); return { album: l[0].Album, count: l.length, top, end, half: v[Math.trunc(B / 2)], old, pts: r };
 }
+function reacts(g, p, last, n) {
+  const k = g.Items.filter(q => q.RAt >= 0), w = k.filter(q => q.R.length > 0);
+  return { known: k.length > 0, fresh: hasReact(g.S[last]), likes: sum(w, likesOf), comments: sum(w, cmtsOf), photos: w.length, of: k.length, people: new Set(w.flatMap(q => q.R.map(z => z.o)).filter(o => o.length > 0)).size,
+    top: w.slice().sort(by(desc(q => q.R.length), desc(q => itTotal(q, n - 1)))).slice(0, 6).map(q => rowJson(g, q, p, false)),
+    recent: w.flatMap(q => q.R.map(z => [q, z])).sort(desc(z => z[1].t)).slice(0, 8).map(z => ({ l: z[1].l, x: z[1].x, o: z[1].o, t: z[1].t, row: rowJson(g, z[0], p, false) })) };
+}
 const periodLike = (h, p) => p.Idx.filter(i => h.Has[i] && prevIdx(h, i) >= 0);
 function studio(pid, album) {
   const g = getLedger(album), last = lastIdx(g); if (last < 0) return { empty: true };
@@ -309,6 +323,7 @@ function studio(pid, album) {
   r.top = moved.slice().sort(by(desc(q => sm.get(q)), desc(q => tot.get(q)))).slice(0, 10).map(q => rowJson(g, q, p, false));
   r.topE = moved.filter(q => en.get(q) >= 1).sort(by(desc(q => en.get(q)), desc(q => sm.get(q)))).slice(0, 10).map(q => rowJson(g, q, p, false));
   r.topAll = it.slice().sort(desc(q => tot.get(q))).slice(0, 10).map(q => rowJson(g, q, p, false));
+  r.react = reacts(g, p, last, n);
   const all = makePeriod(g, "all").Idx;
   if (lp.Idx.length > 0) { const i = lp.Idx[0], mins = it.filter(q => q.D[i] >= 0 && q.NewAt !== i).map(q => q.D[i]); r.last = { label: g.S[i].label, t0: lp.From, t: lp.To, inc: g.Inc[i], up: it.filter(q => q.D[i] > 0).length, seen: it.filter(q => q.D[i] >= 0).length, min: mins.length ? Math.min(...mins) : 0, prevRate: lp.Prev == null ? null : g.Inc[lp.Prev[0]] / Math.max(1 / 60, (g.Time[lp.Prev[0]] - g.Time[prevIdx(g, lp.Prev[0])]) / 3600), points: points(g, all.slice(Math.max(0, all.length - 12))), top: it.filter(q => q.D[i] > 0).sort(desc(q => q.D[i])).slice(0, 3).map(q => rowJson(g, q, lp, false)) }; }
   const up = it.filter(q => q.C > 0 && q.Last === last).sort(desc(q => q.C)); if (up.length > 0) { let m = 1; while (m < up.length && up[m - 1].C - up[m].C < 1800) m++; const b = up.slice(0, m), be = b.slice().sort(desc(q => tot.get(q))); r.latest = { n: b.length, t: b[0].C, views: sum(b, q => tot.get(q)), best: be.slice(0, 4).map(q => rowJson(g, q, p, false)), avgAll: it.length === 0 ? 0 : rnd(sum(it, q => tot.get(q)) / it.length, 1) }; }
@@ -320,6 +335,8 @@ function studio(pid, album) {
 function pickItems(g, p, q, sort) {
   let r = g.Items; const n = g.S.length; if (q) { q = norm(q); r = r.filter(x => norm(x.N).includes(q) || [...x.Albums].some(a => norm(findA(a).name).includes(q))); } r = r.slice();
   const tot = new Map(r.map(x => [x, itTotal(x, n - 1)])), sm = x => itSum(x, p.Idx);
+  if (sort === "like") return r.sort(by(desc(likesOf), desc(cmtsOf), desc(x => tot.get(x)))); if (sort === "cmt") return r.sort(by(desc(cmtsOf), desc(likesOf), desc(x => tot.get(x))));
+  if (sort === "nore") return r.filter(x => x.RAt >= 0 && x.R.length === 0).sort(desc(x => tot.get(x)));
   if (sort === "e") { const e = new Map(r.map(x => [x, itEng(x, p.Idx)])), s = new Map(r.map(x => [x, sm(x)])); return r.sort(by(desc(x => e.get(x)), desc(x => s.get(x)))); }
   if (sort === "v") return r.sort(desc(x => tot.get(x))); if (sort === "low") return r.sort(asc(x => tot.get(x)));
   if (sort === "up") return r.sort(by(desc(x => x.C), desc(x => x.T))); if (sort === "new") return r.sort(desc(x => x.T)); if (sort === "old") return r.sort(asc(x => x.T)); if (sort === "name") return r.sort((a, b) => cmpS(a.N, b.N));
@@ -330,7 +347,7 @@ function one(pid, album, key) {
   const g = getLedger(album), x = g.ByKey.get(key); if (!x) throw new UserError(TrT("사진을 찾을 수 없습니다.")); const p = makePeriod(g, pid), n = g.S.length, l = [];
   const al = g.Items.filter(q => q.Album === x.Album), at = al.indexOf(x), nb = []; for (let q = Math.max(0, at - 10); q <= Math.min(al.length - 1, at + 10); q++) if (q !== at) nb.push(al[q]);
   for (let i = 0; i < n; i++) if (g.Has[i]) { const yet = x.NewAt > i; l.push({ label: g.S[i].label, ord: i + 1, t: g.Time[i], total: yet ? null : itTotal(x, i), inc: x.D[i] >= 0 ? x.D[i] : null, near: x.F[i] >= 0 ? rnd(x.F[i], 1) : null, e: rnd(x.E[i]), typ: nb.length > 3 ? median(nb.filter(q => !(q.NewAt > i)).map(q => itTotal(q, i))) : null, state: yet ? "올리기 전" : x.D[i] >= 0 ? (x.NewAt === i ? "새로 올림" : "") : i < x.First ? "이 수집에 없음" : i === x.First ? "기준" : "이 수집에 없음" }); }
-  const mine = itSum(x, p.Idx), tot = itTotal(x, n - 1); return { row: rowJson(g, x, p, false), period: p.Name, series: l, count: g.Items.length, rankP: 1 + g.Items.filter(q => itSum(q, p.Idx) > mine).length, rankV: 1 + g.Items.filter(q => itTotal(q, n - 1) > tot).length, pos: at + 1, of: al.length, albums: [...x.Albums].map(a => findA(a).name) };
+  const mine = itSum(x, p.Idx), tot = itTotal(x, n - 1); return { row: rowJson(g, x, p, false), period: p.Name, series: l, count: g.Items.length, rankP: 1 + g.Items.filter(q => itSum(q, p.Idx) > mine).length, rankV: 1 + g.Items.filter(q => itTotal(q, n - 1) > tot).length, pos: at + 1, of: al.length, albums: [...x.Albums].map(a => findA(a).name), react: x.RAt < 0 ? null : x.R.slice().sort(desc(z => z.t)) };
 }
 
 // ───────── 앨범 표 · 상태
@@ -476,8 +493,8 @@ function checkApi() {
 function csvLine(...f) { return f.map(o => { let s = o == null ? "" : String(o); if (typeof o === "string" && s.length > 0 && "=+-@".includes(s[0])) s = "'" + s; return /[,"\n\r]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; }).join(",") + "\r\n"; }
 function exportAlbums(unit) { const t = albumTable(unit), h = ["앨범", "사진 수"]; for (const c of t.cols) { h.push(c + " 누적"); h.push(c + " 늘어난 조회"); } let sb = csvLine(...h); for (const a of t.rows) { const r = [a.name, a.n]; for (const c of a.cells) { r.push(c ? c.v : null); r.push(c ? c.inc : null); } sb += csvLine(...r); } return sb; }
 function exportPhotos(pid, album, q, sort) {
-  const g = getLedger(album), p = makePeriod(g, pid), h = ["순위", "사진", "앨범", "찍은 날짜", "올린 날짜", p.Name + " 조회수", "골라 본 조회(추정)", "누적 조회수"]; for (let i = 0; i < g.S.length; i++) if (g.Has[i]) h.push(g.S[i].label + " 누적"); h.push("구글포토 주소"); let sb = csvLine(...h), n = 0;
-  for (const x of pickItems(g, p, q, sort)) { const r = [++n, x.N, [...x.Albums].map(a => findA(a).name).join(" / "), dayStr(x.T) || dayStr(1), x.C > 0 ? dayStr(x.C) : "", itSum(x, p.Idx), rnd(itEng(x, p.Idx)), itTotal(x, g.S.length - 1)]; for (let i = 0; i < g.S.length; i++) if (g.Has[i]) r.push(x.NewAt > i ? null : itTotal(x, i)); r.push(x.U); sb += csvLine(...r); }
+  const g = getLedger(album), p = makePeriod(g, pid), h = ["순위", "사진", "앨범", "찍은 날짜", "올린 날짜", p.Name + " 조회수", "골라 본 조회(추정)", "누적 조회수"]; for (let i = 0; i < g.S.length; i++) if (g.Has[i]) h.push(g.S[i].label + " 누적"); h.push("구글포토 주소", "좋아요", "댓글"); let sb = csvLine(...h), n = 0;
+  for (const x of pickItems(g, p, q, sort)) { const r = [++n, x.N, [...x.Albums].map(a => findA(a).name).join(" / "), dayStr(x.T) || dayStr(1), x.C > 0 ? dayStr(x.C) : "", itSum(x, p.Idx), rnd(itEng(x, p.Idx)), itTotal(x, g.S.length - 1)]; for (let i = 0; i < g.S.length; i++) if (g.Has[i]) r.push(x.NewAt > i ? null : itTotal(x, i)); r.push(x.U, x.RAt < 0 ? null : likesOf(x), x.RAt < 0 ? null : cmtsOf(x)); sb += csvLine(...r); }
   return sb;
 }
 function exportCompare(aId, bId, album) {

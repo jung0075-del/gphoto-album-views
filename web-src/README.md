@@ -6,7 +6,7 @@ Please inspect it before you give it your photos. Nothing is minified or obfusca
 ## What to check first
 
 - **No uploads.** There is no server. The page's Content-Security-Policy (`connect-src 'self'`, set in `build.py`) tells your browser to block connections to any other site. The only file the app itself requests is `demo.zip`, and only when you open the demo.
-- **Your zips** are read with the browser's File API in `src/a_zip.js`. View counts come from the `imageViews` field of each photo's JSON file (`src/b_engine.js`).
+- **Your zips** are read with the browser's File API in `src/a_zip.js`. View counts come from the `imageViews` field of each photo's JSON file (`src/b_engine.js`); likes and comments come from `sharedAlbumComments`.
 - **Your history** is stored in your browser's IndexedDB (`src/c_api.js`). Settings · Help has a button that deletes all of it.
 - To see it yourself, open the developer tools (F12), Network tab, and import a zip. The app also keeps working offline once the page has loaded.
 

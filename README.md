@@ -29,6 +29,14 @@ No install. Open the page, choose your Takeout zip files (or drop them on the wi
 
 Rank flow and rank race — watch ranks change import by import
 
+![A photo's own likes and comments (made-up data)](docs/screenshots/reactions_photo.png)
+
+A photo's own likes and comments (made-up data)
+
+![Likes and comments (made-up names)](docs/screenshots/reactions.png)
+
+Likes and comments (made-up names)
+
 ![Overview — views gained per import](docs/screenshots/overview.png)
 
 Overview — views gained per import
@@ -48,6 +56,7 @@ Compare — what changed between two imports
 - Reads the per-photo view counts from your Google Takeout zip files (no unzipping needed).
 - Keeps a history: import again next week or next month and it shows only what increased.
 - Rankings, rank-flow chart and animated "rank race", fastest risers, longest-staying photos.
+- Shows **likes and comments** on each photo, and finds photos that were viewed a lot but got no reaction. Names are hidden until you choose to show them. *(new in 1.9.0)*
 - Per-album and per-photo trends, export to CSV for Excel.
 - Step-by-step illustrated guide for requesting the export, in English, Korean, Japanese and Traditional Chinese.
 
@@ -57,7 +66,7 @@ Everything is processed **on your PC only**. Photos, view counts and statistics 
 
 ## Download
 
-Get `GPhoto_Album_Views_1.8.1.exe` from the [Releases](../../releases) page and run it. There is nothing to install.
+Get `GPhoto_Album_Views_1.9.1.exe` from the [Releases](../../releases) page and run it. There is nothing to install.
 
 - Windows 10 / 11 (64-bit), .NET Framework 4.8 (already included in Windows 10/11)
 - The first time you run it, Windows SmartScreen may show a warning because the file is not code-signed yet. Choose **More info → Run anyway** if you trust the download.

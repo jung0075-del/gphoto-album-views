@@ -17,6 +17,7 @@ async function loadDemo() {
   }
   const li = ["ko", "en", "ja", "zh"].indexOf(WEB_LANG); for (const a of al.albums) if (DEMO_NAMES[a.name]) a.name = DEMO_NAMES[a.name][li];
   for (const s of ["snaps", "gone", "thumbs"]) await DB.clear(s); for (const k of ["log", "thumbFail", "thumbSame"]) await DB.del("kv", k);
+  for (const [, d] of snaps) for (const a of d.albums) for (const p of a.photos) for (const q of p.r || []) if (Array.isArray(q.x)) q.x = q.x[li];
   await DB.put("kv", "albums", al); await DB.putAll("snaps", snaps); await DB.putAll("thumbs", th);
 }
 const DB = {
@@ -235,7 +236,7 @@ async function handle(method, url, d) {
     case "/api/album/merge": { const a = resolveA(id), b = resolveA(J.S(d, "into")); if (!a || !b) throw new UserError(TrT("앨범을 찾을 수 없습니다.")); if (a === b) throw new UserError(TrT("이미 같은 앨범입니다.")); a.mergedInto = b.id; a.suggest = null; await saveAlbums(); return OK; }
     case "/api/album/split": needA(id).mergedInto = null; await saveAlbums(); return OK;
     case "/api/album/nosuggest": needA(id).suggest = null; await saveAlbums(); return OK;
-    case "/api/settings": for (const [k, v] of Object.entries(d)) { if (k === "theme" || k === "period" || k === "cmpList" || k === "mxView") ST.settings[k] = v; else if (k === "lang") { ST.settings.lang = ["ko", "en", "ja", "zh"].includes(v) ? v : "auto"; log("info", "user.lang", null, { lang: v }); if (DEMO) { PARAM.set("l", ST.settings.lang); PARAM.delete("stay"); history.replaceState(null, "", "?" + PARAM + location.hash); } } } await saveSettings(); return OK;
+    case "/api/settings": for (const [k, v] of Object.entries(d)) { if (k === "theme" || k === "period" || k === "cmpList" || k === "mxView" || k === "names") ST.settings[k] = v; else if (k === "lang") { ST.settings.lang = ["ko", "en", "ja", "zh"].includes(v) ? v : "auto"; log("info", "user.lang", null, { lang: v }); if (DEMO) { PARAM.set("l", ST.settings.lang); PARAM.delete("stay"); history.replaceState(null, "", "?" + PARAM + location.hash); } } } await saveSettings(); return OK;
     case "/api/open": { const w = J.S(d, "what"); if (w === "takeout") window.open("https://takeout.google.com/", "_blank", "noopener"); else if (w === "photo") { const u = J.S(d, "url"); if (!/^https:\/\/photos\.google\.com\/[A-Za-z0-9_\-/?=&.%]+$/.test(u)) throw new UserError(TrT("구글포토 주소가 아닙니다.")); window.open(u, "_blank", "noopener"); } return OK; }
     case "/api/diag": WEBAPI.diag(); return { path: "" };
     default: throw new UserError("없는 주소");

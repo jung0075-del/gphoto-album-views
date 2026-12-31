@@ -1,5 +1,16 @@
 # Changelog · 변경 내역
 
+## 1.9.1 — 2026-12-31
+- Fixed: ranks were written the wrong way round in English ("3,225 of 2" is now "2 of 3,225"). The numbers themselves were right.
+- 영어 화면의 순위 글 순서를 바로잡음.
+
+## 1.9.0 — 2026-12-31
+- **Likes and comments**: see who liked or commented on each photo, sort by most liked or most commented, and find photos that were viewed a lot but got no reaction. Names are hidden until you choose to show them.
+- Read from the same Google Takeout zips. Import a zip again to fill in likes and comments for photos you imported before; your view history stays the same.
+- CSV export has two new columns at the end. Data stays compatible with earlier versions.
+- Both the browser version and the Windows app.
+- 좋아요 · 댓글 보기: 사진별 좋아요와 댓글, 좋아요 많은 순 · 댓글 많은 순, 많이 봤는데 반응 없는 사진. 이름은 처음에 가려져 있음. 같은 zip 을 다시 수집하면 예전 사진에도 채워짐. 웹 판 · 윈도우 판 모두.
+
 ## 1.8.2 (browser version only) — 2026-12-31
 - **The browser version is now open source** (AGPL-3.0): [web-src](web-src), with a build script that reproduces the published pages.
 - The page now tells the browser to block connections to any other site (Content-Security-Policy).
