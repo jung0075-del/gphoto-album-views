@@ -29,13 +29,9 @@ Mac・Windows・Linux のブラウザーでそのまま動きます。インス�
 
 順位の推移とランキングレース — 取り込みごとに順位が変わる様子
 
-![写真ごとのいいねとコメント（架空のデータ）](docs/screenshots/reactions_photo.png)
+![実際の共有アルバムのいいねとコメント（個人情報はぼかしています）](docs/screenshots/likes_comments.png)
 
-写真ごとのいいねとコメント（架空のデータ）
-
-![いいね・コメント（架空の名前）](docs/screenshots/reactions.png)
-
-いいね・コメント（架空の名前）
+実際の共有アルバムのいいねとコメント（個人情報はぼかしています）
 
 ![概要 — 取り込みごとに増えた閲覧数](docs/screenshots/overview.png)
 

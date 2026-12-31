@@ -29,13 +29,9 @@ No install. Open the page, choose your Takeout zip files (or drop them on the wi
 
 Rank flow and rank race — watch ranks change import by import
 
-![A photo's own likes and comments (made-up data)](docs/screenshots/reactions_photo.png)
+![Likes and comments on a real shared album (personal details blurred)](docs/screenshots/likes_comments.png)
 
-A photo's own likes and comments (made-up data)
-
-![Likes and comments (made-up names)](docs/screenshots/reactions.png)
-
-Likes and comments (made-up names)
+Likes and comments on a real shared album (personal details blurred)
 
 ![Overview — views gained per import](docs/screenshots/overview.png)
 

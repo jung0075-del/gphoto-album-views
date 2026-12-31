@@ -29,13 +29,9 @@
 
 순위 흐름과 순위 레이스 — 수집할 때마다 순위가 바뀌는 모습
 
-![사진 하나에 달린 좋아요와 댓글 (지어낸 자료)](docs/screenshots/reactions_photo.png)
+![실제 공유앨범의 좋아요와 댓글 (개인 정보는 흐리게 처리)](docs/screenshots/likes_comments.png)
 
-사진 하나에 달린 좋아요와 댓글 (지어낸 자료)
-
-![좋아요 · 댓글 (지어낸 이름)](docs/screenshots/reactions.png)
-
-좋아요 · 댓글 (지어낸 이름)
+실제 공유앨범의 좋아요와 댓글 (개인 정보는 흐리게 처리)
 
 ![개요 — 수집할 때마다 늘어난 조회수](docs/screenshots/overview.png)
 

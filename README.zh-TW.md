@@ -29,13 +29,9 @@
 
 排名變化與排名競賽 — 每次匯入名次如何變動
 
-![單張相片的喜歡與留言（虛構資料）](docs/screenshots/reactions_photo.png)
+![真實共享相簿的喜歡與留言（個人資訊已模糊處理）](docs/screenshots/likes_comments.png)
 
-單張相片的喜歡與留言（虛構資料）
-
-![喜歡 · 留言（虛構名稱）](docs/screenshots/reactions.png)
-
-喜歡 · 留言（虛構名稱）
+真實共享相簿的喜歡與留言（個人資訊已模糊處理）
 
 ![總覽 — 每次匯入增加的瀏覽次數](docs/screenshots/overview.png)
 
