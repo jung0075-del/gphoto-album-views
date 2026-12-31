@@ -2,7 +2,13 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [繁體中文](README.zh-TW.md)
 
-查看 **Google 相簿共享相簿中每張相片、每部影片被瀏覽了幾次**，以及這些數字隨時間的變化。這是一個免安裝的 Windows 小工具，讀取你自己的 Google 匯出（Takeout）資料中所含的瀏覽次數。
+**Google 相簿共享相簿中，哪張相片最多人看？**
+
+### ▶ [查看範例](https://jung0075-del.github.io/gphoto-album-views/zh.html?demo=1&l=zh) · [開始使用](https://jung0075-del.github.io/gphoto-album-views/zh.html)
+
+可直接在 Mac、Windows、Linux 的瀏覽器執行。免安裝、免註冊、不上傳。範例使用虛構資料，匯出之前就能先看看。
+
+查看 **Google 相簿共享相簿中每張相片、每部影片被瀏覽了幾次**，以及這些數字隨時間的變化。可直接在瀏覽器使用，也有免安裝的 Windows 版，讀取你自己的 Google 匯出（Takeout）資料中所含的瀏覽次數。
 
 > 本工具並非 Google 的產品，與 Google 沒有合作或背書關係。Google、Google 相簿是 Google LLC 的商標。
 
@@ -51,7 +57,7 @@
 
 ## 下載
 
-從 [Releases](../../releases) 下載 `GPhoto_Album_Views_1.7.2.exe` 後直接執行，不需安裝。
+從 [Releases](../../releases) 下載 `GPhoto_Album_Views_1.8.0.exe` 後直接執行，不需安裝。
 
 - Windows 10 / 11（64 位元）、.NET Framework 4.8（Windows 10/11 已內建）
 - 第一次執行時，Windows SmartScreen 可能會顯示警告（尚未進行程式碼簽署）。如果你信任下載來源，請選擇 **其他資訊 → 仍要執行**。

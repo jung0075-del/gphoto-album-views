@@ -1,5 +1,11 @@
 # Changelog · 변경 내역
 
+## 1.8.1 (browser version only) — 2026-12-31
+- **Live demo**: https://jung0075-del.github.io/gphoto-album-views/index.html?demo=1 — explore every screen with made-up data, no Takeout needed. Kept separate from your own data.
+- New first screen; link previews when the page is shared.
+- The Windows app stays at 1.8.0.
+- 웹 판: "예시로 보기" 추가(내 자료와 따로 보관), 첫 화면 개선, 링크 미리보기. 윈도우 판은 1.8.0 그대로.
+
 ## 1.8.0 — 2026-12-30
 - **Browser version for Mac, Windows and Linux**: https://jung0075-del.github.io/gphoto-album-views/ — same screens, no install. Choose or drop the Takeout zips; everything is read inside the browser, nothing is uploaded. Backup file is compatible with the Windows data folder.
 - Not in the browser version: automatic Takeout download, folder settings, deleting source zips.

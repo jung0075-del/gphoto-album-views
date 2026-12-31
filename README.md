@@ -2,7 +2,13 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [繁體中文](README.zh-TW.md)
 
-See **how many times each photo and video in your Google Photos shared album has been viewed** — and how that changes over time. A small, no-install Windows tool that reads the view counts contained in your own Google Takeout export.
+**Which photo in your Google Photos shared album gets viewed the most?**
+
+### ▶ [Try the live demo](https://jung0075-del.github.io/gphoto-album-views/index.html?demo=1&l=en) · [Open the app](https://jung0075-del.github.io/gphoto-album-views/)
+
+Runs in your browser on Mac, Windows and Linux. No install, no sign-up, nothing uploaded. The demo uses made-up photos, so you can look around before exporting anything.
+
+See **how many times each photo and video in your Google Photos shared album has been viewed** — and how that changes over time. It runs in your browser (there is also a no-install Windows app) and reads the view counts contained in your own Google Takeout export.
 
 > Not a Google product. Not affiliated with or endorsed by Google. Google and Google Photos are trademarks of Google LLC.
 
@@ -51,7 +57,7 @@ Everything is processed **on your PC only**. Photos, view counts and statistics 
 
 ## Download
 
-Get `GPhoto_Album_Views_1.7.2.exe` from the [Releases](../../releases) page and run it. There is nothing to install.
+Get `GPhoto_Album_Views_1.8.0.exe` from the [Releases](../../releases) page and run it. There is nothing to install.
 
 - Windows 10 / 11 (64-bit), .NET Framework 4.8 (already included in Windows 10/11)
 - The first time you run it, Windows SmartScreen may show a warning because the file is not code-signed yet. Choose **More info → Run anyway** if you trust the download.

@@ -2,7 +2,13 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [繁體中文](README.zh-TW.md)
 
-**Google フォトの共有アルバムにある写真・動画がそれぞれ何回閲覧されたか**、そしてその数が時間とともにどう変わるかを確認できる、インストール不要の Windows 用ツールです。自分の Google データ エクスポート（Takeout）に含まれる閲覧数を読み取ります。
+**Google フォトの共有アルバム、いちばん見られた写真はどれ？**
+
+### ▶ [サンプルを見る](https://jung0075-del.github.io/gphoto-album-views/ja.html?demo=1&l=ja) · [使ってみる](https://jung0075-del.github.io/gphoto-album-views/ja.html)
+
+Mac・Windows・Linux のブラウザーでそのまま動きます。インストール・登録・アップロードは不要です。サンプルは架空のデータなので、エクスポートの前に試せます。
+
+**Google フォトの共有アルバムにある写真・動画がそれぞれ何回閲覧されたか**、そしてその数が時間とともにどう変わるかを確認できる、ツールです。ブラウザーでそのまま使えるほか、インストール不要の Windows 版もあります。自分の Google データ エクスポート（Takeout）に含まれる閲覧数を読み取ります。
 
 > Google の製品ではありません。Google との提携・承認関係はありません。Google、Google フォトは Google LLC の商標です。
 
@@ -51,7 +57,7 @@
 
 ## ダウンロード
 
-[Releases](../../releases) から `GPhoto_Album_Views_1.7.2.exe` をダウンロードして実行します。インストールは不要です。
+[Releases](../../releases) から `GPhoto_Album_Views_1.8.0.exe` をダウンロードして実行します。インストールは不要です。
 
 - Windows 10 / 11（64 ビット）、.NET Framework 4.8（Windows 10/11 に標準搭載）
 - 初回実行時に Windows SmartScreen の警告が表示されることがあります（まだコード署名していないため）。入手元を信頼できる場合は **詳細情報 → 実行** を選んでください。

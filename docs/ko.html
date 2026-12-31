@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#101828">
-<title>구글포토 공유앨범 조회수 체크 1.8.0</title>
+<title>구글포토 공유앨범 조회수 체크 1.8.1</title>
+<meta property="og:type" content="website"><meta property="og:title" content="내 구글포토 공유앨범, 어떤 사진을 제일 많이 봤을까?"><meta property="og:description" content="사진·동영상별 조회수와 순위 변화를 브라우저에서 바로. 설치 없음 · 업로드 없음 · 예시로 먼저 보기"><meta property="og:image" content="https://jung0075-del.github.io/gphoto-album-views/screenshots/overview.png"><meta property="og:url" content="https://jung0075-del.github.io/gphoto-album-views/ko.html"><meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="구글포토 공유앨범의 사진·영상별 조회수를 구글 테이크아웃 자료로 보는 무료 도구. 설치 없이 브라우저에서 바로 실행.">
 <link rel="icon" href="icon.png">
 <style>
@@ -128,7 +129,7 @@ ol{padding-left:20px;margin:8px 0}li{margin:5px 0}
 <div class="main"><div class="top" id="top"></div><div class="scroll" id="view" tabindex="-1"></div></div>
 <script>
 const WEBAPI=(()=>{
-const WEB_LANG="ko",WEB_VER="1.8.0",WEB_BUILD="2026-12-30",WEB_OWNER="jung0075-del",WEB_HOME="https://github.com/jung0075-del/gphoto-album-views",WEB_PRODUCT={"ko": "구글포토 공유앨범 조회수 체크", "en": "Google Photos Shared Album View Count Checker", "ja": "Googleフォト 共有アルバム閲覧数チェック", "zh": "Google 相簿 共享相簿瀏覽次數檢查"},WEB_ROOT={"ko": "이 브라우저 저장소", "en": "This browser's storage", "ja": "このブラウザの保存領域", "zh": "此瀏覽器的儲存空間"},WEB_PAGES={"en": "index.html", "ko": "ko.html", "ja": "ja.html", "zh": "zh.html"},WEB_TR={};
+const WEB_LANG="ko",WEB_VER="1.8.1",WEB_BUILD="2026-12-31",WEB_OWNER="jung0075-del",WEB_HOME="https://github.com/jung0075-del/gphoto-album-views",WEB_PRODUCT={"ko": "구글포토 공유앨범 조회수 체크", "en": "Google Photos Shared Album View Count Checker", "ja": "Googleフォト 共有アルバム閲覧数チェック", "zh": "Google 相簿 共享相簿瀏覽次數檢查"},WEB_ROOT={"ko": "이 브라우저 저장소", "en": "This browser's storage", "ja": "このブラウザの保存領域", "zh": "此瀏覽器的儲存空間"},WEB_PAGES={"en": "index.html", "ko": "ko.html", "ja": "ja.html", "zh": "zh.html"},WEB_TR={};
 "use strict";
 const TDu = new TextDecoder("utf-8"), TDs = new TextDecoder("utf-8", { fatal: true }), TEu = new TextEncoder();
 class UserError extends Error { }
@@ -738,17 +739,32 @@ function exportMatrix(album, q, sort, up) {
 }
 let TICK = 0, FILES = [], GROUPS = [], LOGS = [], logTimer = null;
 const SESSION = new Date().toISOString().slice(11, 19).replace(/:/g, "") + "-" + Math.random().toString(36).slice(2, 6);
+const PARAM = new URLSearchParams(location.search), DEMO = PARAM.get("demo") === "1", DEMO_MSG = "예시 화면입니다. 내 자료는 '내 자료로 시작'을 눌러 주세요.";
+const DEMO_NAMES = { "Wedding Day": ["결혼식", "Wedding Day", "結婚式", "婚禮"], "Summer Trip 2026": ["여름 여행 2026", "Summer Trip 2026", "夏の旅行 2026", "2026 夏季旅行"], "Family": ["가족", "Family", "家族", "家人"], "Hiking Club": ["등산 모임", "Hiking Club", "登山サークル", "登山社"] };
+const demoUrl = () => (location.protocol === "file:" ? "https://" + WEB_OWNER + ".github.io/gphoto-album-views/" : "") + WEB_PAGES[WEB_LANG] + "?demo=1&l=" + WEB_LANG;
+async function loadDemo() {
+  const r = await realFetch("demo.zip"); if (!r.ok) throw new Error(TrT("예시 자료를 받지 못했습니다. 인터넷 연결을 확인해 주세요."));
+  const es = await zipIndex(new File([await r.blob()], "demo.zip")), snaps = [], th = []; let al = null;
+  for (const e of es) {
+    if (e.path === "albums.json") al = JSON.parse(TDu.decode(await entryBytes(e, 2 ** 24)));
+    else if (e.path.startsWith("이력/")) { const d = JSON.parse(TDu.decode(await entryBytes(e, 2 ** 24))); snaps.push([d.id, d]); }
+    else if (e.path.startsWith("썸네일/")) th.push([e.name.slice(0, 20), await entryBlob(e, "image/jpeg")]);
+  }
+  const li = ["ko", "en", "ja", "zh"].indexOf(WEB_LANG); for (const a of al.albums) if (DEMO_NAMES[a.name]) a.name = DEMO_NAMES[a.name][li];
+  for (const s of ["snaps", "gone", "thumbs"]) await DB.clear(s); for (const k of ["log", "thumbFail", "thumbSame"]) await DB.del("kv", k);
+  await DB.put("kv", "albums", al); await DB.putAll("snaps", snaps); await DB.putAll("thumbs", th);
+}
 const DB = {
   db: null,
-  open() { return new Promise((res, rej) => { const r = indexedDB.open("gphoto_album_views", 1); r.onupgradeneeded = () => { for (const s of ["kv", "snaps", "gone", "thumbs"]) if (!r.result.objectStoreNames.contains(s)) r.result.createObjectStore(s); }; r.onsuccess = () => { DB.db = r.result; res(); }; r.onerror = () => rej(r.error); }); },
+  open() { return new Promise((res, rej) => { const r = indexedDB.open(DEMO ? "gphoto_album_views_demo" : "gphoto_album_views", 1); r.onupgradeneeded = () => { for (const s of ["kv", "snaps", "gone", "thumbs"]) if (!r.result.objectStoreNames.contains(s)) r.result.createObjectStore(s); }; r.onsuccess = () => { DB.db = r.result; res(); }; r.onerror = () => rej(r.error); }); },
   tx(store, mode, f) { return new Promise((res, rej) => { const t = DB.db.transaction(store, mode), q = f(t.objectStore(store)); t.oncomplete = () => res(q && q.result); t.onerror = () => rej(t.error); t.onabort = () => rej(t.error || new Error("저장소 오류")); }); },
-  get: (s, k) => DB.tx(s, "readonly", o => o.get(k)), put: (s, k, v) => DB.tx(s, "readwrite", o => o.put(v, k)), del: (s, k) => DB.tx(s, "readwrite", o => o.delete(k)), clear: s => DB.tx(s, "readwrite", o => o.clear()),
+  get: (s, k) => DB.tx(s, "readonly", o => o.get(k)), put: (s, k, v) => DB.tx(s, "readwrite", o => o.put(v, k)), del: (s, k) => DB.tx(s, "readwrite", o => o.delete(k)), clear: s => DB.tx(s, "readwrite", o => o.clear()), putAll: (s, kvs) => DB.tx(s, "readwrite", o => { for (const [k, v] of kvs) o.put(v, k); }),
   async all(s) { const [ks, vs] = await Promise.all([DB.tx(s, "readonly", o => o.getAllKeys()), DB.tx(s, "readonly", o => o.getAll())]); return ks.map((k, i) => [k, vs[i]]); }
 };
 function log(lv, ev, msg, d) { LOGS.push({ t: new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 19), lv, ev, msg: msg || null, d: d || null, s: SESSION }); if (LOGS.length > 600) LOGS.splice(0, LOGS.length - 600); clearTimeout(logTimer); logTimer = setTimeout(() => { if (DB.db) DB.put("kv", "log", LOGS).catch(() => { }); }, 1500); }
 let BOOT = null;
 async function boot() {
-  await DB.open();
+  await DB.open(); if (DEMO) await loadDemo();
   ST.settings = (await DB.get("kv", "settings")) || {}; const al = await DB.get("kv", "albums"); ST.albums = (al && Array.isArray(al.albums) ? al.albums : []).map(a => ({ id: J.S(a, "id"), name: J.S(a, "name"), kind: J.S(a, "kind", "album"), hidden: J.B(a, "hidden"), userNamed: J.B(a, "userNamed"), titles: J.SA(a, "titles"), mergedInto: a.mergedInto || null, suggest: a.suggest || null, suggestRate: Number(a.suggestRate) || 0 })).filter(a => a.id);
   ST.thumbFail = (await DB.get("kv", "thumbFail")) || {}; ST.thumbSame = (await DB.get("kv", "thumbSame")) || {}; LOGS = (await DB.get("kv", "log")) || [];
   for (const [, d] of await DB.all("snaps")) { const s = loadSnap(d); if (s) ST.snaps.push(s); }
@@ -758,6 +774,7 @@ async function boot() {
   if (fix) await saveAlbums();
   for (const [k, b] of await DB.all("thumbs")) ST.thumbs.set(k, URL.createObjectURL(b));
   log("info", "app.start", "시작 " + WEB_VER + " · 웹", { ver: WEB_VER, lang: WEB_LANG, snaps: ST.snaps.length, thumbs: ST.thumbs.size });
+  if (DEMO) { ST.settings.period = ST.settings.period || "90d"; ST.settings.lang = PARAM.get("l") || "auto"; }
   const ls = ST.settings.lang, nav = (navigator.language || "en").toLowerCase(), want = ["ko", "en", "ja", "zh"].includes(ls) ? ls : nav.startsWith("ko") ? "ko" : nav.startsWith("ja") ? "ja" : nav.startsWith("zh") ? "zh" : "en";
   if (want !== WEB_LANG && !/[?&]stay=1/.test(location.search)) { location.replace(WEB_PAGES[want] + location.search + location.hash); await new Promise(() => { }); }
 }
@@ -875,9 +892,10 @@ async function zipStore(items) { // [{name, data:Uint8Array|Blob}] → 압축 �
   return [...parts, ...cd, e];
 }
 const WEBAPI = {
+  demo: DEMO, demoUrl, demoMsg: () => TrT(DEMO_MSG), mainUrl: () => WEB_PAGES[WEB_LANG],
   thumb: h => ST.thumbs.get(h) || "data:,",
-  async pick(kind) { const fs = (await pickFiles(kind)).filter(f => /\.zip$/i.test(f.name)); if (fs.length) FILES = fs; return fs; },
-  setFiles(fs) { fs = [...fs].filter(f => /\.zip$/i.test(f.name)); if (fs.length) FILES = fs; return fs; },
+  async pick(kind) { if (DEMO) return []; const fs = (await pickFiles(kind)).filter(f => /\.zip$/i.test(f.name)); if (fs.length) FILES = fs; return fs; },
+  setFiles(fs) { if (DEMO) return []; fs = [...fs].filter(f => /\.zip$/i.test(f.name)); if (fs.length) FILES = fs; return fs; },
   csv(o) {
     const w = o.what, pid = o.p || "28d"; let s, nm;
     if (w === "albums") { s = exportAlbums(o.unit === "month" ? "month" : "all"); nm = "앨범_추세_"; } else if (w === "compare") { s = exportCompare(o.a, o.b, o.album); nm = "수집비교_"; }
@@ -893,6 +911,7 @@ const WEBAPI = {
     download("GPhoto_Album_Views_백업_" + stampNow() + ".zip", await zipStore(items), "application/zip"); log("info", "user.backup", null, { snaps: ST.snaps.length, thumbs: ST.thumbs.size });
   },
   async restore() {
+    if (DEMO) throw new UserError(TrT(DEMO_MSG));
     const fs = await pickFiles("one"); if (!fs.length) return null; const es = await zipIndex(fs[0]); let ns = 0, nt = 0, na = 0; const rd = async e => JSON.parse(TDu.decode(await entryBytes(e, 64 * 2 ** 20)).replace(/^\ufeff/, ""));
     for (const e of es) {
       const p = e.path;
@@ -945,7 +964,7 @@ async function handle(method, url, d) {
     case "/api/album/merge": { const a = resolveA(id), b = resolveA(J.S(d, "into")); if (!a || !b) throw new UserError(TrT("앨범을 찾을 수 없습니다.")); if (a === b) throw new UserError(TrT("이미 같은 앨범입니다.")); a.mergedInto = b.id; a.suggest = null; await saveAlbums(); return OK; }
     case "/api/album/split": needA(id).mergedInto = null; await saveAlbums(); return OK;
     case "/api/album/nosuggest": needA(id).suggest = null; await saveAlbums(); return OK;
-    case "/api/settings": for (const [k, v] of Object.entries(d)) { if (k === "theme" || k === "period" || k === "cmpList" || k === "mxView") ST.settings[k] = v; else if (k === "lang") { ST.settings.lang = ["ko", "en", "ja", "zh"].includes(v) ? v : "auto"; log("info", "user.lang", null, { lang: v }); } } await saveSettings(); return OK;
+    case "/api/settings": for (const [k, v] of Object.entries(d)) { if (k === "theme" || k === "period" || k === "cmpList" || k === "mxView") ST.settings[k] = v; else if (k === "lang") { ST.settings.lang = ["ko", "en", "ja", "zh"].includes(v) ? v : "auto"; log("info", "user.lang", null, { lang: v }); if (DEMO) { PARAM.set("l", ST.settings.lang); PARAM.delete("stay"); history.replaceState(null, "", "?" + PARAM + location.hash); } } } await saveSettings(); return OK;
     case "/api/open": { const w = J.S(d, "what"); if (w === "takeout") window.open("https://takeout.google.com/", "_blank", "noopener"); else if (w === "photo") { const u = J.S(d, "url"); if (!/^https:\/\/photos\.google\.com\/[A-Za-z0-9_\-/?=&.%]+$/.test(u)) throw new UserError(TrT("구글포토 주소가 아닙니다.")); window.open(u, "_blank", "noopener"); } return OK; }
     case "/api/diag": WEBAPI.diag(); return { path: "" };
     default: throw new UserError("없는 주소");
@@ -1039,7 +1058,7 @@ const albSel=()=>live().length>1?h("select",{"aria-label":"앨범",onchange:e=>{
 const perSel=()=>h("select",{"aria-label":"기간",onchange:e=>{per=e.target.value;act("/api/settings",{period:per});draw()}},[["last","마지막 수집 구간"],["1d","지난 24시간"],["7d","지난 7일"],["28d","지난 28일"],["90d","지난 90일"],["365d","지난 365일"],["all","전체 기간"],...S.months.map(m=>["m:"+m,m.slice(0,4)+"년 "+Number(m.slice(5))+"월"])].map(o=>h("option",{value:o[0],selected:o[0]===per},o[1])));
 const warn=(l,ok)=>h("div",{cls:"warnb"+(ok?" okb":"")},ic(ok?"ok":"warn"),l.length===1?h("div",{css:"flex:1"},l[0]):h("ul",{},l.map(x=>h("li",{},x))));
 const Q=o=>Object.entries({p:per,album:alb,...o}).map(([k,v])=>k+"="+encodeURIComponent(v)).join("&");
-function first(){return h("div",{cls:"card",css:"max-width:720px;margin:6vh auto;padding:36px"},h("h1",{},"테이크아웃 폴더를 알려 주세요"),h("p",{cls:"sub",css:"font-size:15px"},"구글 테이크아웃에서 받은 zip 이 들어 있는 폴더만 고르면 됩니다. 압축은 풀지 않아도 됩니다."),h("div",{css:"margin-top:18px"},pathBox()))}
+function first(){return h("div",{cls:"card",css:"max-width:720px;margin:6vh auto;padding:36px"},h("h1",{},"내 공유앨범, 어떤 사진을 제일 많이 봤을까요?"),h("p",{cls:"sub",css:"font-size:15px"},"구글포토 공유앨범의 사진·동영상별 조회수와 순위 변화를 보여 드립니다. 설치도 가입도 없습니다."),h("div",{css:"margin:20px 0 26px;padding:18px;border-radius:12px;background:var(--accentWash)"},h("b",{},"먼저 구경해 보세요"),h("p",{cls:"sub",css:"margin:4px 0 12px"},"zip 이 없어도 됩니다. 지어낸 앨범 4개, 12주치 자료로 모든 화면을 볼 수 있습니다."),h("a",{cls:"btn p",css:"text-decoration:none;display:inline-block",href:WEBAPI.demoUrl()},"예시로 보기")),h("b",{},"내 자료로 보기"),h("p",{cls:"sub",css:"margin:4px 0 12px"},"구글 테이크아웃에서 받은 zip 을 골라 주세요. 아직 없으면 테이크아웃에서 Google 포토만 골라 내보내면 됩니다. ",h("a",{href:"https://takeout.google.com/",target:"_blank",rel:"noopener",css:"color:var(--accentInk)"},"구글 테이크아웃 열기")),pathBox())}
 function draw(){if(!S)return;document.title=S.product+" "+S.ver+" · "+(PAGE_NAME[page]||"");shell();const v=$("view");hidePv();untip();if(page!=="rank")stopRace();({dash,cmp,mx,rank,imp,photos:photosPage,hist,albums,log:logs,set}[page]||dash)(v)}
 function notices(){const o=[],ren=S.albums.filter(z=>z.suggest&&!z.mergedInto&&A(z.suggest)&&!A(z.suggest).mergedInto);if(S.warning)o.push(warn([S.warning]));
   if(S.oldReady&&!JOB.running)o.push(warn([[h("b",{},"이전 버전으로 수집한 이력이 "+S.oldN+"건 있습니다. "),"원본 zip 에서 한 번 다시 읽으면 새로 올린 사진과 빠진 파일까지 정확히 구분합니다. 이미 만든 썸네일은 다시 만들지 않습니다. ",h("button",{cls:"btn s",css:"margin-left:6px",onclick:()=>{page="imp";act("/api/refresh")}},"다시 읽기")]]));
@@ -1394,6 +1413,7 @@ async function albums(v){const L=S.albums.filter(a=>!a.mergedInto),sg=L.filter(a
       mg.length?h("div",{cls:"rows",css:"margin-top:10px"},mg.map(a=>h("div",{cls:"rw"},h("div",{css:"flex:1"},h("b",{},a.name)," → ",h("b",{},(A(a.mergedInto)||{}).name||"?")),h("button",{cls:"btn s",onclick:()=>act("/api/album/split",{id:a.id},"다시 나눴습니다")},"다시 나누기")))):"")))}
 // ── 6. 가져오기
 function pathBox(){const pick=async k=>{const fs=await WEBAPI.pick(k);if(!fs.length){toast("zip 파일을 고르지 않았습니다.");return}G={path:"web"};RES=null;page="imp";await act("/api/analyze",{path:"web"});draw()};
+  if(WEBAPI.demo)return h("div",{},h("p",{},"지금은 예시 화면입니다. 내 zip 은 내 자료 화면에서 고를 수 있습니다."),h("a",{cls:"btn p",css:"text-decoration:none;display:inline-block",href:WEBAPI.mainUrl()},"내 자료로 시작"));
   return h("div",{},h("div",{cls:"row"},h("button",{cls:"btn p",onclick:()=>pick("file"),disabled:JOB.running},"zip 파일 고르기"),h("button",{cls:"btn",onclick:()=>pick("folder"),disabled:JOB.running},"폴더째 고르기"),h("span",{cls:"sub"},"또는 zip 파일을 이 창에 끌어다 놓으세요")),h("div",{cls:"sub",css:"margin-top:8px"},"나뉘어 받은 zip(001, 002, …)을 모두 함께 고르세요. 압축은 풀지 않아도 됩니다(zip 안을 바로 읽습니다). 사진은 이 브라우저 안에서만 읽고 어디로도 보내지 않습니다."))}
 function imp(v){const b=h("div",{cls:"stack",css:"max-width:1180px"});b.append(h("section",{cls:"card"},h("div",{cls:"ch"},h("div",{},h("h2",{},"테이크아웃 zip 이 있는 곳"))),pathBox()));
   if(JOB.running)b.append(h("section",{cls:"card",id:"prog"},prog()));
@@ -1454,8 +1474,10 @@ addEventListener("pagehide",()=>navigator.sendBeacon("/api/bye?t="+T,"{}"));
 addEventListener("keydown",e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"){e.preventDefault();$("q").focus()}});addEventListener("scroll",()=>{hidePv();untip()},true);
 (async()=>{try{const s0=await api("/api/state");per=s0.settings.period||"28d";cmpL=s0.settings.cmpList||"up";if(per.startsWith("m:")&&!s0.months.includes(per.slice(2)))per="28d";await load();if(location.hash==="#guide-print"){guidePrint();return}if(OPEN0){page="imp";draw();G={path:OPEN0};act("/api/analyze",{path:OPEN0})}events()}catch(e){$("view").replaceChildren(h("div",{cls:"card"},e.message))}})();
 
+// ── 웹 판: 예시 화면 띠
+if(WEBAPI.demo)$("top").before(h("div",{role:"note",cls:"row",css:"padding:9px 20px;gap:12px;background:var(--accentWash);border-bottom:1px solid var(--line);flex-wrap:wrap"},h("b",{},"예시 화면"),h("span",{css:"flex:1;min-width:200px"},"지어낸 자료입니다. 마음껏 눌러 보세요. 다시 열면 처음으로 돌아갑니다."),h("a",{cls:"btn p",css:"text-decoration:none",href:WEBAPI.mainUrl()},"내 자료로 시작")));
 // ── 웹 판: zip 을 창에 끌어다 놓으면 바로 분석
-addEventListener("dragover",e=>{e.preventDefault()});addEventListener("drop",async e=>{e.preventDefault();const fs=WEBAPI.setFiles(e.dataTransfer?e.dataTransfer.files:[]);if(!fs.length){toast("zip 파일을 놓아 주세요");return}if(JOB.running){toast("작업이 끝난 뒤에 다시 해 주세요");return}G={path:"web"};RES=null;page="imp";await act("/api/analyze",{path:"web"});draw()});
+addEventListener("dragover",e=>{e.preventDefault()});addEventListener("drop",async e=>{e.preventDefault();if(WEBAPI.demo){toast(WEBAPI.demoMsg());return}const fs=WEBAPI.setFiles(e.dataTransfer?e.dataTransfer.files:[]);if(!fs.length){toast("zip 파일을 놓아 주세요");return}if(JOB.running){toast("작업이 끝난 뒤에 다시 해 주세요");return}G={path:"web"};RES=null;page="imp";await act("/api/analyze",{path:"web"});draw()});
 </script>
 </body>
 </html>
